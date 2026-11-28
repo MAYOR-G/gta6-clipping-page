@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-28T20:19:26.170314+00:00",
-  "model_used": "nvidia/nemotron-3.5-super-vl:free",
+  "updated_at_utc": "2026-11-28T23:44:23.768844+00:00",
+  "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 7,
   "recommended_target_sec": 18,
   "priority_streamers": [
-    "ohnepixel",
     "xqc",
-    "jynxzi",
     "kaicenat",
-    "caseoh",
-    "hasanabi"
+    "esfandtv",
+    "caseoh_",
+    "jasontheween",
+    "berleezy"
   ],
   "winning_patterns": [
-    "Short 13-20 second clips with immediate chaos hooks outperform 30 second clips by 3x median views",
-    "Specific streamer names in hooks like ohnepixel and xqc drive higher click-through than generic titles",
-    "Explosive action moments like helicopter crashes and bridge falls generate more views than static gameplay or dialogue"
+    "Hooks that establish immediate conflict or failure ('he lasted three seconds on that bridge', 'xqc getting wrecked in gta 6') trigger instant curiosity and retention.",
+    "Clips under 20 seconds with high-action hooks ('lucia did not sign up for that jump') outperform static 30-second reaction shots by maintaining pace.",
+    "Platform-native formats (TikTok 906 views vs Instagram 158 views) reward vertical, fast-cut editing over static stream-facing frames."
   ],
   "avoid_patterns": [
-    "All-caps clickbait hooks like XQC GTA 6 MASSAGGATOR BC CRASH that received 0 views",
-    "Generic vague hooks like this is a that received 1 view",
-    "30 second clips with slow buildup and no immediate payoff within first 3 seconds"
+    "Hooks that are incomplete sentences or vague labels ('this is a') result in zero engagement and platform suppression.",
+    "30-second static clips of non-events (massagator crashes, flying kicks with 0 views) waste upload slots and algorithm trust.",
+    "Cross-posting the same static frame across YouTube, TikTok, and Instagram Reels without platform-specific cropping kills reach."
   ],
-  "hook_style_guidance": "Write Frame-1 hooks that name the streamer and describe a specific chaotic GTA 6 event happening in the first second, avoiding vague setup or all-caps spam.",
-  "daily_brief": "The ohnepixel bridge clip hit 10272 views proving short chaotic moments win, while 30 second all-caps xqc clips got zero views showing slow buildup fails. Tomorrow cut all clips to 15-20 seconds with specific streamer names and instant action in the first frame.",
+  "hook_style_guidance": "Lead with the specific failure, glitch, or physical action in Frame 1; never start with setup dialogue or menu screens.",
+  "daily_brief": "The xqc 'getting wrecked' clip proved that 14-20s failure hooks dominate across TikTok and YouTube; the 0-view massagator and flying kick flops prove 30s static clips must be rejected. Tomorrow: prioritize sub-20s conflict clips from xqc and kaicenat sources only.",
   "scorecard_snapshot": {
     "total_clips_live": 37,
-    "median_clip_views": 287,
+    "median_clip_views": 336,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {

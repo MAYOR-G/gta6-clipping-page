@@ -686,6 +686,42 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-040 — @jasontheween (Stream Clipper 17.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-29 01:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 17.10s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `HELICOPTERS CHASING PLAYER`
+- **YouTube Shorts Title:** `GTA 6 player gets chased by helicopters on rooftop`
+- **Punchline:** `NOW THEY'RE ANGRY`
+- **Source URL & Created At:** `https://www.twitch.tv/jasontheween/clip/PluckySpunkyAyeayeSeemsGood-KDNey2Ju1DEW_k41` (2026-11-28T23:44:25Z)
+- **Credit:** `@jasontheween (Twitch)`
+- **Proof Frame:** `proofs/GTA-040_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `this chase got intense fast`
+
+---
+
+
+### GTA-041 — @fanum (Stream Clipper 21.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-29 04:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 21.10s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `GTA 6 CHAOS HIT INSTANTLY`
+- **YouTube Shorts Title:** `@fanum couldn't survive 5 seconds in GTA 6`
+- **Punchline:** `ZERO CHILL ON STREAM`
+- **Source URL & Created At:** `https://www.twitch.tv/fanum/clip/SolidCaringBillEleGiggle-pC1b6FrFdcQw1rXt` (2026-11-28T23:44:25Z)
+- **Credit:** `@fanum (Twitch)`
+- **Proof Frame:** `proofs/GTA-041_proof.png`
+- **Send Test:** Send to your gaming friend: 'bro watch his face at the end'
+- **IG First Comment:** `Be honest, how would you have reacted right there?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*

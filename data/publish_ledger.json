@@ -1228,6 +1228,78 @@
       "scheduled_time_utc": "2026-11-28T15:30:00+00:00",
       "created_at_utc": "2026-11-28T01:38:48.159861+00:00",
       "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-040",
+      "platform": "instagram",
+      "account_id": "clip-ig-unconfigured",
+      "backend": "queue",
+      "video_sha256": "fc93ff273ee8f09b58b551fdb1b248ea12855f0437d50c7c50ffe230c9896565",
+      "caption_first_line": "guys reloading oh shit now they're angry",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-29T00:30:00+00:00",
+      "created_at_utc": "2026-11-28T23:45:33.565790+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-040",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "fc93ff273ee8f09b58b551fdb1b248ea12855f0437d50c7c50ffe230c9896565",
+      "caption_first_line": "guys reloading oh shit now they're angry",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-29T00:30:00+00:00",
+      "created_at_utc": "2026-11-28T23:45:33.565790+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-040",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "fc93ff273ee8f09b58b551fdb1b248ea12855f0437d50c7c50ffe230c9896565",
+      "caption_first_line": "guys reloading oh shit now they're angry",
+      "youtube_title": "GTA 6 player gets chased by helicopters on rooftop",
+      "scheduled_time_utc": "2026-11-29T00:30:00+00:00",
+      "created_at_utc": "2026-11-28T23:45:33.565790+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-041",
+      "platform": "instagram",
+      "account_id": "clip-ig-unconfigured",
+      "backend": "queue",
+      "video_sha256": "00e03f7eedb0dd32878c86cbd6652e89293b11afe271a11ed636b973615ebe52",
+      "caption_first_line": "gta 6 did not let him breathe \ud83d\udc80",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-29T03:30:00+00:00",
+      "created_at_utc": "2026-11-28T23:47:11.834661+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-041",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "00e03f7eedb0dd32878c86cbd6652e89293b11afe271a11ed636b973615ebe52",
+      "caption_first_line": "gta 6 did not let him breathe \ud83d\udc80",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-29T03:30:00+00:00",
+      "created_at_utc": "2026-11-28T23:47:11.834661+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-041",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "00e03f7eedb0dd32878c86cbd6652e89293b11afe271a11ed636b973615ebe52",
+      "caption_first_line": "gta 6 did not let him breathe \ud83d\udc80",
+      "youtube_title": "@fanum couldn't survive 5 seconds in GTA 6",
+      "scheduled_time_utc": "2026-11-29T03:30:00+00:00",
+      "created_at_utc": "2026-11-28T23:47:11.834661+00:00",
+      "status": "queued_local"
     }
   ]
 }

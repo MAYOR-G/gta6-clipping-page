@@ -119,6 +119,30 @@
         }
       ],
       "updated_at_utc": "2026-11-28T21:53:44.898206+00:00"
+    },
+    "2026-11-29": {
+      "date_wat": "2026-11-29",
+      "status": "partial",
+      "clips_delivered": 2,
+      "target_clips": 5,
+      "post_ids": [
+        "GTA-040",
+        "GTA-041"
+      ],
+      "slot_used": "19:19 WAT (Backup 3)",
+      "attempts": [
+        {
+          "at_utc": "2026-11-28T23:56:47.138201+00:00",
+          "slot_label": "19:19 WAT (Backup 3)",
+          "status": "partial",
+          "added_posts": [
+            "GTA-040",
+            "GTA-041"
+          ],
+          "note": "GTA-042 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-041).; GTA-042 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-041)."
+        }
+      ],
+      "updated_at_utc": "2026-11-28T23:56:47.138197+00:00"
     }
   }
 }

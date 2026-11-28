@@ -190,21 +190,21 @@
         "likes": 37,
         "shares": 0,
         "followers": 1,
-        "posts": 41
+        "posts": 43
       },
       "tiktok": {
-        "views": 10382,
+        "views": 10508,
         "likes": 152,
         "shares": 6,
         "followers": 0,
-        "posts": 42
+        "posts": 44
       },
       "instagram": {
-        "views": 3097,
+        "views": 3109,
         "likes": 25,
         "shares": 0,
         "followers": 1,
-        "posts": 42
+        "posts": 44
       }
     }
   }
