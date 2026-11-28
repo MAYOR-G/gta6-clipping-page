@@ -102,9 +102,16 @@
           "status": "completed",
           "added_posts": [],
           "note": "Skipped duplicate window (already dropped today)"
+        },
+        {
+          "at_utc": "2026-11-28T18:59:29.688673+00:00",
+          "slot_label": "12:17 WAT (Backup 1)",
+          "status": "completed",
+          "added_posts": [],
+          "note": "Skipped duplicate window (already dropped today)"
         }
       ],
-      "updated_at_utc": "2026-11-28T17:10:14.278216+00:00"
+      "updated_at_utc": "2026-11-28T18:59:29.688667+00:00"
     }
   }
 }
