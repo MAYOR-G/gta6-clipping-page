@@ -95,9 +95,16 @@
             "GTA-039"
           ],
           "note": "Delivered 5 clip(s)"
+        },
+        {
+          "at_utc": "2026-11-28T17:10:14.278221+00:00",
+          "slot_label": "09:37 WAT (Primary)",
+          "status": "completed",
+          "added_posts": [],
+          "note": "Skipped duplicate window (already dropped today)"
         }
       ],
-      "updated_at_utc": "2026-11-28T01:38:53.673286+00:00"
+      "updated_at_utc": "2026-11-28T17:10:14.278216+00:00"
     }
   }
 }
