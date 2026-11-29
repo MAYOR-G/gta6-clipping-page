@@ -1,36 +1,36 @@
 {
-  "updated_at_utc": "2026-11-29T17:10:34.868697+00:00",
-  "model_used": "nvidia/nemotron-3.5-lightning:free",
+  "updated_at_utc": "2026-11-29T20:42:01.631830+00:00",
+  "model_used": "nvidia/nemotron-3.5-super-vl:free",
   "min_virality_score": 7,
   "recommended_target_sec": 18,
   "priority_streamers": [
-    "xqc",
     "ohnepixel",
+    "xqc",
+    "jynxzi",
     "kaicenat",
     "caseoh",
-    "jynxzi",
     "hasanabi"
   ],
   "winning_patterns": [
-    "Hooks featuring immediate, high-stakes action (e.g., bridge collapse, helicopter explosion) capture attention within the first 2 seconds, driving completion rates above 50%",
-    "Medium-length clips (15-22s) outperform both short (<12s) and long (>30s) formats, achieving a median of 530.5 views versus 283 for longer segments, indicating viewers prefer complete but concise narratives",
-    "Clips starring high-velocity streamers like xQc and ohnepixel generate 2-8x more views than average, as their established audience drives immediate engagement and shareability"
+    "Short 12-22 second clips median 532 views vs medium 23-35 second clips median 283 views proves fast pacing wins",
+    "Specific outcome hooks like 'he lasted three seconds on that bridge' outperform generic titles by promising immediate payoff",
+    "YouTube Shorts drives 90% of top clip views while TikTok and Instagram act as secondary discovery layers"
   ],
   "avoid_patterns": [
-    "Static hook setups that delay action (e.g., hooks starting with 'this is a' or generic watch notifications) result in zero views, as seen in bottom-flop clips with no immediate visual trigger",
-    "30-second uncut segments without a clear punchline or joke cause viewer drop-off, with several clips hitting 0 views despite high view-count potential from the streamer's name",
-    "Clips focusing on niche GTA 6 scenes (e.g., strip club, massagator crashes) without a reacting personality's immediate response fail to retain the broader GTA audience"
+    "All-caps clickbait titles like 'XQC GTA 6 MASSAGGATOR BC CRASH' that read as spam and earned 0 views",
+    "Vague openers like 'this is a' with no payoff in the first 2 seconds that earned 1 view",
+    "30-second static reaction clips with no in-game chaos or destruction that flatlined at 0-2 views"
   ],
-  "hook_style_guidance": "Lead with the punchline or chaotic moment in Frame 1; the first 3 seconds must contain a verb of action (exploded, crashed, wrecked) to stop the scroll and signal GTA 6 context instantly",
-  "daily_brief": "The top performer was a 13.71s clip of ohnepixel lasting three seconds on a bridge, hitting 10,272 views; the biggest leak was a 30.04s xqc massagator crash clip with 0 views, proving length alone does not guarantee virality. Tomorrow's adjustment: target 18s with an immediate action hook and prioritize xQc/ohnepixel footage over niche scenes.",
+  "hook_style_guidance": "Write Frame-1 hooks as a specific, chaotic outcome in under 8 words that names the streamer and the exact GTA 6 disaster happening.",
+  "daily_brief": "The biggest win was ohnepixel's 13.71-second bridge clip hitting 10,272 views on YouTube Shorts. The biggest leak is 30-second all-caps reaction clips earning zero views across all platforms. Tomorrow, cut every clip to 15-22 seconds and lead with a specific streamer disaster hook.",
   "scorecard_snapshot": {
     "total_clips_live": 37,
-    "median_clip_views": 363,
+    "median_clip_views": 367,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
       "short_12_22s_count": 14,
-      "short_12_22s_median": 530.5,
+      "short_12_22s_median": 532.5,
       "medium_23_35s_count": 23,
       "medium_23_35s_median": 283
     }
