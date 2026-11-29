@@ -154,9 +154,16 @@
             "GTA-044"
           ],
           "note": "Delivered 3 clip(s)"
+        },
+        {
+          "at_utc": "2026-11-29T19:23:21.027359+00:00",
+          "slot_label": "12:17 WAT (Backup 1)",
+          "status": "completed",
+          "added_posts": [],
+          "note": "Skipped duplicate window (already dropped today)"
         }
       ],
-      "updated_at_utc": "2026-11-29T17:16:02.592664+00:00"
+      "updated_at_utc": "2026-11-29T19:23:21.027350+00:00"
     }
   }
 }
