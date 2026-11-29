@@ -1,36 +1,36 @@
 {
-  "updated_at_utc": "2026-11-28T23:44:23.768844+00:00",
-  "model_used": "nvidia/nemotron-3.5-lightning:free",
+  "updated_at_utc": "2026-11-29T07:41:30.030651+00:00",
+  "model_used": "nvidia/nemotron-3.5-super-vl:free",
   "min_virality_score": 7,
   "recommended_target_sec": 18,
   "priority_streamers": [
+    "ohnepixel",
+    "jynxzi",
     "xqc",
     "kaicenat",
-    "esfandtv",
-    "caseoh_",
-    "jasontheween",
-    "berleezy"
+    "caseoh",
+    "hasanabi"
   ],
   "winning_patterns": [
-    "Hooks that establish immediate conflict or failure ('he lasted three seconds on that bridge', 'xqc getting wrecked in gta 6') trigger instant curiosity and retention.",
-    "Clips under 20 seconds with high-action hooks ('lucia did not sign up for that jump') outperform static 30-second reaction shots by maintaining pace.",
-    "Platform-native formats (TikTok 906 views vs Instagram 158 views) reward vertical, fast-cut editing over static stream-facing frames."
+    "Short 12-22 second clips median 503 views vs medium 23-35 second clips median 283 views, proving faster pacing wins",
+    "Top clip GTA-001 used a specific outcome hook 'he lasted three seconds on that bridge' with 13.71s length and 10272 views",
+    "Winners featured immediate chaotic action like helicopter explosions and vehicle wrecks within the first 2 seconds rather than setup or talking"
   ],
   "avoid_patterns": [
-    "Hooks that are incomplete sentences or vague labels ('this is a') result in zero engagement and platform suppression.",
-    "30-second static clips of non-events (massagator crashes, flying kicks with 0 views) waste upload slots and algorithm trust.",
-    "Cross-posting the same static frame across YouTube, TikTok, and Instagram Reels without platform-specific cropping kills reach."
+    "Reject all-caps clickbait hooks like 'XQC GTA 6 MASSAGGATOR BC CRASH' which yielded 0 views",
+    "Reject vague incomplete hooks like 'this is a' which yielded 1 view",
+    "Reject 30-second clips with no immediate payoff as all bottom flops were 30.03-30.04 seconds"
   ],
-  "hook_style_guidance": "Lead with the specific failure, glitch, or physical action in Frame 1; never start with setup dialogue or menu screens.",
-  "daily_brief": "The xqc 'getting wrecked' clip proved that 14-20s failure hooks dominate across TikTok and YouTube; the 0-view massagator and flying kick flops prove 30s static clips must be rejected. Tomorrow: prioritize sub-20s conflict clips from xqc and kaicenat sources only.",
+  "hook_style_guidance": "Write Frame-1 hooks as specific, present-tense micro-stories with a named subject and immediate consequence, never generic titles or all-caps hype.",
+  "daily_brief": "The biggest win was ohnepixel's bridge clip hitting 10272 views with a 13.71 second specific outcome hook. The biggest leak is posting 30-second generic clips that get 0-2 views across all platforms. Tomorrow only post clips under 22 seconds with a named streamer and a visible disaster in the first 2 seconds.",
   "scorecard_snapshot": {
     "total_clips_live": 37,
-    "median_clip_views": 336,
+    "median_clip_views": 350,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
       "short_12_22s_count": 14,
-      "short_12_22s_median": 416.0,
+      "short_12_22s_median": 503.0,
       "medium_23_35s_count": 23,
       "medium_23_35s_median": 283
     }
