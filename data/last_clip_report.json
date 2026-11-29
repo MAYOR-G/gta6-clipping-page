@@ -1,13 +1,39 @@
 {
-  "generated_at_utc": "2026-11-28T23:56:47.137604+00:00",
-  "slot_label": "19:19 WAT (Backup 3)",
+  "generated_at_utc": "2026-11-29T17:16:02.592047+00:00",
+  "slot_label": "09:37 WAT (Primary)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-040",
-      "file": "GTA-040.mp4",
-      "streamer": "jasontheween",
+      "post_id": "GTA-042",
+      "file": "GTA-042.mp4",
+      "streamer": "penta",
+      "source_platform": "Twitch",
+      "duration_sec": 19.1,
+      "timestamp": "0.0s-20.0s",
+      "signals": [
+        "twitch_clip_views",
+        "audio_peak"
+      ],
+      "stranger_score": 9,
+      "virality_score": 9,
+      "has_captions": false,
+      "whisper_backend": "none",
+      "hook": "LUCIA CLIMBS EVERYTHING",
+      "yt_title": "GTA 6 Lucia climbs every wall in the city",
+      "campaign_check": {
+        "passed": true,
+        "campaign_id": null,
+        "checks": [],
+        "auto_fixes": []
+      },
+      "slot": "2026-11-29 19:30 WAT",
+      "telegram_delivered": true
+    },
+    {
+      "post_id": "GTA-043",
+      "file": "GTA-043.mp4",
+      "streamer": "fanum",
       "source_platform": "Twitch",
       "duration_sec": 17.1,
       "timestamp": "0.0s-14.0s",
@@ -15,45 +41,45 @@
         "twitch_clip_views",
         "audio_peak"
       ],
-      "stranger_score": 8,
-      "virality_score": 8,
+      "stranger_score": 7,
+      "virality_score": 6,
       "has_captions": false,
       "whisper_backend": "none",
-      "hook": "HELICOPTERS CHASING PLAYER",
-      "yt_title": "GTA 6 player gets chased by helicopters on rooftop",
+      "hook": "FIB SHOT IN GTA VI",
+      "yt_title": "Fanum reacts to wild GTA VI FIB moment",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-11-29 01:30 WAT",
+      "slot": "2026-11-29 22:30 WAT",
       "telegram_delivered": true
     },
     {
-      "post_id": "GTA-041",
-      "file": "GTA-041.mp4",
-      "streamer": "fanum",
+      "post_id": "GTA-044",
+      "file": "GTA-044.mp4",
+      "streamer": "kaicenat",
       "source_platform": "Twitch",
-      "duration_sec": 21.1,
-      "timestamp": "2.0s-20.0s",
+      "duration_sec": 23.1,
+      "timestamp": "0.0s-20.0s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
       ],
       "stranger_score": 7,
-      "virality_score": 7,
+      "virality_score": 6,
       "has_captions": false,
       "whisper_backend": "none",
-      "hook": "GTA 6 CHAOS HIT INSTANTLY",
-      "yt_title": "@fanum couldn't survive 5 seconds in GTA 6",
+      "hook": "TRUCK CRASHES IN GTA VI",
+      "yt_title": "Kai Cenat reacts to chaotic GTA VI truck moment",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-11-29 04:30 WAT",
+      "slot": "2026-11-30 01:30 WAT",
       "telegram_delivered": true
     }
   ]

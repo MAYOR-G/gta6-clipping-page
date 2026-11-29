@@ -213,21 +213,21 @@
         "likes": 37,
         "shares": 0,
         "followers": 1,
-        "posts": 43
+        "posts": 46
       },
       "tiktok": {
-        "views": 11055,
-        "likes": 157,
+        "views": 11291,
+        "likes": 162,
         "shares": 6,
         "followers": 0,
-        "posts": 44
+        "posts": 47
       },
       "instagram": {
-        "views": 3251,
-        "likes": 25,
+        "views": 3254,
+        "likes": 26,
         "shares": 0,
         "followers": 1,
-        "posts": 44
+        "posts": 47
       }
     }
   }

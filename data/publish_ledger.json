@@ -1300,6 +1300,114 @@
       "scheduled_time_utc": "2026-11-29T03:30:00+00:00",
       "created_at_utc": "2026-11-28T23:47:11.834661+00:00",
       "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-042",
+      "platform": "instagram",
+      "account_id": "clip-ig-unconfigured",
+      "backend": "queue",
+      "video_sha256": "a7ed7ee4251dcc4cf295ad542d08a50d17506e5b867843f20e137b84708233f4",
+      "caption_first_line": "lucia is just built different",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-29T18:30:00+00:00",
+      "created_at_utc": "2026-11-29T17:12:12.838437+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-042",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "a7ed7ee4251dcc4cf295ad542d08a50d17506e5b867843f20e137b84708233f4",
+      "caption_first_line": "lucia is just built different",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-29T18:30:00+00:00",
+      "created_at_utc": "2026-11-29T17:12:12.838437+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-042",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "a7ed7ee4251dcc4cf295ad542d08a50d17506e5b867843f20e137b84708233f4",
+      "caption_first_line": "lucia is just built different",
+      "youtube_title": "GTA 6 Lucia climbs every wall in the city",
+      "scheduled_time_utc": "2026-11-29T18:30:00+00:00",
+      "created_at_utc": "2026-11-29T17:12:12.838437+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-043",
+      "platform": "instagram",
+      "account_id": "clip-ig-unconfigured",
+      "backend": "queue",
+      "video_sha256": "2c36afaf1de91f08ac21588ed70c98718e76c4b5dc115bac317e806fb82169c3",
+      "caption_first_line": "fanum just saw something insane in gta 6",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-29T21:30:00+00:00",
+      "created_at_utc": "2026-11-29T17:13:36.223375+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-043",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "2c36afaf1de91f08ac21588ed70c98718e76c4b5dc115bac317e806fb82169c3",
+      "caption_first_line": "fanum just saw something insane in gta 6",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-29T21:30:00+00:00",
+      "created_at_utc": "2026-11-29T17:13:36.223375+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-043",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "2c36afaf1de91f08ac21588ed70c98718e76c4b5dc115bac317e806fb82169c3",
+      "caption_first_line": "fanum just saw something insane in gta 6",
+      "youtube_title": "Fanum reacts to wild GTA VI FIB moment",
+      "scheduled_time_utc": "2026-11-29T21:30:00+00:00",
+      "created_at_utc": "2026-11-29T17:13:36.223375+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-044",
+      "platform": "instagram",
+      "account_id": "clip-ig-unconfigured",
+      "backend": "queue",
+      "video_sha256": "7f5ad69356c0f7398717f3f14b095d39b9d1aeaa23451319e5e8885277e2ac7c",
+      "caption_first_line": "kai cenat watching gta vi gameplay",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-30T00:30:00+00:00",
+      "created_at_utc": "2026-11-29T17:15:56.676619+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-044",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "7f5ad69356c0f7398717f3f14b095d39b9d1aeaa23451319e5e8885277e2ac7c",
+      "caption_first_line": "kai cenat watching gta vi gameplay",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-11-30T00:30:00+00:00",
+      "created_at_utc": "2026-11-29T17:15:56.676619+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-044",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "7f5ad69356c0f7398717f3f14b095d39b9d1aeaa23451319e5e8885277e2ac7c",
+      "caption_first_line": "kai cenat watching gta vi gameplay",
+      "youtube_title": "Kai Cenat reacts to chaotic GTA VI truck moment",
+      "scheduled_time_utc": "2026-11-30T00:30:00+00:00",
+      "created_at_utc": "2026-11-29T17:15:56.676619+00:00",
+      "status": "queued_local"
     }
   ]
 }

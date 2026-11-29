@@ -722,6 +722,60 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-042 — @penta (Stream Clipper 19.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-29 19:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 19.10s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 9/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `LUCIA CLIMBS EVERYTHING`
+- **YouTube Shorts Title:** `GTA 6 Lucia climbs every wall in the city`
+- **Punchline:** `BETTER THAN PC`
+- **Source URL & Created At:** `https://www.twitch.tv/penta/clip/ApatheticAstuteCakeFutureMan-Z39fRtP9-2BReaAT` (2026-11-29T17:10:39Z)
+- **Credit:** `@penta (Twitch)`
+- **Proof Frame:** `proofs/GTA-042_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `who else wants to play as lucia`
+
+---
+
+
+### GTA-043 — @fanum (Stream Clipper 17.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-29 22:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 17.10s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `FIB SHOT IN GTA VI`
+- **YouTube Shorts Title:** `Fanum reacts to wild GTA VI FIB moment`
+- **Punchline:** `OH MY GOD`
+- **Source URL & Created At:** `https://www.twitch.tv/fanum/clip/PeacefulZealousClintLitFam-43T5AzzJlqeTZf5w` (2026-11-29T17:10:37Z)
+- **Credit:** `@fanum (Twitch)`
+- **Proof Frame:** `proofs/GTA-043_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `who else is hyped for gta 6`
+
+---
+
+
+### GTA-044 — @kaicenat (Stream Clipper 23.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-30 01:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 23.10s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `TRUCK CRASHES IN GTA VI`
+- **YouTube Shorts Title:** `Kai Cenat reacts to chaotic GTA VI truck moment`
+- **Punchline:** `STREAMER REACTS`
+- **Source URL & Created At:** `https://www.twitch.tv/kaicenat/clip/ClearAuspiciousHyenaOSkomodo-3dlrqqB8S9Tn5MWI` (2026-11-29T17:10:36Z)
+- **Credit:** `@kaicenat (Twitch)`
+- **Proof Frame:** `proofs/GTA-044_proof.png`
+- **Send Test:** Send to your gaming friend: 'bro watch his face at the end'
+- **IG First Comment:** `what do you think happens next`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*
