@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-30T08:42:10.153664+00:00",
+  "updated_at_utc": "2026-11-30T17:30:18.647775+00:00",
   "model_used": "nvidia/nemotron-3.5-super-vl:free",
   "min_virality_score": 7,
   "recommended_target_sec": 18,
@@ -12,25 +12,25 @@
     "hasanabi"
   ],
   "winning_patterns": [
-    "Short 13-20 second clips with immediate action payoff outperformed 30-second builds, with the 12-22s cohort median at 573 views versus 283 for 23-35s.",
-    "Specific narrative hooks referencing a named streamer and a concrete in-game failure (bridge survival, helicopter explosion, failed jump) drove 10x+ more views than generic title-case hype.",
-    "YouTube Shorts dominated total volume with 10,256 views and 35 live posts, while TikTok delivered the highest engagement rate with 163 likes and 6 shares across 31 posts."
+    "Short 12-22 second clips median 434 views vs 283 for medium 23-35s, proving fast pacing wins",
+    "Specific outcome hooks like he lasted three seconds on that bridge drove 10272 views by promising immediate payoff",
+    "YouTube dominance for ohnepixel style clips with 9261 of 10272 views shows platform-specific viral potential for bridge chaos moments"
   ],
   "avoid_patterns": [
-    "Reject all-caps clickbait hooks like XQC GTA 6 MASSAGGATOR BC CRASH that generated zero views across all platforms.",
-    "Reject vague setup-only hooks such as this is a or GTA 6 STRIP CLUB SCENE that fail to show immediate chaos or consequence within the first 3 seconds.",
-    "Reject 30-second clips with slow introductions, as every bottom flop in the dataset ran 30.03-30.05 seconds and earned 0-2 views."
+    "All caps clickbait hooks like XQC GTA 6 MASSAGGATOR BC CRASH that received 0 views across all platforms",
+    "Generic police chase hooks like HE RAN FROM POLICE with no specific outcome or personality moment",
+    "30 second clips from lower tier streamers that consistently flatlined at zero views"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as a single present-tense sentence naming the streamer and a specific GTA 6 disaster, avoiding all caps and vague setup phrases.",
-  "daily_brief": "The ohnepixel bridge clip was the biggest win at 10,272 views because it used a specific 13-second hook with instant action. The biggest leak is posting 30-second generic clips that earn zero views, so tomorrow cut every clip to under 22 seconds and lead with a named streamer failing in GTA 6.",
+  "hook_style_guidance": "Write Frame-1 hooks as specific, low-stakes outcomes in under 8 words that promise a visible disaster or survival moment within the first 3 seconds.",
+  "daily_brief": "The ohnepixel bridge clip was the biggest win at 10272 views while all caps generic flops leaked zero impressions. Tomorrow reject any hook longer than 8 words and cut every clip to 18 seconds or less.",
   "scorecard_snapshot": {
-    "total_clips_live": 37,
-    "median_clip_views": 400,
+    "total_clips_live": 42,
+    "median_clip_views": 319.0,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "short_12_22s_count": 14,
-      "short_12_22s_median": 573.0,
+      "short_12_22s_count": 19,
+      "short_12_22s_median": 434,
       "medium_23_35s_count": 23,
       "medium_23_35s_median": 283
     }
