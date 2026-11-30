@@ -1094,26 +1094,28 @@
     {
       "post_id": "GTA-036",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "e67310e1b628d4a7cc2449558c5d54cb7788d1096b5cda16baae507b8c823b50",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "5cdf7f861b754c836782329737fe09ebf530cde3abb1233da51673942e401bb1",
       "caption_first_line": "gta 6 gameplay looks wild",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T06:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T03:30:00+00:00",
       "created_at_utc": "2026-11-28T01:33:09.663865+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d7556c3d0ea004fef494f"
     },
     {
       "post_id": "GTA-036",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "e67310e1b628d4a7cc2449558c5d54cb7788d1096b5cda16baae507b8c823b50",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "5cdf7f861b754c836782329737fe09ebf530cde3abb1233da51673942e401bb1",
       "caption_first_line": "gta 6 gameplay looks wild",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T06:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T03:30:00+00:00",
       "created_at_utc": "2026-11-28T01:33:09.663865+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d7556c3d0ea004fef494f"
     },
     {
       "post_id": "GTA-036",
@@ -1130,26 +1132,28 @@
     {
       "post_id": "GTA-037",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "292a9c372a8c0a873fd9be7f16de0372e57fab0ea41ecc36a2fece89feac31cc",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "326a44dc398016fed2a249263469b64acf2ae2af37f8436853123606e49ec3bf",
       "caption_first_line": "fanum couldnt escape the cops",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T09:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T06:30:00+00:00",
       "created_at_utc": "2026-11-28T01:34:34.881919+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d758b98772ff6fbef1edf"
     },
     {
       "post_id": "GTA-037",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "292a9c372a8c0a873fd9be7f16de0372e57fab0ea41ecc36a2fece89feac31cc",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "326a44dc398016fed2a249263469b64acf2ae2af37f8436853123606e49ec3bf",
       "caption_first_line": "fanum couldnt escape the cops",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T09:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T06:30:00+00:00",
       "created_at_utc": "2026-11-28T01:34:34.881919+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d758b98772ff6fbef1edf"
     },
     {
       "post_id": "GTA-037",
@@ -1166,26 +1170,28 @@
     {
       "post_id": "GTA-038",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "9e64036fa0ff32b55a4e8abf7fa5c8e3606d991e5526bf02e1d6fb165a31d56a",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "e655107803d7400f87b3324f80b2bd1861ce4af6d01d7c1d000246d2d96390cf",
       "caption_first_line": "darkviperau gta 6 jet ski chaos",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T12:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T09:30:00+00:00",
       "created_at_utc": "2026-11-28T01:36:10.224208+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d75ce98772ff6fbef1f1c"
     },
     {
       "post_id": "GTA-038",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "9e64036fa0ff32b55a4e8abf7fa5c8e3606d991e5526bf02e1d6fb165a31d56a",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "e655107803d7400f87b3324f80b2bd1861ce4af6d01d7c1d000246d2d96390cf",
       "caption_first_line": "darkviperau gta 6 jet ski chaos",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T12:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T09:30:00+00:00",
       "created_at_utc": "2026-11-28T01:36:10.224208+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d75ce98772ff6fbef1f1c"
     },
     {
       "post_id": "GTA-038",
@@ -1202,26 +1208,28 @@
     {
       "post_id": "GTA-039",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "d2adc944486c968e89d925d231ca6a3c4572c1e5f474c96c021025d3015a50d4",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "adcb3a92c84b80b31a62d9c856b4621b8b84d62e03e82190a9fee83355b24941",
       "caption_first_line": "he just ran from the cops",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T15:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T12:30:00+00:00",
       "created_at_utc": "2026-11-28T01:38:48.159861+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d762b98772ff6fbef2125"
     },
     {
       "post_id": "GTA-039",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "d2adc944486c968e89d925d231ca6a3c4572c1e5f474c96c021025d3015a50d4",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "adcb3a92c84b80b31a62d9c856b4621b8b84d62e03e82190a9fee83355b24941",
       "caption_first_line": "he just ran from the cops",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T15:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T12:30:00+00:00",
       "created_at_utc": "2026-11-28T01:38:48.159861+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d762b98772ff6fbef2125"
     },
     {
       "post_id": "GTA-039",
@@ -1238,26 +1246,28 @@
     {
       "post_id": "GTA-040",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "fc93ff273ee8f09b58b551fdb1b248ea12855f0437d50c7c50ffe230c9896565",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "7aa06a20fa66c492f60d30f4c06aea98a0bee9e0ea8ba32f1a949dcd54eea8cb",
       "caption_first_line": "guys reloading oh shit now they're angry",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-29T00:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T15:30:00+00:00",
       "created_at_utc": "2026-11-28T23:45:33.565790+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d764f98772ff6fbef218e"
     },
     {
       "post_id": "GTA-040",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "fc93ff273ee8f09b58b551fdb1b248ea12855f0437d50c7c50ffe230c9896565",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "7aa06a20fa66c492f60d30f4c06aea98a0bee9e0ea8ba32f1a949dcd54eea8cb",
       "caption_first_line": "guys reloading oh shit now they're angry",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-29T00:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T15:30:00+00:00",
       "created_at_utc": "2026-11-28T23:45:33.565790+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d764f98772ff6fbef218e"
     },
     {
       "post_id": "GTA-040",
@@ -1274,26 +1284,28 @@
     {
       "post_id": "GTA-041",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "00e03f7eedb0dd32878c86cbd6652e89293b11afe271a11ed636b973615ebe52",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "ecc43ae9e6a3052a35cf3cd690401172b2e5718818604978c75b2ebbe80bed91",
       "caption_first_line": "gta 6 did not let him breathe \ud83d\udc80",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-29T03:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T18:30:00+00:00",
       "created_at_utc": "2026-11-28T23:47:11.834661+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d768d3b210cb09c34d4f9"
     },
     {
       "post_id": "GTA-041",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "00e03f7eedb0dd32878c86cbd6652e89293b11afe271a11ed636b973615ebe52",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "ecc43ae9e6a3052a35cf3cd690401172b2e5718818604978c75b2ebbe80bed91",
       "caption_first_line": "gta 6 did not let him breathe \ud83d\udc80",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-29T03:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T18:30:00+00:00",
       "created_at_utc": "2026-11-28T23:47:11.834661+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d768d3b210cb09c34d4f9"
     },
     {
       "post_id": "GTA-041",
@@ -1310,26 +1322,28 @@
     {
       "post_id": "GTA-042",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "a7ed7ee4251dcc4cf295ad542d08a50d17506e5b867843f20e137b84708233f4",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "8db6d81a571245f479c79cfbcbc019fc79a600d231429f8a342df87c00676427",
       "caption_first_line": "lucia is just built different",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-29T18:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T21:30:00+00:00",
       "created_at_utc": "2026-11-29T17:12:12.838437+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d76b8f9a76069b6b86245"
     },
     {
       "post_id": "GTA-042",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "a7ed7ee4251dcc4cf295ad542d08a50d17506e5b867843f20e137b84708233f4",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "8db6d81a571245f479c79cfbcbc019fc79a600d231429f8a342df87c00676427",
       "caption_first_line": "lucia is just built different",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-29T18:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T21:30:00+00:00",
       "created_at_utc": "2026-11-29T17:12:12.838437+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d76b8f9a76069b6b86245"
     },
     {
       "post_id": "GTA-042",
@@ -1346,26 +1360,28 @@
     {
       "post_id": "GTA-043",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "2c36afaf1de91f08ac21588ed70c98718e76c4b5dc115bac317e806fb82169c3",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "4cfe7d0b5fd5894276db4cdda4e233b957b52718a8c6f0d93341cfe2301e1255",
       "caption_first_line": "fanum just saw something insane in gta 6",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-29T21:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T00:30:00+00:00",
       "created_at_utc": "2026-11-29T17:13:36.223375+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d76e09348645e106a96c8"
     },
     {
       "post_id": "GTA-043",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "2c36afaf1de91f08ac21588ed70c98718e76c4b5dc115bac317e806fb82169c3",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "4cfe7d0b5fd5894276db4cdda4e233b957b52718a8c6f0d93341cfe2301e1255",
       "caption_first_line": "fanum just saw something insane in gta 6",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-29T21:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T00:30:00+00:00",
       "created_at_utc": "2026-11-29T17:13:36.223375+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d76e09348645e106a96c8"
     },
     {
       "post_id": "GTA-043",
@@ -1382,26 +1398,28 @@
     {
       "post_id": "GTA-044",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "7f5ad69356c0f7398717f3f14b095d39b9d1aeaa23451319e5e8885277e2ac7c",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "6e7c2304c2dda211b34e2b0fdccba304e5322cca7876d5f8622c876181170a1d",
       "caption_first_line": "kai cenat watching gta vi gameplay",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T00:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T03:30:00+00:00",
       "created_at_utc": "2026-11-29T17:15:56.676619+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d7725e495aa9b97886cf6"
     },
     {
       "post_id": "GTA-044",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "7f5ad69356c0f7398717f3f14b095d39b9d1aeaa23451319e5e8885277e2ac7c",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "6e7c2304c2dda211b34e2b0fdccba304e5322cca7876d5f8622c876181170a1d",
       "caption_first_line": "kai cenat watching gta vi gameplay",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T00:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T03:30:00+00:00",
       "created_at_utc": "2026-11-29T17:15:56.676619+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d7725e495aa9b97886cf6"
     },
     {
       "post_id": "GTA-044",
@@ -1418,26 +1436,28 @@
     {
       "post_id": "GTA-045",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "801450dac4c49a94680ab7d02f3ac47d3bfff8f8e9f335d8a29e111dba31d203",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "fb18fe68d1a0643b96a19720b8474c21b3b626dcae33dc45eb04b02cf069063b",
       "caption_first_line": "kai cenat gta 6 parachute moment",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T03:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T06:30:00+00:00",
       "created_at_utc": "2026-11-30T00:25:23.101420+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d775d9348645e106a986c"
     },
     {
       "post_id": "GTA-045",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "801450dac4c49a94680ab7d02f3ac47d3bfff8f8e9f335d8a29e111dba31d203",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "fb18fe68d1a0643b96a19720b8474c21b3b626dcae33dc45eb04b02cf069063b",
       "caption_first_line": "kai cenat gta 6 parachute moment",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T03:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T06:30:00+00:00",
       "created_at_utc": "2026-11-30T00:25:23.101420+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d775d9348645e106a986c"
     },
     {
       "post_id": "GTA-045",
@@ -1454,26 +1474,28 @@
     {
       "post_id": "GTA-046",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "e64997a7c22371e6458ee9bbb74357f42437578dfa1fa7db9cf60c63f9f7bb2f",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "7f9ef32edd8380f906fa9c6f1cb4fb184581582cb738731e641502e2c79245e8",
       "caption_first_line": "fanum really entered his weight loss arc",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T06:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T09:30:00+00:00",
       "created_at_utc": "2026-11-30T00:26:38.257458+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d779aac1d06247473e1e3"
     },
     {
       "post_id": "GTA-046",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "e64997a7c22371e6458ee9bbb74357f42437578dfa1fa7db9cf60c63f9f7bb2f",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "7f9ef32edd8380f906fa9c6f1cb4fb184581582cb738731e641502e2c79245e8",
       "caption_first_line": "fanum really entered his weight loss arc",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T06:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T09:30:00+00:00",
       "created_at_utc": "2026-11-30T00:26:38.257458+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d779aac1d06247473e1e3"
     },
     {
       "post_id": "GTA-046",
@@ -1490,26 +1512,28 @@
     {
       "post_id": "GTA-047",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "4e2b8829f2e6eb0f0fe464fb9461ccbd954e7fcf3427367aed6c8e4689c932b4",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "08414f2602a7726ce08b16588e85298d8dcaf38f510b7534103a63937007e64e",
       "caption_first_line": "xqc reacting to gta 6 van",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T09:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T12:30:00+00:00",
       "created_at_utc": "2026-11-30T00:28:04.174912+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d77d0ac1d06247473e2aa"
     },
     {
       "post_id": "GTA-047",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "4e2b8829f2e6eb0f0fe464fb9461ccbd954e7fcf3427367aed6c8e4689c932b4",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "08414f2602a7726ce08b16588e85298d8dcaf38f510b7534103a63937007e64e",
       "caption_first_line": "xqc reacting to gta 6 van",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T09:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T12:30:00+00:00",
       "created_at_utc": "2026-11-30T00:28:04.174912+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d77d0ac1d06247473e2aa"
     },
     {
       "post_id": "GTA-047",
@@ -1526,26 +1550,28 @@
     {
       "post_id": "GTA-048",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "f9dd81be7df5620562ec5b4161b1b45116b263b9c6b172e7146e83207e35fbf1",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "dfbf71a3cd8ffdded552221ddcfaf9ff9eefe705ba2bdaea7085cee7ed966874",
       "caption_first_line": "hasan truck just flipped",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T12:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T15:30:00+00:00",
       "created_at_utc": "2026-11-30T00:29:04.788832+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d7802ac1d06247473e3ac"
     },
     {
       "post_id": "GTA-048",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "f9dd81be7df5620562ec5b4161b1b45116b263b9c6b172e7146e83207e35fbf1",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "dfbf71a3cd8ffdded552221ddcfaf9ff9eefe705ba2bdaea7085cee7ed966874",
       "caption_first_line": "hasan truck just flipped",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T12:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T15:30:00+00:00",
       "created_at_utc": "2026-11-30T00:29:04.788832+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d7802ac1d06247473e3ac"
     },
     {
       "post_id": "GTA-048",
@@ -1562,26 +1588,28 @@
     {
       "post_id": "GTA-049",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "633f1f3fc50369996e0d9ae8a71144608b3423873c4c1fbcfad7c45e34e882e4",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "fcb98737dbc41fedcb7b490e539ac071ab59ef2004141d419092ba392dd03a2b",
       "caption_first_line": "ohnepixel just saw this in gta 6",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T15:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T18:30:00+00:00",
       "created_at_utc": "2026-11-30T00:30:37.747764+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d782a9348645e106a9bc0"
     },
     {
       "post_id": "GTA-049",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "633f1f3fc50369996e0d9ae8a71144608b3423873c4c1fbcfad7c45e34e882e4",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "fcb98737dbc41fedcb7b490e539ac071ab59ef2004141d419092ba392dd03a2b",
       "caption_first_line": "ohnepixel just saw this in gta 6",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-30T15:30:00+00:00",
+      "scheduled_time_utc": "2026-12-02T18:30:00+00:00",
       "created_at_utc": "2026-11-30T00:30:37.747764+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d782a9348645e106a9bc0"
     },
     {
       "post_id": "GTA-049",

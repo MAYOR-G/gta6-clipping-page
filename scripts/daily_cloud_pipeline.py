@@ -839,9 +839,9 @@ def find_next_open_slot(now_wat: datetime, ledger_path: Path = DATA_DIR / "publi
             except Exception:
                 pass
 
-    # Scan the next 5 days of preferred WAT slots in chronological order
+    # Scan the next 21 days of preferred WAT slots in chronological order
     candidates: list[datetime] = []
-    for day_offset in range(0, 6):
+    for day_offset in range(0, 21):
         d = (now_wat + timedelta(days=day_offset)).date()
         for hour, minute in sorted(DAILY_WAT_SLOTS):
             dt_wat = datetime(d.year, d.month, d.day, hour, minute, tzinfo=WAT)
@@ -854,7 +854,8 @@ def find_next_open_slot(now_wat: datetime, ledger_path: Path = DATA_DIR / "publi
         if all(abs((cand_utc - b).total_seconds()) >= 2.6 * 3600 for b in booked_utc):
             return cand_wat.isoformat(), cand_wat.strftime("%Y-%m-%d"), cand_wat.strftime("%H:%M WAT")
 
-    fallback_wat = now_wat + timedelta(hours=3)
+    latest_booked = max(booked_utc).astimezone(WAT) if booked_utc else now_wat
+    fallback_wat = max(now_wat, latest_booked) + timedelta(hours=3)
     return fallback_wat.isoformat(), fallback_wat.strftime("%Y-%m-%d"), fallback_wat.strftime("%H:%M WAT")
 
 
