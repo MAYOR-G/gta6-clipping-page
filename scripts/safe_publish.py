@@ -283,6 +283,8 @@ def zernio_api_request(
     timeout: int = 60,
 ) -> dict[str, Any]:
     """Call Zernio REST API using Bearer auth without ever printing api_key."""
+    from urllib.error import HTTPError
+
     url = f"{api_url.rstrip('/')}/{path.lstrip('/')}"
     data = json.dumps(payload).encode("utf-8") if payload is not None else None
     headers = {
@@ -292,9 +294,17 @@ def zernio_api_request(
     if data is not None:
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=data, method=method, headers=headers)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        raw = resp.read().decode("utf-8")
-        return json.loads(raw) if raw.strip() else {}
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = resp.read().decode("utf-8")
+            return json.loads(raw) if raw.strip() else {}
+    except HTTPError as exc:
+        err_body = ""
+        try:
+            err_body = exc.read().decode("utf-8", errors="replace").strip()[:400]
+        except Exception:
+            pass
+        raise RuntimeError(f"Zernio HTTP {exc.code} on {method} {path}: {err_body}") from exc
 
 
 def zernio_list_accounts(api_url: str, api_key: str) -> list[dict[str, Any]]:
@@ -399,20 +409,11 @@ def zernio_schedule_post(
     scheduled_wat_str = eff_utc.astimezone(wat_tz).strftime("%Y-%m-%dT%H:%M:%S")
 
     platform_entries: list[dict[str, Any]] = []
+    has_tiktok = False
     for plat, acct_id in platform_accounts.items():
         entry: dict[str, Any] = {"platform": plat, "accountId": acct_id}
         if plat == "tiktok":
-            entry["platformSpecificData"] = {
-                "tiktokSettings": {
-                    "privacy_level": "PUBLIC_TO_EVERYONE",
-                    "allow_comment": True,
-                    "allow_duet": True,
-                    "allow_stitch": True,
-                    "content_preview_confirmed": True,
-                    "express_consent_given": True,
-                    "is_aigc": False,
-                }
-            }
+            has_tiktok = True
         elif plat == "instagram":
             ig_data: dict[str, Any] = {"thumbOffset": 250}
             if ig_first_comment:
@@ -432,6 +433,19 @@ def zernio_schedule_post(
         "scheduledFor": scheduled_wat_str,
         "timezone": tz_name,
     }
+    if has_tiktok:
+        payload["tiktokSettings"] = {
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "allow_comment": True,
+            "allow_duet": True,
+            "allow_stitch": True,
+            "commercial_content_type": "none",
+            "content_preview_confirmed": True,
+            "express_consent_given": True,
+            "media_type": "video",
+            "auto_add_music": False,
+            "video_made_with_ai": False,
+        }
     resp = zernio_api_request(api_url, api_key, "POST", "/posts", payload, timeout=60)
     post_obj = resp.get("post") if isinstance(resp.get("post"), dict) else (resp.get("data") if isinstance(resp.get("data"), dict) else resp)
     post_zernio_id = post_obj.get("_id") or post_obj.get("id") or ""

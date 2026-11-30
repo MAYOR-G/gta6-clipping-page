@@ -980,26 +980,28 @@
     {
       "post_id": "GTA-033",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "f10ad1c3a9497c4a51c4caa1b4435b62bc48f98efc8bcadc57737e4304ca944e",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "9870f24c1f0588726bdba08ebda780d5eed2e19b2b39437a7ecee0fdb34c4382",
       "caption_first_line": "she called the cops and got kicked",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-27T12:30:00+00:00",
+      "scheduled_time_utc": "2026-11-30T18:30:00+00:00",
       "created_at_utc": "2026-11-27T01:51:57.663250+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d717aaf2ffcd385849a29"
     },
     {
       "post_id": "GTA-033",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "f10ad1c3a9497c4a51c4caa1b4435b62bc48f98efc8bcadc57737e4304ca944e",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "9870f24c1f0588726bdba08ebda780d5eed2e19b2b39437a7ecee0fdb34c4382",
       "caption_first_line": "she called the cops and got kicked",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-27T12:30:00+00:00",
+      "scheduled_time_utc": "2026-11-30T18:30:00+00:00",
       "created_at_utc": "2026-11-27T01:51:57.663250+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d717aaf2ffcd385849a29"
     },
     {
       "post_id": "GTA-033",
@@ -1016,26 +1018,28 @@
     {
       "post_id": "GTA-034",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "773989c9e3b1cb7decbc723e8f7dbc6037d0d8d0f4334480d34748bc6979e736",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "927a8ae74cdd07a88f01d3f4dbf63c49cc98ab7e12540fc1d806ab5188ce3a32",
       "caption_first_line": "lacy watching gta 6 family moment",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-27T15:30:00+00:00",
+      "scheduled_time_utc": "2026-11-30T21:30:00+00:00",
       "created_at_utc": "2026-11-27T01:52:55.449655+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d71c0af2ffcd385849b18"
     },
     {
       "post_id": "GTA-034",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "773989c9e3b1cb7decbc723e8f7dbc6037d0d8d0f4334480d34748bc6979e736",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "927a8ae74cdd07a88f01d3f4dbf63c49cc98ab7e12540fc1d806ab5188ce3a32",
       "caption_first_line": "lacy watching gta 6 family moment",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-27T15:30:00+00:00",
+      "scheduled_time_utc": "2026-11-30T21:30:00+00:00",
       "created_at_utc": "2026-11-27T01:52:55.449655+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d71c0af2ffcd385849b18"
     },
     {
       "post_id": "GTA-034",
@@ -1052,26 +1056,28 @@
     {
       "post_id": "GTA-035",
       "platform": "instagram",
-      "account_id": "clip-ig-unconfigured",
-      "backend": "queue",
-      "video_sha256": "3cbd80e5c8eaecc78e462c067b9731018899c52a85c6427380bf95025c88fdcc",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "0363529ccb3513f98e59b5a3d68c441cd099218db9e9ff84620c03ba8aa9fac8",
       "caption_first_line": "jason please stop",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T03:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T00:30:00+00:00",
       "created_at_utc": "2026-11-28T01:31:27.715752+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d722b3de6cb5a04cd5647"
     },
     {
       "post_id": "GTA-035",
       "platform": "tiktok",
-      "account_id": "clip-tiktok-unconfigured",
-      "backend": "queue",
-      "video_sha256": "3cbd80e5c8eaecc78e462c067b9731018899c52a85c6427380bf95025c88fdcc",
+      "account_id": "6b0d70893f04e69a207e3acf",
+      "backend": "zernio",
+      "video_sha256": "0363529ccb3513f98e59b5a3d68c441cd099218db9e9ff84620c03ba8aa9fac8",
       "caption_first_line": "jason please stop",
       "youtube_title": null,
-      "scheduled_time_utc": "2026-11-28T03:30:00+00:00",
+      "scheduled_time_utc": "2026-12-01T00:30:00+00:00",
       "created_at_utc": "2026-11-28T01:31:27.715752+00:00",
-      "status": "queued_local"
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b0d722b3de6cb5a04cd5647"
     },
     {
       "post_id": "GTA-035",
