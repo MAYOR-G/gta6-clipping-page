@@ -71,6 +71,19 @@ BANNED_PHRASES = [
     r"\bdatamine(?:d|s)?\b",
     r"\bpirat(?:e|ed|ing)\b",
     r"\bexploit(?:s)?\b",
+    r"\bnsfw\b",
+    r"\bnude(?:s)?\b",
+    r"\bnudity\b",
+    r"\bnaked(?:ness)?\b",
+    r"\bstrip(?:per|s|ping)?\b",
+    r"\bstrip[\s-]?club\b",
+    r"\blap[\s-]?dance\b",
+    r"\btwerk(?:ing)?\b",
+    r"\blingerie\b",
+    r"\bbikini\b",
+    r"\btopless\b",
+    r"\bporn(?:o|ography)?\b",
+    r"\bonlyfans\b",
 ]
 
 ROOT_DIR = Path(__file__).resolve().parent.parent

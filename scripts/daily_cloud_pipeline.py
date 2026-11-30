@@ -95,7 +95,11 @@ DAILY_WAT_SLOTS = [
 ]
 
 UNSAFE_TITLE_RE = re.compile(
-    r"\b(nsfw|naked|strip|strip club|lap dance|private dance|bricked|sex|porn|boob|titty|onlyfans|ass|slur|leak|datamine|spoiler|ending|final mission|giveaway|no commentary|full game walkthrough)\b",
+    r"\b(nsfw|nude(?:s)?|nudity|naked(?:ness)?|strip(?:per|s|ping)?|strip[\s-]?club|"
+    r"lap[\s-]?dance|private[\s-]?dance|pole[\s-]?danc(?:e|ing)|twerk(?:ing)?|"
+    r"lingerie|bikini|underwear|thong|topless|bricked|sex(?:ual)?|porn(?:o|ography)?|"
+    r"boob(?:s)?|titt(?:y|ies)|onlyfans|hentai|gore|ass|slur|leak|datamine|spoiler|"
+    r"ending|final mission|giveaway|no commentary|full game walkthrough)\b",
     flags=re.IGNORECASE,
 )
 
@@ -484,11 +488,11 @@ def clean_burned_text(text: str, fallback: str) -> str:
 
 
 def build_4frame_strip_b64(video_path: Path, src_dur: float) -> str | None:
-    """Extract 4 frames (20%, 45%, 70%, 90%) into a compact 2x2 JPEG base64 string for fast free vision verification."""
+    """Extract 6 sequential frames (10%-94%) into a 3x2 JPEG base64 grid for vision & NSFW verification."""
     try:
-        grid = Image.new("RGB", (640, 360), (15, 15, 18))
-        positions = [(0, 0), (320, 0), (0, 180), (320, 180)]
-        fracs = (0.20, 0.45, 0.70, 0.90)
+        grid = Image.new("RGB", (960, 360), (15, 15, 18))
+        positions = [(0, 0), (320, 0), (640, 0), (0, 180), (320, 180), (640, 180)]
+        fracs = (0.10, 0.28, 0.46, 0.64, 0.82, 0.94)
         for (px, py), frac in zip(positions, fracs):
             ts = max(0.3, min(src_dur - 0.3, src_dur * frac))
             raw = subprocess.check_output([
@@ -692,11 +696,15 @@ def generate_copy_with_openrouter(
     guided by data/strategy.json from the self-improving AI optimizer.
     """
     handle_clean = re.sub(r"[^A-Za-z0-9_]", "", streamer.lower()) or "streamer"
+    title_unsafe = bool(UNSAFE_TITLE_RE.search(clip_title or ""))
     fallback = {
         "is_gta6": True,
+        "is_safe_for_tiktok_ig": not title_unsafe,
+        "nsfw_reason": "Unsafe title keyword" if title_unsafe else "",
+        "stranger_score": 7,
         "virality_score": 7,
-        "scene_energy": "high_action",
-        "reject_reason": "",
+        "scene_energy": "unsafe_nsfw" if title_unsafe else "high_action",
+        "reject_reason": "Unsafe title keyword" if title_unsafe else "",
         "game_detected": "GTA 6" if require_gta6 else "Gaming",
         "visual_summary": f"Clip from @{streamer}: {clip_title}",
         "hook": clean_burned_text("GTA 6 CHAOS HIT INSTANTLY" if require_gta6 else "THIS STREAMER MOMENT WENT WILD", "THIS STREAMER MOMENT WENT WILD"),
@@ -729,20 +737,21 @@ def generate_copy_with_openrouter(
     hook_guide = strat.get("hook_style_guidance") or "Lead with a punchy tension/irony hook that makes viewers stop scrolling."
 
     prompt = (
-        f"You are reviewing a 2x2 grid of 4 sequential frames from a gaming stream clip (today is Nov 2026 and GTA 6 just launched).\n"
+        f"You are reviewing a 3x2 grid of 6 sequential frames from a gaming stream clip (today is Nov 2026 and GTA 6 just launched).\n"
         f"Streamer: @{streamer} ({source_platform}). Original clip title: {clip_title!r}.\n"
         f"SELF-IMPROVING PAGE STRATEGY (learned from our live YouTube/TikTok/IG analytics):\n"
         f"- DOUBLE DOWN ON: {win_str}\n"
         f"- STRICTLY REJECT: {avoid_str}\n"
         f"- HOOK STYLE: {hook_guide}\n"
-        f"CRITICAL ACCURACY & VIRALITY RULES:\n"
-        f"1. Describe ONLY what is LITERALLY visible in the 4 frames. NEVER invent cars, driving, police, Lucia, Jason, or physics glitches if they are NOT actually visible on screen.\n"
-        f"2. Set is_gta6=true if the frames show Grand Theft Auto open-world gameplay (cars/highways, Vice City/Leonida/city streets, GTA characters/NPCs, police, open-world third-person/first-person GTA action — treat any modern GTA gameplay as is_gta6=true).\n"
-        f"3. Set is_gta6=false for football/soccer/FIFA pitches, sports games, CS/Valorant/FPS shooters, Fortnite, Minecraft/2D/horror games, pure IRL/Just Chatting streams without GTA gameplay, or menu-only screens.\n"
-        f"4. BE STRICT ON VIRALITY (virality_score 1-10 & scene_energy):\n"
+        f"CRITICAL SAFETY, ACCURACY & VIRALITY RULES:\n"
+        f"1. ZERO-TOLERANCE TIKTOK/IG SAFETY CHECK FIRST: Inspect ALL 6 frames AND the title closely. Set is_safe_for_tiktok_ig=false, scene_energy='unsafe_nsfw', and explain in nsfw_reason/reject_reason if ANY frame or text shows or suggests: full or partial nudity, bare breasts/chest (female), bare buttocks, strip clubs, pole dancing, lap dances, twerking, lingerie, bikinis/underwear/thongs as focus, bedroom/shower/sexualized scenes, sexually suggestive poses/gestures, or graphic gore/slurs. Even inside a video game (GTA 6 strip clubs, beach/club cutscenes, NPC outfits), if there is ANY risk of a TikTok or Instagram community guidelines warning or takedown, set is_safe_for_tiktok_ig=false.\n"
+        f"2. Describe ONLY what is LITERALLY visible in the 6 frames. NEVER invent cars, driving, police, Lucia, Jason, or physics glitches if they are NOT actually visible on screen.\n"
+        f"3. Set is_gta6=true if the frames show Grand Theft Auto open-world gameplay (cars/highways, Vice City/Leonida/city streets, GTA characters/NPCs, police, open-world third-person/first-person GTA action — treat any modern GTA gameplay as is_gta6=true).\n"
+        f"4. Set is_gta6=false for football/soccer/FIFA pitches, sports games, CS/Valorant/FPS shooters, Fortnite, Minecraft/2D/horror games, pure IRL/Just Chatting streams without GTA gameplay, or menu-only screens.\n"
+        f"5. BE STRICT ON VIRALITY (virality_score 1-10 & scene_energy):\n"
         f"   - Give 8-10 ('high_action' or 'funny_reaction') ONLY for visually gripping, chaotic, or laugh-out-loud moments (crashes, chases, explosions, wild NPC fights, robberies, hilarious physics fails, huge shocked streamer reaction).\n"
         f"   - Give 1-5 ('slow_menu' or 'boring_idle') for opening an in-game phone/map/UI, browsing menus/shops quietly, standing around talking, or slow walking/driving with no obvious chaos or visual payoff.\n"
-        f"Return STRICT JSON ONLY with keys: is_gta6 (boolean), virality_score (int 1-10), scene_energy ('high_action'|'funny_reaction'|'slow_menu'|'boring_idle'), reject_reason (string, empty if good), game_detected (short string), visual_summary (1 short sentence of what is literally on screen), hook, punchline, caption_line, ig_first_comment, send_test.\n"
+        f"Return STRICT JSON ONLY with keys: is_safe_for_tiktok_ig (boolean), nsfw_reason (string, empty if completely safe), is_gta6 (boolean), virality_score (int 1-10), scene_energy ('high_action'|'funny_reaction'|'slow_menu'|'boring_idle'|'unsafe_nsfw'), reject_reason (string, empty if good), game_detected (short string), visual_summary (1 short sentence of what is literally on screen), hook, punchline, caption_line, ig_first_comment, send_test.\n"
         f"Copy rules:\n"
         f"- hook: 4 to 7 words ALL CAPS, NO emoji, accurately matches what is ACTUALLY in the frames (include 'GTA 6' ONLY if is_gta6 is true).\n"
         f"- punchline: 2 to 5 words ALL CAPS, NO emoji, matching the actual reaction/moment.\n"
@@ -797,6 +806,10 @@ def generate_copy_with_openrouter(
                 v_score = 7
             scene_energy = str(parsed.get("scene_energy") or "high_action").strip().lower()
             reject_reason = str(parsed.get("reject_reason") or "").strip()
+            vis_summary = str(parsed.get("visual_summary") or clip_title).strip()
+            nsfw_reason = str(parsed.get("nsfw_reason") or "").strip()
+            raw_safe = parsed.get("is_safe_for_tiktok_ig", True)
+            is_safe = bool(raw_safe) if isinstance(raw_safe, bool) else str(raw_safe).strip().lower() not in ("false", "0", "no")
 
             hook = clean_burned_text(parsed.get("hook", ""), fallback["hook"])
             punch = clean_burned_text(parsed.get("punchline", ""), fallback["punchline"])
@@ -808,13 +821,25 @@ def generate_copy_with_openrouter(
             tag1 = "#gta6" if is_gta6 else f"#{re.sub(r'[^a-z0-9]', '', game_det.lower()) or 'gaming'}"
             tag3 = "#vicecity" if is_gta6 else ("#youtubeclips" if source_platform.lower() == "youtube" else "#twitchclips")
             caption = f"{cap_line}\n\nCredit: @{streamer} ({source_platform})\n\n{tag1} #{handle_clean} {tag3} #gaming #funnymoments"
+            if (
+                not is_safe
+                or scene_energy == "unsafe_nsfw"
+                or UNSAFE_TITLE_RE.search(f"{clip_title} {vis_summary} {hook} {punch} {cap_line} {nsfw_reason}")
+            ):
+                is_safe = False
+                scene_energy = "unsafe_nsfw"
+                nsfw_reason = nsfw_reason or reject_reason or "Flagged by Vision/NSFW safety check"
+                reject_reason = nsfw_reason
+
             return {
                 "is_gta6": is_gta6,
+                "is_safe_for_tiktok_ig": is_safe,
+                "nsfw_reason": nsfw_reason,
                 "virality_score": v_score,
                 "scene_energy": scene_energy,
                 "reject_reason": reject_reason,
                 "game_detected": "GTA 6" if is_gta6 else game_det,
-                "visual_summary": str(parsed.get("visual_summary") or clip_title).strip(),
+                "visual_summary": vis_summary,
                 "hook": hook,
                 "punchline": punch,
                 "caption": caption,
@@ -1162,10 +1187,16 @@ def main() -> int:
                 # Transcribe speech with word timestamps for kinetic captions + stranger scoring
                 transcript = transcribe_with_words(raw_mp4)
                 words = transcript.get("words") or []
+                transcript_text = transcript.get("text") or ""
                 print(f"[whisper] {post_id} @{streamer}: backend={transcript['backend']} words={len(words)}")
+                if UNSAFE_TITLE_RE.search(transcript_text):
+                    print(f"[skip] {cid} (@{streamer}) rejected by spoken transcript NSFW/safety check.")
+                    raw_mp4.unlink(missing_ok=True)
+                    seen_set.add(cid)
+                    continue
 
-                # Vision + transcript check on 4 real frames BEFORE cutting:
-                # scores stranger comprehension (0-10), verifies game, picks setup->payoff window, writes clean YT title!
+                # Vision + transcript check on 6 real frames BEFORE cutting:
+                # enforces TikTok/IG NSFW shield, verifies game, scores stranger comprehension, picks setup->payoff!
                 strip_b64 = build_4frame_strip_b64(raw_mp4, src_dur)
                 copy = score_moment_for_strangers(
                     streamer=streamer,
@@ -1181,11 +1212,18 @@ def main() -> int:
                 s_score = int(copy.get("stranger_score") or copy.get("virality_score") or 7)
                 v_score = int(copy.get("virality_score") or s_score)
                 s_energy = str(copy.get("scene_energy") or "high_action")
+                is_safe_social = bool(copy.get("is_safe_for_tiktok_ig", True))
                 print(
-                    f"[vision] {post_id} @{streamer}: is_gta6={copy['is_gta6']} ({copy['game_detected']}) | "
+                    f"[vision] {post_id} @{streamer}: safe={is_safe_social} is_gta6={copy['is_gta6']} ({copy['game_detected']}) | "
                     f"stranger={s_score}/10 virality={v_score}/10 ({s_energy}) | "
                     f"hook={copy['hook']!r} | yt_title={copy.get('yt_title','')!r}"
                 )
+                if not is_safe_social or s_energy == "unsafe_nsfw":
+                    reason = copy.get("nsfw_reason") or copy.get("reject_reason") or "unsafe/NSFW visuals or nudity risk"
+                    print(f"[skip] {cid} (@{streamer}) rejected by TikTok/IG NSFW shield: {reason}")
+                    raw_mp4.unlink(missing_ok=True)
+                    seen_set.add(cid)
+                    continue
                 if require_gta6 and not copy.get("is_gta6", True):
                     print(f"[skip] {cid} (@{streamer}) rejected by vision check: detected {copy['game_detected']!r}, not GTA 6.")
                     raw_mp4.unlink(missing_ok=True)
@@ -1197,7 +1235,7 @@ def main() -> int:
                     raw_mp4.unlink(missing_ok=True)
                     seen_set.add(cid)
                     continue
-                if UNSAFE_TITLE_RE.search(f"{copy.get('hook','')} {copy.get('visual_summary','')} {copy.get('caption','')}"):
+                if UNSAFE_TITLE_RE.search(f"{copy.get('hook','')} {copy.get('punchline','')} {copy.get('yt_title','')} {copy.get('visual_summary','')} {copy.get('caption','')}"):
                     print(f"[skip] {cid} (@{streamer}) rejected by content safety check on vision summary.")
                     raw_mp4.unlink(missing_ok=True)
                     seen_set.add(cid)
