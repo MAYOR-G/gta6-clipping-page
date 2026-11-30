@@ -85,3 +85,10 @@ Dated lessons from every research pass and 2-hour cycle, plus the active experim
 - **Priority Creators:** ohnepixel, jynxzi, xqc, kaicenat, caseoh, hasanabi
 - **Double Down:** Short 12-22 second clips median 503 views vs medium 23-35 second clips median 283 views, proving faster pacing wins; Top clip GTA-001 used a specific outcome hook 'he lasted three seconds on that bridge' with 13.71s length and 10272 views; Winners featured immediate chaotic action like helicopter explosions and vehicle wrecks within the first 2 seconds rather than setup or talking
 - **Reject / Avoid:** Reject all-caps clickbait hooks like 'XQC GTA 6 MASSAGGATOR BC CRASH' which yielded 0 views; Reject vague incomplete hooks like 'this is a' which yielded 1 view; Reject 30-second clips with no immediate payoff as all bottom flops were 30.03-30.04 seconds
+
+### AI Self-Improvement Review (2026-11-30)
+- **Model:** `nvidia/nemotron-3.5-super-vl:free` | **Virality Gate:** `>= 7/10`
+- **Brief:** The ohnepixel bridge clip was the biggest win with 10272 views from a 13.71 second specific hook. The biggest leak is 30-second generic clips getting 0-2 views across all platforms. Tomorrow cut all clips to 15 seconds max and only post hooks with named streamers and specific outcomes.
+- **Priority Creators:** ohnepixel, jynxzi, xqc, kaicenat, caseoh, hasanabi
+- **Double Down:** Short 12-22 second clips median 554 views vs medium 23-35 second clips median 283 views proves fast pacing wins; Specific outcome hooks like 'he lasted three seconds on that bridge' drive 10x views over generic titles; YouTube dominates total views at 10256 despite TikTok having higher likes, so prioritize YouTube Shorts distribution
+- **Reject / Avoid:** Reject all-caps clickbait hooks like 'XQC GTA 6 MASSAGGATOR BC CRASH' that received 0 views; Reject vague incomplete hooks like 'this is a' that received 1 view; Reject 30-second clips with no immediate payoff that consistently flopped at 0-2 views

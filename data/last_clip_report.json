@@ -1,64 +1,12 @@
 {
-  "generated_at_utc": "2026-11-29T17:16:02.592047+00:00",
-  "slot_label": "09:37 WAT (Primary)",
+  "generated_at_utc": "2026-11-30T00:30:43.414065+00:00",
+  "slot_label": "19:19 WAT (Backup 3)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-042",
-      "file": "GTA-042.mp4",
-      "streamer": "penta",
-      "source_platform": "Twitch",
-      "duration_sec": 19.1,
-      "timestamp": "0.0s-20.0s",
-      "signals": [
-        "twitch_clip_views",
-        "audio_peak"
-      ],
-      "stranger_score": 9,
-      "virality_score": 9,
-      "has_captions": false,
-      "whisper_backend": "none",
-      "hook": "LUCIA CLIMBS EVERYTHING",
-      "yt_title": "GTA 6 Lucia climbs every wall in the city",
-      "campaign_check": {
-        "passed": true,
-        "campaign_id": null,
-        "checks": [],
-        "auto_fixes": []
-      },
-      "slot": "2026-11-29 19:30 WAT",
-      "telegram_delivered": true
-    },
-    {
-      "post_id": "GTA-043",
-      "file": "GTA-043.mp4",
-      "streamer": "fanum",
-      "source_platform": "Twitch",
-      "duration_sec": 17.1,
-      "timestamp": "0.0s-14.0s",
-      "signals": [
-        "twitch_clip_views",
-        "audio_peak"
-      ],
-      "stranger_score": 7,
-      "virality_score": 6,
-      "has_captions": false,
-      "whisper_backend": "none",
-      "hook": "FIB SHOT IN GTA VI",
-      "yt_title": "Fanum reacts to wild GTA VI FIB moment",
-      "campaign_check": {
-        "passed": true,
-        "campaign_id": null,
-        "checks": [],
-        "auto_fixes": []
-      },
-      "slot": "2026-11-29 22:30 WAT",
-      "telegram_delivered": true
-    },
-    {
-      "post_id": "GTA-044",
-      "file": "GTA-044.mp4",
+      "post_id": "GTA-045",
+      "file": "GTA-045.mp4",
       "streamer": "kaicenat",
       "source_platform": "Twitch",
       "duration_sec": 23.1,
@@ -67,19 +15,123 @@
         "twitch_clip_views",
         "audio_peak"
       ],
-      "stranger_score": 7,
-      "virality_score": 6,
+      "stranger_score": 8,
+      "virality_score": 8,
       "has_captions": false,
       "whisper_backend": "none",
-      "hook": "TRUCK CRASHES IN GTA VI",
-      "yt_title": "Kai Cenat reacts to chaotic GTA VI truck moment",
+      "hook": "KAI CENAT GTA 6 PARACHUTE",
+      "yt_title": "Kai Cenat reacts to GTA 6 parachute landing",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-11-30 01:30 WAT",
+      "slot": "2026-11-30 04:30 WAT",
+      "telegram_delivered": true
+    },
+    {
+      "post_id": "GTA-046",
+      "file": "GTA-046.mp4",
+      "streamer": "fanum",
+      "source_platform": "Twitch",
+      "duration_sec": 25.1,
+      "timestamp": "0.0s-22.0s",
+      "signals": [
+        "twitch_clip_views",
+        "audio_peak"
+      ],
+      "stranger_score": 9,
+      "virality_score": 9,
+      "has_captions": false,
+      "whisper_backend": "none",
+      "hook": "FANUM GTA 6 WEIGHT LOSS",
+      "yt_title": "Fanum gets his GTA 6 character shredded in the gym",
+      "campaign_check": {
+        "passed": true,
+        "campaign_id": null,
+        "checks": [],
+        "auto_fixes": []
+      },
+      "slot": "2026-11-30 07:30 WAT",
+      "telegram_delivered": true
+    },
+    {
+      "post_id": "GTA-047",
+      "file": "GTA-047.mp4",
+      "streamer": "xqc",
+      "source_platform": "Twitch",
+      "duration_sec": 19.97,
+      "timestamp": "0.0s-18.0s",
+      "signals": [
+        "twitch_clip_views",
+        "audio_peak"
+      ],
+      "stranger_score": 7,
+      "virality_score": 6,
+      "has_captions": false,
+      "whisper_backend": "none",
+      "hook": "XQC GTA VAN CHAOS",
+      "yt_title": "xQc loses it over GTA 6 van physics",
+      "campaign_check": {
+        "passed": true,
+        "campaign_id": null,
+        "checks": [],
+        "auto_fixes": []
+      },
+      "slot": "2026-11-30 10:30 WAT",
+      "telegram_delivered": true
+    },
+    {
+      "post_id": "GTA-048",
+      "file": "GTA-048.mp4",
+      "streamer": "hasanabi",
+      "source_platform": "Twitch",
+      "duration_sec": 17.1,
+      "timestamp": "0.0s-14.0s",
+      "signals": [
+        "twitch_clip_views",
+        "audio_peak"
+      ],
+      "stranger_score": 8,
+      "virality_score": 9,
+      "has_captions": false,
+      "whisper_backend": "none",
+      "hook": "HASAN TRUCK FLIPS OVER",
+      "yt_title": "Hasan's truck flips over in GTA 6",
+      "campaign_check": {
+        "passed": true,
+        "campaign_id": null,
+        "checks": [],
+        "auto_fixes": []
+      },
+      "slot": "2026-11-30 13:30 WAT",
+      "telegram_delivered": true
+    },
+    {
+      "post_id": "GTA-049",
+      "file": "GTA-049.mp4",
+      "streamer": "ohnepixel",
+      "source_platform": "Twitch",
+      "duration_sec": 17.1,
+      "timestamp": "0.0s-14.0s",
+      "signals": [
+        "twitch_clip_views",
+        "audio_peak"
+      ],
+      "stranger_score": 9,
+      "virality_score": 9,
+      "has_captions": false,
+      "whisper_backend": "none",
+      "hook": "OHNEPIXEL GTA 6 CHARACTER FALLS",
+      "yt_title": "ohnepixel reacts to GTA 6 character falling flat",
+      "campaign_check": {
+        "passed": true,
+        "campaign_id": null,
+        "checks": [],
+        "auto_fixes": []
+      },
+      "slot": "2026-11-30 16:30 WAT",
       "telegram_delivered": true
     }
   ]

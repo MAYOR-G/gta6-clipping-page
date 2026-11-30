@@ -776,6 +776,96 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-045 — @kaicenat (Stream Clipper 23.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-30 04:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 23.10s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `KAI CENAT GTA 6 PARACHUTE`
+- **YouTube Shorts Title:** `Kai Cenat reacts to GTA 6 parachute landing`
+- **Punchline:** `HE IS SPEECHLESS`
+- **Source URL & Created At:** `https://www.twitch.tv/kaicenat/clip/ConcernedPerfectPineappleHumbleLife-e0amm06LFUbVsdSZ` (2026-11-30T00:22:32Z)
+- **Credit:** `@kaicenat (Twitch)`
+- **Proof Frame:** `proofs/GTA-045_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `watch the landing`
+
+---
+
+
+### GTA-046 — @fanum (Stream Clipper 25.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-30 07:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 25.10s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 9/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `FANUM GTA 6 WEIGHT LOSS`
+- **YouTube Shorts Title:** `Fanum gets his GTA 6 character shredded in the gym`
+- **Punchline:** `HE CAN DO IT`
+- **Source URL & Created At:** `https://www.twitch.tv/fanum/clip/GrossSucculentBatteryCharlieBitMe-r50u6d1caL4nONxq` (2026-11-30T00:22:35Z)
+- **Credit:** `@fanum (Twitch)`
+- **Proof Frame:** `proofs/GTA-046_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `jason from gta 6 aint ready for this`
+
+---
+
+
+### GTA-047 — @xqc (Stream Clipper 20.0s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-30 10:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 19.97s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `XQC GTA VAN CHAOS`
+- **YouTube Shorts Title:** `xQc loses it over GTA 6 van physics`
+- **Punchline:** `VAN WENT WILD`
+- **Source URL & Created At:** `https://www.twitch.tv/xqc/clip/HedonisticCallousPterodactylMau5-4jgSRTxjIeAdBhn1` (2026-11-30T00:22:32Z)
+- **Credit:** `@xqc (Twitch)`
+- **Proof Frame:** `proofs/GTA-047_proof.png`
+- **Send Test:** Send to your gaming friend: 'bro watch his face at the end'
+- **IG First Comment:** `source: @xqc`
+
+---
+
+
+### GTA-048 — @hasanabi (Stream Clipper 17.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-30 13:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 17.10s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `HASAN TRUCK FLIPS OVER`
+- **YouTube Shorts Title:** `Hasan's truck flips over in GTA 6`
+- **Punchline:** `OH NO`
+- **Source URL & Created At:** `https://www.twitch.tv/hasanabi/clip/EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK` (2026-11-30T00:22:32Z)
+- **Credit:** `@hasanabi (Twitch)`
+- **Proof Frame:** `proofs/GTA-048_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `source clip @hasanabi`
+
+---
+
+
+### GTA-049 — @ohnepixel (Stream Clipper 17.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-11-30 16:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 17.10s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 9/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `OHNEPIXEL GTA 6 CHARACTER FALLS`
+- **YouTube Shorts Title:** `ohnepixel reacts to GTA 6 character falling flat`
+- **Punchline:** `HE FELL DOWN`
+- **Source URL & Created At:** `https://www.twitch.tv/ohnepixel/clip/BrainyInventivePancakeBlargNaut-1vzg0cTEQah8H1y_` (2026-11-30T00:22:32Z)
+- **Credit:** `@ohnepixel (Twitch)`
+- **Proof Frame:** `proofs/GTA-049_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `source: @ohnepixel`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*

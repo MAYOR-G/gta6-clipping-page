@@ -229,6 +229,29 @@
         "followers": 1,
         "posts": 47
       }
+    },
+    "2026-11-30": {
+      "youtube": {
+        "views": 10256,
+        "likes": 37,
+        "shares": 0,
+        "followers": 1,
+        "posts": 51
+      },
+      "tiktok": {
+        "views": 11508,
+        "likes": 163,
+        "shares": 6,
+        "followers": 0,
+        "posts": 52
+      },
+      "instagram": {
+        "views": 3254,
+        "likes": 26,
+        "shares": 0,
+        "followers": 1,
+        "posts": 52
+      }
     }
   }
 }
