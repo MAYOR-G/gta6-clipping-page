@@ -236,6 +236,43 @@ def build_automation_status() -> dict[str, Any]:
         "attempts": [],
     }
     recent = [days[k] for k in sorted(days.keys(), reverse=True)[:14]]
+
+    ledger = json.loads(LEDGER_PATH.read_text(encoding="utf-8")) if LEDGER_PATH.exists() else {"entries": []}
+    zernio_entries = [
+        e for e in ledger.get("entries", [])
+        if e.get("backend") == "zernio" or e.get("status") == "scheduled_zernio"
+    ]
+    zernio_keys = {
+        (e.get("post_id"), (e.get("platform") or "").strip().lower())
+        for e in zernio_entries
+    }
+    backlog_pids: set[str] = set()
+    if SCOREBOARD_PATH.exists():
+        with SCOREBOARD_PATH.open("r", encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                pid = (r.get("post_id") or "").strip()
+                plat = (r.get("platform") or "").strip().lower()
+                if plat not in ("tiktok", "instagram"):
+                    continue
+                m = re.match(r"^GTA-(\d+)$", pid)
+                if not m or int(m.group(1)) < 33:
+                    continue
+                notes = r.get("notes") or ""
+                has_live = ("http" in notes) or any(
+                    (r.get(col) or "").strip() != ""
+                    for col in ("views_12h", "views_24h", "views_72h")
+                )
+                is_sched = (pid, plat) in zernio_keys or ("scheduled_zernio" in notes)
+                if not has_live and not is_sched:
+                    backlog_pids.add(pid)
+
+    auto_platforms = [
+        p.strip().lower()
+        for p in os.environ.get("ZERNIO_AUTO_PLATFORMS", "tiktok,instagram").split(",")
+        if p.strip()
+    ]
+    manual_platforms = [p for p in ("youtube", "tiktok", "instagram") if p not in auto_platforms]
+
     return {
         "today_wat": today_wat,
         "now_wat": now_wat.strftime("%Y-%m-%d %H:%M WAT"),
@@ -246,6 +283,14 @@ def build_automation_status() -> dict[str, Any]:
         "today_post_ids": today_rec.get("post_ids") or [],
         "schedule_windows": SCHEDULE_WINDOWS,
         "recent_drops": recent,
+        "auto_publish": {
+            "backend": os.environ.get("PUBLISHER_BACKEND", "queue").strip().lower() or "queue",
+            "zernio_configured": bool(os.environ.get("ZERNIO_API_KEY", "").strip()) or len(zernio_entries) > 0,
+            "auto_platforms": auto_platforms,
+            "manual_platforms": manual_platforms,
+            "zernio_scheduled_count": len(zernio_entries),
+            "backlog_tt_ig_clips": len(backlog_pids),
+        },
     }
 
 

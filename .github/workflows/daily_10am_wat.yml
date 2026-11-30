@@ -79,6 +79,15 @@ jobs:
           SCRAPE_CREATORS_API_KEY: ${{ secrets.SCRAPE_CREATORS_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          POSTIZ_API_KEY: ${{ secrets.POSTIZ_API_KEY }}
+          PUBLISHER_BACKEND: ${{ vars.PUBLISHER_BACKEND || 'queue' }}
+          ZERNIO_API_URL: ${{ vars.ZERNIO_API_URL || 'https://zernio.com/api/v1' }}
+          ZERNIO_AUTO_PLATFORMS: ${{ vars.ZERNIO_AUTO_PLATFORMS || 'tiktok,instagram' }}
+          ZERNIO_TIKTOK_ACCOUNT_ID: ${{ vars.ZERNIO_TIKTOK_ACCOUNT_ID }}
+          ZERNIO_IG_ACCOUNT_ID: ${{ vars.ZERNIO_IG_ACCOUNT_ID }}
+          ZERNIO_YOUTUBE_ACCOUNT_ID: ${{ vars.ZERNIO_YOUTUBE_ACCOUNT_ID }}
+          POSTIZ_API_URL: ${{ vars.POSTIZ_API_URL }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'nvidia/nemotron-3.5-super-vl:free' }}
           WHISPER_BACKEND: ${{ vars.WHISPER_BACKEND || 'auto' }}
           PAGE_NAME: ${{ vars.PAGE_NAME || 'Leonida Chaos' }}

@@ -241,6 +241,8 @@ def deliver_bundle(
     ig_fc = (manifests.get("instagram") or {}).get("ig_first_comment")
     yt_title = (manifests.get("youtube") or {}).get("youtube_title")
     platforms_str = ", ".join(p.upper() for p in manifests.keys())
+    auto_plats = [p.upper() for p, m in manifests.items() if m.get("status") == "scheduled_zernio"]
+    manual_plats = [p.upper() for p, m in manifests.items() if m.get("status") != "scheduled_zernio"]
     m_info = meta or {}
     quality_bits = []
     if m_info.get("stranger_score") is not None:
@@ -255,9 +257,14 @@ def deliver_bundle(
         f"CLIP {index} OF {total} — {post_id}",
         f"Recommended Post Time: {slot}",
         f"Platforms: {platforms_str}",
+    ]
+    if auto_plats:
+        header_lines.append(f"Auto-Scheduled (Zernio): {', '.join(auto_plats)}")
+        header_lines.append(f"Manual Post Needed: {', '.join(manual_plats) if manual_plats else 'None'}")
+    header_lines.extend([
         "YouTube Upload Checklist: Set Category = Gaming | Use YT Title message ONLY",
         "TikTok AI Label: OFF (Not AI-generated)",
-    ]
+    ])
     if quality_bits:
         header_lines.append(" | ".join(quality_bits))
     header_lines.append("==============================")
@@ -289,16 +296,21 @@ def deliver_bundle(
             dry_run=dry_run,
         )
 
-    # 7. Copy-Paste TikTok / Instagram Caption (clean standalone message so 1 tap copies it)
-    steps["7_caption_label"] = send_message(
-        f"TIKTOK & INSTAGRAM CAPTION ({post_id}) — tap message below:",
-        dry_run=dry_run,
+    need_manual_tt_ig = any(
+        p in ("tiktok", "instagram") and manifests[p].get("status") != "scheduled_zernio"
+        for p in manifests
     )
-    steps["8_caption"] = send_message(caption, dry_run=dry_run)
+    if need_manual_tt_ig or not yt_title:
+        # 7. Copy-Paste TikTok / Instagram Caption (clean standalone message so 1 tap copies it)
+        steps["7_caption_label"] = send_message(
+            f"TIKTOK & INSTAGRAM CAPTION ({post_id}) — tap message below:",
+            dry_run=dry_run,
+        )
+        steps["8_caption"] = send_message(caption, dry_run=dry_run)
 
-    # 9. Copy-Paste IG First Comment
-    if ig_fc:
-        steps["9_ig_first_comment"] = send_message(ig_fc, dry_run=dry_run)
+        # 9. Copy-Paste IG First Comment
+        if ig_fc:
+            steps["9_ig_first_comment"] = send_message(ig_fc, dry_run=dry_run)
 
     return {"post_id": post_id, "slot": slot, "steps": steps}
 

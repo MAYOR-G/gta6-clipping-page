@@ -886,15 +886,17 @@ def append_scoreboard_rows(
     platforms: list[str] | None = None,
     pillar: str = "stream_clipper_18s",
     extra_note: str = "",
+    status_by_platform: dict[str, str] | None = None,
 ) -> None:
     if not SCOREBOARD_PATH.exists():
         return
-    note_str = f"delivered_telegram | proof:{proof_rel}"
-    if extra_note:
-        note_str = f"{note_str} | {extra_note}"
     with SCOREBOARD_PATH.open("a", encoding="utf-8", newline="") as f:
         writer = csv.writer(f)
         for plat in (platforms or ["instagram", "tiktok", "youtube"]):
+            base_status = (status_by_platform or {}).get(plat) or "delivered_telegram"
+            note_str = f"{base_status} | proof:{proof_rel}"
+            if extra_note:
+                note_str = f"{note_str} | {extra_note}"
             writer.writerow([
                 post_id, date_str, time_str, plat, pillar, "stack_or_full",
                 hook, f"{length_sec:.2f}", credit,
@@ -1323,7 +1325,7 @@ def main() -> int:
                 if active_campaign and not camp_check["passed"]:
                     print(f"[warn] {post_id} campaign check flags: {camp_check['checks']}", file=sys.stderr)
 
-                # Validate & queue through safe_publish.py (passing clean separate --yt-title!)
+                # Validate & publish/queue through safe_publish.py (Zernio auto-schedules TT+IG if configured; YT stays in Telegram)
                 pub_cmd = [
                     sys.executable, str(ROOT_DIR / "scripts/safe_publish.py"),
                     "--post-id", post_id,
@@ -1333,6 +1335,7 @@ def main() -> int:
                     "--platforms", *active_platforms,
                     "--scheduled-time", slot_iso,
                     "--ig-first-comment", copy["ig_first_comment"],
+                    "--fallback-queue",
                 ]
                 if args.dry_run:
                     pub_cmd.append("--dry-run")
@@ -1344,6 +1347,23 @@ def main() -> int:
                     raw_mp4.unlink(missing_ok=True)
                     out_mp4.unlink(missing_ok=True)
                     continue
+
+                pub_summary: dict[str, Any] = {}
+                try:
+                    pub_summary = json.loads(pub_res.stdout or "{}")
+                except Exception:
+                    pub_summary = {}
+                pub_results = pub_summary.get("results") or {}
+                zernio_platforms = [
+                    p for p, r in pub_results.items()
+                    if isinstance(r, dict) and r.get("status") == "scheduled_zernio"
+                ]
+                status_by_platform = {
+                    p: ("scheduled_zernio" if p in zernio_platforms else "delivered_telegram")
+                    for p in active_platforms
+                }
+                if pub_summary.get("zernio_fallback_reason"):
+                    print(f"[warn] {post_id} Zernio fallback -> queue ({pub_summary['zernio_fallback_reason']})", file=sys.stderr)
 
                 # Once safe_publish commits this post_id to the ledger, advance post_num so retries never collide
                 post_num += 1
@@ -1378,6 +1398,7 @@ def main() -> int:
                         platforms=["instagram", "tiktok", "youtube"],
                         pillar=f"stream_clipper_{int(round(target_sec))}s",
                         extra_note=f"stranger={s_score}/10 | captions={'yes' if srt_path else 'no'}",
+                        status_by_platform=status_by_platform,
                     )
                     append_log_entry(
                         post_id, f"{date_str} {time_str}", streamer, src_plat, clip_url,
@@ -1404,6 +1425,7 @@ def main() -> int:
                     "campaign_check": camp_check,
                     "slot": f"{date_str} {time_str}",
                     "telegram_delivered": delivered_tg,
+                    "zernio_platforms": zernio_platforms,
                 }
                 produced.append(item_record)
                 report_items.append(item_record)
@@ -1469,9 +1491,10 @@ def main() -> int:
             f"Total tracked views: {payload['totals']['views']:,} | Followers: {payload['totals']['followers']:,}",
         ]
         for p in produced:
+            z_tag = f" | Zernio auto: {'+'.join(x.upper() for x in p['zernio_platforms'])}" if p.get("zernio_platforms") else ""
             lines.append(
                 f"- {p['post_id']} (@{p['streamer']}, {p['duration_sec']}s, "
-                f"score {p['stranger_score']}/10, captions={'YES' if p['has_captions'] else 'NO'}) -> {p['slot']}"
+                f"score {p['stranger_score']}/10, captions={'YES' if p['has_captions'] else 'NO'}{z_tag}) -> {p['slot']}"
             )
         if not produced and failure_reasons:
             lines.append(f"Diagnostic (why 0 clips): {failure_reasons[0]}")
