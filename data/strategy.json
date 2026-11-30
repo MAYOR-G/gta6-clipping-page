@@ -1,38 +1,38 @@
 {
-  "updated_at_utc": "2026-11-30T17:30:18.647775+00:00",
+  "updated_at_utc": "2026-11-30T23:12:47.548449+00:00",
   "model_used": "nvidia/nemotron-3.5-super-vl:free",
   "min_virality_score": 7,
-  "recommended_target_sec": 18,
+  "recommended_target_sec": 15,
   "priority_streamers": [
     "ohnepixel",
     "jynxzi",
     "xqc",
     "kaicenat",
     "caseoh",
-    "hasanabi"
+    "fanum"
   ],
   "winning_patterns": [
-    "Short 12-22 second clips median 434 views vs 283 for medium 23-35s, proving fast pacing wins",
-    "Specific outcome hooks like he lasted three seconds on that bridge drove 10272 views by promising immediate payoff",
-    "YouTube dominance for ohnepixel style clips with 9261 of 10272 views shows platform-specific viral potential for bridge chaos moments"
+    "Short 13-18 second clips with immediate action hooks outperformed longer 30-second clips by 3x median views",
+    "Specific narrative hooks like 'lasted three seconds' or 'did not sign up for that jump' drove 10x more views than generic titles",
+    "YouTube Shorts dominated total views (10,466) while TikTok drove higher engagement (164 likes, 6 shares) per clip"
   ],
   "avoid_patterns": [
-    "All caps clickbait hooks like XQC GTA 6 MASSAGGATOR BC CRASH that received 0 views across all platforms",
-    "Generic police chase hooks like HE RAN FROM POLICE with no specific outcome or personality moment",
-    "30 second clips from lower tier streamers that consistently flatlined at zero views"
+    "Reject all-caps generic hooks like 'XQC GTA 6 MASSAGGATOR BC CRASH' which produced zero views across all platforms",
+    "Avoid 30-second clips with slow buildups; every zero-view flop was 17-30 seconds with delayed action",
+    "Do not post clips without a clear payoff or explosion in the first 3 seconds, as seen in the five 0-view flops"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as specific, low-stakes outcomes in under 8 words that promise a visible disaster or survival moment within the first 3 seconds.",
-  "daily_brief": "The ohnepixel bridge clip was the biggest win at 10272 views while all caps generic flops leaked zero impressions. Tomorrow reject any hook longer than 8 words and cut every clip to 18 seconds or less.",
+  "hook_style_guidance": "Write Frame-1 hooks as specific, curiosity-gap sentences naming the streamer and exact chaotic event, avoiding all-caps and generic gaming clich\u00e9s.",
+  "daily_brief": "The ohnepixel bridge clip hit 10,272 views with a 13.7-second specific hook, while five xQc and fanum clips with all-caps generic titles got zero views. Tomorrow, scout only high-energy GTA 6 streamers and cut every clip to 15 seconds or less with a specific narrative hook in the first frame.",
   "scorecard_snapshot": {
-    "total_clips_live": 42,
-    "median_clip_views": 319.0,
+    "total_clips_live": 47,
+    "median_clip_views": 285,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "short_12_22s_count": 19,
-      "short_12_22s_median": 434,
-      "medium_23_35s_count": 23,
-      "medium_23_35s_median": 283
+      "short_12_22s_count": 23,
+      "short_12_22s_median": 400,
+      "medium_23_35s_count": 24,
+      "medium_23_35s_median": 279.5
     }
   }
 }
