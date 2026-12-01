@@ -1,28 +1,28 @@
 {
-  "updated_at_utc": "2026-11-30T23:12:47.548449+00:00",
+  "updated_at_utc": "2026-12-01T00:09:43.974359+00:00",
   "model_used": "nvidia/nemotron-3.5-super-vl:free",
   "min_virality_score": 7,
-  "recommended_target_sec": 15,
+  "recommended_target_sec": 17,
   "priority_streamers": [
     "ohnepixel",
     "jynxzi",
     "xqc",
     "kaicenat",
     "caseoh",
-    "fanum"
+    "hasanabi"
   ],
   "winning_patterns": [
-    "Short 13-18 second clips with immediate action hooks outperformed longer 30-second clips by 3x median views",
-    "Specific narrative hooks like 'lasted three seconds' or 'did not sign up for that jump' drove 10x more views than generic titles",
-    "YouTube Shorts dominated total views (10,466) while TikTok drove higher engagement (164 likes, 6 shares) per clip"
+    "Short 13-18 second clips with immediate action hooks outperform longer 30 second clips by 43% in median views",
+    "Clips crediting ohnepixel generated 5136 average views versus 599 average views for xqc despite fewer total posts",
+    "Specific narrative hooks referencing named characters or exact events like bridge survival or helicopter explosions drive higher TikTok completion rates"
   ],
   "avoid_patterns": [
-    "Reject all-caps generic hooks like 'XQC GTA 6 MASSAGGATOR BC CRASH' which produced zero views across all platforms",
-    "Avoid 30-second clips with slow buildups; every zero-view flop was 17-30 seconds with delayed action",
-    "Do not post clips without a clear payoff or explosion in the first 3 seconds, as seen in the five 0-view flops"
+    "All-caps generic hooks such as XQC GTA 6 MASSAGGATOR BC CRASH or FANUM GOT BAD LUCK received zero views across all platforms",
+    "30 second clips with slow buildup and no immediate payoff consistently flopped with zero views",
+    "Police chase or helicopter scenes without a specific streamer reaction or named outcome failed to gain traction"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as specific, curiosity-gap sentences naming the streamer and exact chaotic event, avoiding all-caps and generic gaming clich\u00e9s.",
-  "daily_brief": "The ohnepixel bridge clip hit 10,272 views with a 13.7-second specific hook, while five xQc and fanum clips with all-caps generic titles got zero views. Tomorrow, scout only high-energy GTA 6 streamers and cut every clip to 15 seconds or less with a specific narrative hook in the first frame.",
+  "hook_style_guidance": "Write Frame-1 hooks as a specific, curiosity-gap sentence naming the streamer and the exact chaotic event in under 8 words.",
+  "daily_brief": "The ohnepixel bridge clip was the biggest win with 10272 views driven by a 13 second hook. The biggest leak is 30 second all-caps clips receiving zero views. Tomorrow cut all clips to 15-18 seconds and lead with named streamer action.",
   "scorecard_snapshot": {
     "total_clips_live": 47,
     "median_clip_views": 285,

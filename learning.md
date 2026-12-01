@@ -92,3 +92,10 @@ Dated lessons from every research pass and 2-hour cycle, plus the active experim
 - **Priority Creators:** ohnepixel, jynxzi, xqc, kaicenat, caseoh, hasanabi
 - **Double Down:** Short 12-22 second clips median 554 views vs medium 23-35 second clips median 283 views proves fast pacing wins; Specific outcome hooks like 'he lasted three seconds on that bridge' drive 10x views over generic titles; YouTube dominates total views at 10256 despite TikTok having higher likes, so prioritize YouTube Shorts distribution
 - **Reject / Avoid:** Reject all-caps clickbait hooks like 'XQC GTA 6 MASSAGGATOR BC CRASH' that received 0 views; Reject vague incomplete hooks like 'this is a' that received 1 view; Reject 30-second clips with no immediate payoff that consistently flopped at 0-2 views
+
+### AI Self-Improvement Review (2026-12-01)
+- **Model:** `nvidia/nemotron-3.5-super-vl:free` | **Virality Gate:** `>= 7/10`
+- **Brief:** The ohnepixel bridge clip was the biggest win with 10272 views driven by a 13 second hook. The biggest leak is 30 second all-caps clips receiving zero views. Tomorrow cut all clips to 15-18 seconds and lead with named streamer action.
+- **Priority Creators:** ohnepixel, jynxzi, xqc, kaicenat, caseoh, hasanabi
+- **Double Down:** Short 13-18 second clips with immediate action hooks outperform longer 30 second clips by 43% in median views; Clips crediting ohnepixel generated 5136 average views versus 599 average views for xqc despite fewer total posts; Specific narrative hooks referencing named characters or exact events like bridge survival or helicopter explosions drive higher TikTok completion rates
+- **Reject / Avoid:** All-caps generic hooks such as XQC GTA 6 MASSAGGATOR BC CRASH or FANUM GOT BAD LUCK received zero views across all platforms; 30 second clips with slow buildup and no immediate payoff consistently flopped with zero views; Police chase or helicopter scenes without a specific streamer reaction or named outcome failed to gain traction

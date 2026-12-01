@@ -1,138 +1,129 @@
 {
-  "generated_at_utc": "2026-11-30T00:30:43.414065+00:00",
-  "slot_label": "19:19 WAT (Backup 3)",
+  "generated_at_utc": "2026-12-01T00:21:07.247246+00:00",
+  "slot_label": "12:17 WAT (Backup 1)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-045",
-      "file": "GTA-045.mp4",
-      "streamer": "kaicenat",
+      "post_id": "GTA-050",
+      "file": "GTA-050.mp4",
+      "streamer": "darkviperau",
       "source_platform": "Twitch",
-      "duration_sec": 23.1,
-      "timestamp": "0.0s-20.0s",
+      "duration_sec": 20.5,
+      "timestamp": "10.0s-27.4s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
       ],
       "stranger_score": 8,
       "virality_score": 8,
-      "has_captions": false,
-      "whisper_backend": "none",
-      "hook": "KAI CENAT GTA 6 PARACHUTE",
-      "yt_title": "Kai Cenat reacts to GTA 6 parachute landing",
+      "has_captions": true,
+      "whisper_backend": "groq",
+      "hook": "DARKVIPER GTA VI GLITCH",
+      "yt_title": "DarkViperAU loses it over tiny GTA VI movement",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-11-30 04:30 WAT",
-      "telegram_delivered": true
+      "slot": "2026-12-02 22:30 WAT",
+      "telegram_delivered": true,
+      "zernio_platforms": [
+        "instagram",
+        "tiktok"
+      ]
     },
     {
-      "post_id": "GTA-046",
-      "file": "GTA-046.mp4",
-      "streamer": "fanum",
-      "source_platform": "Twitch",
-      "duration_sec": 25.1,
-      "timestamp": "0.0s-22.0s",
-      "signals": [
-        "twitch_clip_views",
-        "audio_peak"
-      ],
-      "stranger_score": 9,
-      "virality_score": 9,
-      "has_captions": false,
-      "whisper_backend": "none",
-      "hook": "FANUM GTA 6 WEIGHT LOSS",
-      "yt_title": "Fanum gets his GTA 6 character shredded in the gym",
-      "campaign_check": {
-        "passed": true,
-        "campaign_id": null,
-        "checks": [],
-        "auto_fixes": []
-      },
-      "slot": "2026-11-30 07:30 WAT",
-      "telegram_delivered": true
-    },
-    {
-      "post_id": "GTA-047",
-      "file": "GTA-047.mp4",
-      "streamer": "xqc",
-      "source_platform": "Twitch",
-      "duration_sec": 19.97,
-      "timestamp": "0.0s-18.0s",
-      "signals": [
-        "twitch_clip_views",
-        "audio_peak"
-      ],
-      "stranger_score": 7,
-      "virality_score": 6,
-      "has_captions": false,
-      "whisper_backend": "none",
-      "hook": "XQC GTA VAN CHAOS",
-      "yt_title": "xQc loses it over GTA 6 van physics",
-      "campaign_check": {
-        "passed": true,
-        "campaign_id": null,
-        "checks": [],
-        "auto_fixes": []
-      },
-      "slot": "2026-11-30 10:30 WAT",
-      "telegram_delivered": true
-    },
-    {
-      "post_id": "GTA-048",
-      "file": "GTA-048.mp4",
+      "post_id": "GTA-051",
+      "file": "GTA-051.mp4",
       "streamer": "hasanabi",
       "source_platform": "Twitch",
-      "duration_sec": 17.1,
-      "timestamp": "0.0s-14.0s",
+      "duration_sec": 24.47,
+      "timestamp": "8.5s-29.8s",
+      "signals": [
+        "twitch_clip_views",
+        "views:1067",
+        "audio_peak"
+      ],
+      "stranger_score": 8,
+      "virality_score": 8,
+      "has_captions": true,
+      "whisper_backend": "groq",
+      "hook": "HASAN GTA VI TRUCK MOMENT",
+      "yt_title": "Hasan reacts to GTA VI truck moment",
+      "campaign_check": {
+        "passed": true,
+        "campaign_id": null,
+        "checks": [],
+        "auto_fixes": []
+      },
+      "slot": "2026-12-03 01:30 WAT",
+      "telegram_delivered": true,
+      "zernio_platforms": [
+        "instagram",
+        "tiktok"
+      ]
+    },
+    {
+      "post_id": "GTA-052",
+      "file": "GTA-052.mp4",
+      "streamer": "zerkaa",
+      "source_platform": "Twitch",
+      "duration_sec": 15.1,
+      "timestamp": "3.3s-15.3s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
       ],
       "stranger_score": 8,
-      "virality_score": 9,
-      "has_captions": false,
-      "whisper_backend": "none",
-      "hook": "HASAN TRUCK FLIPS OVER",
-      "yt_title": "Hasan's truck flips over in GTA 6",
+      "virality_score": 8,
+      "has_captions": true,
+      "whisper_backend": "groq",
+      "hook": "ZERKAA HULK MISSION CHAOS",
+      "yt_title": "Zerkaa's Hulk mission goes completely wrong",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-11-30 13:30 WAT",
-      "telegram_delivered": true
+      "slot": "2026-12-03 04:30 WAT",
+      "telegram_delivered": true,
+      "zernio_platforms": [
+        "instagram",
+        "tiktok"
+      ]
     },
     {
-      "post_id": "GTA-049",
-      "file": "GTA-049.mp4",
-      "streamer": "ohnepixel",
+      "post_id": "GTA-053",
+      "file": "GTA-053.mp4",
+      "streamer": "agent00",
       "source_platform": "Twitch",
-      "duration_sec": 17.1,
-      "timestamp": "0.0s-14.0s",
+      "duration_sec": 15.1,
+      "timestamp": "5.5s-17.5s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
       ],
-      "stranger_score": 9,
-      "virality_score": 9,
-      "has_captions": false,
-      "whisper_backend": "none",
-      "hook": "OHNEPIXEL GTA 6 CHARACTER FALLS",
-      "yt_title": "ohnepixel reacts to GTA 6 character falling flat",
+      "stranger_score": 7,
+      "virality_score": 7,
+      "has_captions": true,
+      "whisper_backend": "groq",
+      "hook": "AGENT00 IS UNSTOPPABLE",
+      "yt_title": "Agent00 goes unstoppable in chaotic GTA VI moment",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-11-30 16:30 WAT",
-      "telegram_delivered": true
+      "slot": "2026-12-03 07:30 WAT",
+      "telegram_delivered": true,
+      "zernio_platforms": [
+        "instagram",
+        "tiktok"
+      ]
     }
   ]
 }

@@ -866,6 +866,78 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-050 — @darkviperau (Stream Clipper 20.5s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-02 22:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 20.50s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `DARKVIPER GTA VI GLITCH`
+- **YouTube Shorts Title:** `DarkViperAU loses it over tiny GTA VI movement`
+- **Punchline:** `PLEASE THANK YOU`
+- **Source URL & Created At:** `https://www.twitch.tv/darkviperau/clip/GoodLongDootPermaSmug-21k76cNbBv3QkZiY` (2026-12-01T00:09:45Z)
+- **Credit:** `@darkviperau (Twitch)`
+- **Proof Frame:** `proofs/GTA-050_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `full clip on twitch`
+
+---
+
+
+### GTA-051 — @hasanabi (Stream Clipper 24.5s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-03 01:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 24.47s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, views:1067, audio_peak
+- **Hook (Frame 1):** `HASAN GTA VI TRUCK MOMENT`
+- **YouTube Shorts Title:** `Hasan reacts to GTA VI truck moment`
+- **Punchline:** `SON OF A BITCH`
+- **Source URL & Created At:** `https://www.twitch.tv/hasanabi/clip/AltruisticCrackyEchidnaANELE-Ycfmd1FteqED-ajQ` (2026-12-01T00:09:45Z)
+- **Credit:** `@hasanabi (Twitch)`
+- **Proof Frame:** `proofs/GTA-051_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `source: @hasanabi`
+
+---
+
+
+### GTA-052 — @zerkaa (Stream Clipper 15.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-03 04:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 15.10s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `ZERKAA HULK MISSION CHAOS`
+- **YouTube Shorts Title:** `Zerkaa's Hulk mission goes completely wrong`
+- **Punchline:** `SHE DREW FOR A GUN`
+- **Source URL & Created At:** `https://www.twitch.tv/zerkaa/clip/CrepuscularBeautifulMushroomEagleEye-_Fp0930eMPfXYcgJ` (2026-12-01T00:09:45Z)
+- **Credit:** `@zerkaa (Twitch)`
+- **Proof Frame:** `proofs/GTA-052_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `zerkaa hulk mission chaos`
+
+---
+
+
+### GTA-053 — @agent00 (Stream Clipper 15.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-03 07:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 15.10s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `AGENT00 IS UNSTOPPABLE`
+- **YouTube Shorts Title:** `Agent00 goes unstoppable in chaotic GTA VI moment`
+- **Punchline:** `FUCKING UNSTOPPABLE`
+- **Source URL & Created At:** `https://www.twitch.tv/agent00/clip/OddTentativeHyenaCorgiDerp-1lYr0I3ffhHrGWQs` (2026-12-01T00:09:46Z)
+- **Credit:** `@agent00 (Twitch)`
+- **Proof Frame:** `proofs/GTA-053_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `credit @agent00`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*
