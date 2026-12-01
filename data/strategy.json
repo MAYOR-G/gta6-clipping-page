@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-01T02:34:57.546023+00:00",
+  "updated_at_utc": "2026-12-01T05:06:14.604852+00:00",
   "model_used": "deterministic-fallback",
   "min_virality_score": 7,
   "recommended_target_sec": 18,
@@ -7,8 +7,8 @@
     "ohnepixel",
     "jynxzi",
     "caseoh",
-    "xqc",
-    "hasanabi"
+    "hasanabi",
+    "shotz"
   ],
   "winning_patterns": [
     "Instant-karma vehicle crashes, police chases, robberies, and explosive physics fails within the first 2 seconds",
@@ -23,13 +23,13 @@
   "hook_style_guidance": "Lead with an immediate tension/irony premise (4-7 ALL CAPS words) that sets up the visual payoff without describing it literally.",
   "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 total views. Prioritize high-action instant-karma & loud-reaction clips (>=7/10 virality) and reject slow menu/phone scenes.",
   "scorecard_snapshot": {
-    "total_clips_live": 49,
-    "median_clip_views": 285,
+    "total_clips_live": 50,
+    "median_clip_views": 284.0,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "short_12_22s_count": 23,
-      "short_12_22s_median": 400,
+      "short_12_22s_count": 24,
+      "short_12_22s_median": 417.5,
       "medium_23_35s_count": 26,
       "medium_23_35s_median": 275.0
     }
