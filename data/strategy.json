@@ -1,36 +1,35 @@
 {
-  "updated_at_utc": "2026-12-02T06:07:18.169344+00:00",
-  "model_used": "nvidia/nemotron-3.5-super-vl:free",
+  "updated_at_utc": "2026-12-02T09:07:23.565247+00:00",
+  "model_used": "deterministic-fallback",
   "min_virality_score": 7,
-  "recommended_target_sec": 15,
+  "recommended_target_sec": 18,
   "priority_streamers": [
     "ohnepixel",
     "jynxzi",
     "penta",
-    "xqc",
-    "kaicenat",
+    "shotz",
     "caseoh"
   ],
   "winning_patterns": [
-    "Short 13-18 second clips with immediate chaotic action outperform longer 30 second clips by nearly 2x median views",
-    "Hooks using first-person narrative like 'he lasted three seconds' drive higher YouTube dominance than all-caps streamer name titles",
-    "Specific vehicle or environmental destruction moments generate 5x more views than generic character reaction clips"
+    "Instant-karma vehicle crashes, police chases, robberies, and explosive physics fails within the first 2 seconds",
+    "High-energy shocked facecam reactions stacked cleanly in the top 40% frame",
+    "Tight comedic hooks that name a relatable fail or setup before the payoff hits"
   ],
   "avoid_patterns": [
-    "Reject all-caps clickbait hooks like 'OHNEPIXEL GTA 6 CHARACTER FALLS' which produced 0 views",
-    "Reject 30-second clips with slow buildup like 'XQC GTA 6 MASSAGGATOR BC CRASH' which produced 1 view",
-    "Reject generic character commentary hooks like 'lucia is just built different' which produced 1 view"
+    "Slow in-game phone/UI menus, inventory browsing, or reading text on screen",
+    "Aimless walking/driving with no climax, punchline, or sudden chaos",
+    "No-facecam gameplay or static Just Chatting commentary without GTA 6 action"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as specific, curiosity-driven micro-stories using present tense and named action rather than all-caps streamer names or generic reactions.",
-  "daily_brief": "The biggest win was a 13.71 second ohnepixel bridge clip hitting 10,272 views, while the biggest leak was a 30 second xqc crash clip hitting only 1 view. Tomorrow, cut all clips under 22 seconds and lead with the chaos in the first 2 seconds.",
+  "hook_style_guidance": "Lead with an immediate tension/irony premise (4-7 ALL CAPS words) that sets up the visual payoff without describing it literally.",
+  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 total views. Prioritize high-action instant-karma & loud-reaction clips (>=7/10 virality) and reject slow menu/phone scenes.",
   "scorecard_snapshot": {
-    "total_clips_live": 55,
-    "median_clip_views": 351,
+    "total_clips_live": 56,
+    "median_clip_views": 320.0,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "short_12_22s_count": 27,
-      "short_12_22s_median": 473,
+      "short_12_22s_count": 28,
+      "short_12_22s_median": 468.0,
       "medium_23_35s_count": 27,
       "medium_23_35s_median": 277
     }
