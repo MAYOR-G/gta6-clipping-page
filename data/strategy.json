@@ -1,37 +1,38 @@
 {
-  "updated_at_utc": "2026-12-01T13:46:45.343349+00:00",
-  "model_used": "deterministic-fallback",
+  "updated_at_utc": "2026-12-02T03:01:57.576911+00:00",
+  "model_used": "nvidia/nemotron-3.5-super-vl:free",
   "min_virality_score": 7,
   "recommended_target_sec": 18,
   "priority_streamers": [
     "ohnepixel",
     "jynxzi",
-    "shotz",
-    "caseoh",
-    "penta"
+    "penta",
+    "xqc",
+    "kaicenat",
+    "caseoh"
   ],
   "winning_patterns": [
-    "Instant-karma vehicle crashes, police chases, robberies, and explosive physics fails within the first 2 seconds",
-    "High-energy shocked facecam reactions stacked cleanly in the top 40% frame",
-    "Tight comedic hooks that name a relatable fail or setup before the payoff hits"
+    "Short 12-22 second clips with immediate action payoff outperformed 23-35 second clips by 180 views median, proving fast pacing beats slow buildup for faceless clipping pages.",
+    "Creator-driven chaos hooks like 'he lasted three seconds on that bridge' and 'that helicopter just exploded' drove 10x+ views over generic titles by promising specific, high-stakes moments within the first 2 seconds.",
+    "YouTube Shorts dominated total views (12,756 vs 4,080 IG) despite lower engagement, so prioritize YT distribution for reach while using TikTok for shareable streamer reactions."
   ],
   "avoid_patterns": [
-    "Slow in-game phone/UI menus, inventory browsing, or reading text on screen",
-    "Aimless walking/driving with no climax, punchline, or sudden chaos",
-    "No-facecam gameplay or static Just Chatting commentary without GTA 6 action"
+    "Reject clips longer than 30 seconds such as 'XQC GTA 6 MASSAGGATOR BC CRASH' and 'this is a' which earned 1-2 views due to slow setup and no immediate hook.",
+    "Avoid all-caps generic streamer name hooks like 'OHNEPIXEL GTA 6 CHARACTER FALLS' and 'KAI CENAT GTA 6 PARACHUTE' that flatlined at 0 views because they lack narrative tension.",
+    "Skip low-energy streamer moments with no crash, explosion, or fail\u2014CaseOh and EsfandTV clips with passive reactions earned 1-2 views and zero shares."
   ],
-  "hook_style_guidance": "Lead with an immediate tension/irony premise (4-7 ALL CAPS words) that sets up the visual payoff without describing it literally.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 total views. Prioritize high-action instant-karma & loud-reaction clips (>=7/10 virality) and reject slow menu/phone scenes.",
+  "hook_style_guidance": "Write Frame-1 hooks as specific, present-tense chaos promises (who + what disaster + timeframe) rather than streamer names or generic descriptions.",
+  "daily_brief": "The biggest win was GTA-001 hitting 10,272 views with a 13.71-second bridge fail hook, while the biggest leak was GTA-049 earning zero views despite a big streamer name because the hook was generic and the moment lacked stakes. Tomorrow, cut all clips to under 22 seconds, lead with a specific disaster in the first 2 seconds, and scout ohnepixel and jynxzi first for high-chaos GTA 6 moments.",
   "scorecard_snapshot": {
-    "total_clips_live": 50,
-    "median_clip_views": 332.0,
+    "total_clips_live": 54,
+    "median_clip_views": 359.5,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "short_12_22s_count": 24,
-      "short_12_22s_median": 497.5,
+      "short_12_22s_count": 27,
+      "short_12_22s_median": 460,
       "medium_23_35s_count": 26,
-      "medium_23_35s_median": 279.5
+      "medium_23_35s_median": 280.5
     }
   }
 }
