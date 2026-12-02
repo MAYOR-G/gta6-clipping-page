@@ -1,16 +1,46 @@
 {
-  "generated_at_utc": "2026-12-01T00:21:07.247246+00:00",
-  "slot_label": "12:17 WAT (Backup 1)",
+  "generated_at_utc": "2026-12-02T06:15:19.479263+00:00",
+  "slot_label": "09:37 WAT (Primary)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-050",
-      "file": "GTA-050.mp4",
+      "post_id": "GTA-054",
+      "file": "GTA-054.mp4",
+      "streamer": "ohnepixel",
+      "source_platform": "Twitch",
+      "duration_sec": 15.1,
+      "timestamp": "5.7s-17.7s",
+      "signals": [
+        "twitch_clip_views",
+        "audio_peak"
+      ],
+      "stranger_score": 8,
+      "virality_score": 8,
+      "has_captions": true,
+      "whisper_backend": "groq",
+      "hook": "HE REFUSES TO PAY 6K",
+      "yt_title": "He refuses to pay 6k for GTA 6 car repairs",
+      "campaign_check": {
+        "passed": true,
+        "campaign_id": null,
+        "checks": [],
+        "auto_fixes": []
+      },
+      "slot": "2026-12-03 10:30 WAT",
+      "telegram_delivered": true,
+      "zernio_platforms": [
+        "instagram",
+        "tiktok"
+      ]
+    },
+    {
+      "post_id": "GTA-055",
+      "file": "GTA-055.mp4",
       "streamer": "darkviperau",
       "source_platform": "Twitch",
-      "duration_sec": 20.5,
-      "timestamp": "10.0s-27.4s",
+      "duration_sec": 16.1,
+      "timestamp": "0.0s-13.0s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
@@ -19,106 +49,15 @@
       "virality_score": 8,
       "has_captions": true,
       "whisper_backend": "groq",
-      "hook": "DARKVIPER GTA VI GLITCH",
-      "yt_title": "DarkViperAU loses it over tiny GTA VI movement",
+      "hook": "JET SKI PLAYERS FALL OFF",
+      "yt_title": "Darkviperau jet ski players fall into GTA VI water",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-02 22:30 WAT",
-      "telegram_delivered": true,
-      "zernio_platforms": [
-        "instagram",
-        "tiktok"
-      ]
-    },
-    {
-      "post_id": "GTA-051",
-      "file": "GTA-051.mp4",
-      "streamer": "hasanabi",
-      "source_platform": "Twitch",
-      "duration_sec": 24.47,
-      "timestamp": "8.5s-29.8s",
-      "signals": [
-        "twitch_clip_views",
-        "views:1067",
-        "audio_peak"
-      ],
-      "stranger_score": 8,
-      "virality_score": 8,
-      "has_captions": true,
-      "whisper_backend": "groq",
-      "hook": "HASAN GTA VI TRUCK MOMENT",
-      "yt_title": "Hasan reacts to GTA VI truck moment",
-      "campaign_check": {
-        "passed": true,
-        "campaign_id": null,
-        "checks": [],
-        "auto_fixes": []
-      },
-      "slot": "2026-12-03 01:30 WAT",
-      "telegram_delivered": true,
-      "zernio_platforms": [
-        "instagram",
-        "tiktok"
-      ]
-    },
-    {
-      "post_id": "GTA-052",
-      "file": "GTA-052.mp4",
-      "streamer": "zerkaa",
-      "source_platform": "Twitch",
-      "duration_sec": 15.1,
-      "timestamp": "3.3s-15.3s",
-      "signals": [
-        "twitch_clip_views",
-        "audio_peak"
-      ],
-      "stranger_score": 8,
-      "virality_score": 8,
-      "has_captions": true,
-      "whisper_backend": "groq",
-      "hook": "ZERKAA HULK MISSION CHAOS",
-      "yt_title": "Zerkaa's Hulk mission goes completely wrong",
-      "campaign_check": {
-        "passed": true,
-        "campaign_id": null,
-        "checks": [],
-        "auto_fixes": []
-      },
-      "slot": "2026-12-03 04:30 WAT",
-      "telegram_delivered": true,
-      "zernio_platforms": [
-        "instagram",
-        "tiktok"
-      ]
-    },
-    {
-      "post_id": "GTA-053",
-      "file": "GTA-053.mp4",
-      "streamer": "agent00",
-      "source_platform": "Twitch",
-      "duration_sec": 15.1,
-      "timestamp": "5.5s-17.5s",
-      "signals": [
-        "twitch_clip_views",
-        "audio_peak"
-      ],
-      "stranger_score": 7,
-      "virality_score": 7,
-      "has_captions": true,
-      "whisper_backend": "groq",
-      "hook": "AGENT00 IS UNSTOPPABLE",
-      "yt_title": "Agent00 goes unstoppable in chaotic GTA VI moment",
-      "campaign_check": {
-        "passed": true,
-        "campaign_id": null,
-        "checks": [],
-        "auto_fixes": []
-      },
-      "slot": "2026-12-03 07:30 WAT",
+      "slot": "2026-12-03 13:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
         "instagram",

@@ -938,6 +938,42 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-054 — @ohnepixel (Stream Clipper 15.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-03 10:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 15.10s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `HE REFUSES TO PAY 6K`
+- **YouTube Shorts Title:** `He refuses to pay 6k for GTA 6 car repairs`
+- **Punchline:** `DRIVE IT LIKE THIS`
+- **Source URL & Created At:** `https://www.twitch.tv/ohnepixel/clip/PerfectLittleThymeOpieOP-6aymm1P3w8pY_smi` (2026-12-02T06:07:19Z)
+- **Credit:** `@ohnepixel (Twitch)`
+- **Proof Frame:** `proofs/GTA-054_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `he lasted three seconds`
+
+---
+
+
+### GTA-055 — @darkviperau (Stream Clipper 16.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-03 13:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 16.10s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `JET SKI PLAYERS FALL OFF`
+- **YouTube Shorts Title:** `Darkviperau jet ski players fall into GTA VI water`
+- **Punchline:** `INTO THE WATER`
+- **Source URL & Created At:** `https://www.twitch.tv/darkviperau/clip/ThoughtfulPiercingBarracudaNononoCat-SdbyuOgcx21xA8-P` (2026-12-02T06:07:22Z)
+- **Credit:** `@darkviperau (Twitch)`
+- **Proof Frame:** `proofs/GTA-055_proof.png`
+- **Send Test:** True
+- **IG First Comment:** `source: darkviperau twitch`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*

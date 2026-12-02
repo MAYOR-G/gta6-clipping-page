@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-02T03:01:57.576911+00:00",
+  "updated_at_utc": "2026-12-02T06:07:18.169344+00:00",
   "model_used": "nvidia/nemotron-3.5-super-vl:free",
   "min_virality_score": 7,
-  "recommended_target_sec": 18,
+  "recommended_target_sec": 15,
   "priority_streamers": [
     "ohnepixel",
     "jynxzi",
@@ -12,27 +12,27 @@
     "caseoh"
   ],
   "winning_patterns": [
-    "Short 12-22 second clips with immediate action payoff outperformed 23-35 second clips by 180 views median, proving fast pacing beats slow buildup for faceless clipping pages.",
-    "Creator-driven chaos hooks like 'he lasted three seconds on that bridge' and 'that helicopter just exploded' drove 10x+ views over generic titles by promising specific, high-stakes moments within the first 2 seconds.",
-    "YouTube Shorts dominated total views (12,756 vs 4,080 IG) despite lower engagement, so prioritize YT distribution for reach while using TikTok for shareable streamer reactions."
+    "Short 13-18 second clips with immediate chaotic action outperform longer 30 second clips by nearly 2x median views",
+    "Hooks using first-person narrative like 'he lasted three seconds' drive higher YouTube dominance than all-caps streamer name titles",
+    "Specific vehicle or environmental destruction moments generate 5x more views than generic character reaction clips"
   ],
   "avoid_patterns": [
-    "Reject clips longer than 30 seconds such as 'XQC GTA 6 MASSAGGATOR BC CRASH' and 'this is a' which earned 1-2 views due to slow setup and no immediate hook.",
-    "Avoid all-caps generic streamer name hooks like 'OHNEPIXEL GTA 6 CHARACTER FALLS' and 'KAI CENAT GTA 6 PARACHUTE' that flatlined at 0 views because they lack narrative tension.",
-    "Skip low-energy streamer moments with no crash, explosion, or fail\u2014CaseOh and EsfandTV clips with passive reactions earned 1-2 views and zero shares."
+    "Reject all-caps clickbait hooks like 'OHNEPIXEL GTA 6 CHARACTER FALLS' which produced 0 views",
+    "Reject 30-second clips with slow buildup like 'XQC GTA 6 MASSAGGATOR BC CRASH' which produced 1 view",
+    "Reject generic character commentary hooks like 'lucia is just built different' which produced 1 view"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as specific, present-tense chaos promises (who + what disaster + timeframe) rather than streamer names or generic descriptions.",
-  "daily_brief": "The biggest win was GTA-001 hitting 10,272 views with a 13.71-second bridge fail hook, while the biggest leak was GTA-049 earning zero views despite a big streamer name because the hook was generic and the moment lacked stakes. Tomorrow, cut all clips to under 22 seconds, lead with a specific disaster in the first 2 seconds, and scout ohnepixel and jynxzi first for high-chaos GTA 6 moments.",
+  "hook_style_guidance": "Write Frame-1 hooks as specific, curiosity-driven micro-stories using present tense and named action rather than all-caps streamer names or generic reactions.",
+  "daily_brief": "The biggest win was a 13.71 second ohnepixel bridge clip hitting 10,272 views, while the biggest leak was a 30 second xqc crash clip hitting only 1 view. Tomorrow, cut all clips under 22 seconds and lead with the chaos in the first 2 seconds.",
   "scorecard_snapshot": {
-    "total_clips_live": 54,
-    "median_clip_views": 359.5,
+    "total_clips_live": 55,
+    "median_clip_views": 351,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
       "short_12_22s_count": 27,
-      "short_12_22s_median": 460,
-      "medium_23_35s_count": 26,
-      "medium_23_35s_median": 280.5
+      "short_12_22s_median": 473,
+      "medium_23_35s_count": 27,
+      "medium_23_35s_median": 277
     }
   }
 }
