@@ -14,8 +14,8 @@
     },
     "tiktok": {
       "paused": true,
-      "until_utc": "2026-12-05T05:32:19.264492+00:00",
-      "reason": "14 consecutive 0-3 view posts after 8/day Zernio flood (GTA-039..GTA-052); 48h cooldown to clear TikTok spam throttle"
+      "until_utc": "2026-12-05T17:06:01.866715+00:00",
+      "reason": "2 consecutive stuck posts (tiktok:GTA-052:LIVE-006)"
     }
   },
   "last_profile_edit_utc": null,
@@ -30,7 +30,15 @@
       "action": "pause_tiktok",
       "until_utc": "2026-12-05T05:32:19.264492+00:00",
       "reason": "14 consecutive 0-3 view posts after 8/day Zernio flood (GTA-039..GTA-052); 48h cooldown to clear TikTok spam throttle"
+    },
+    {
+      "at_utc": "2026-12-03T17:06:01.866715+00:00",
+      "action": "auto_pause_tiktok_48h",
+      "pair": "tiktok:GTA-052:LIVE-006",
+      "until_utc": "2026-12-05T17:06:01.866715+00:00"
     }
   ],
-  "paused_pairs": []
+  "paused_pairs": [
+    "tiktok:GTA-052:LIVE-006"
+  ]
 }
