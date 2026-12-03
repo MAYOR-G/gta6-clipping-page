@@ -34,13 +34,14 @@ LEDGER_PATH = ROOT_DIR / "data" / "publish_ledger.json"
 PAUSE_PATH = ROOT_DIR / "data" / "pause_state.json"
 
 STUCK_PLAYS_THRESHOLD = 20
-STUCK_MIN_AGE_HOURS = 1.0
+STUCK_MIN_AGE_HOURS = 2.0
 STUCK_MIN_AGE_BY_PLATFORM = {
-    "instagram": 1.0,
-    "tiktok": 1.0,
-    "youtube": 12.0,  # New YouTube Shorts channels often take 2-12h for their first seed batch
+    "instagram": 2.0,
+    "tiktok": 2.0,
+    "youtube": 18.0,  # New YouTube Shorts channels often take 2-18h for their first seed batch
 }
-IG_CEILING_LOW = 190
+PAUSE_HOURS_ON_TWO_STUCK = 48.0  # 48h cooldown clears TikTok/IG spam throttles cleanly
+IG_CEILING_LOW = 120
 IG_CEILING_HIGH = 265
 IG_CEILING_STREAK = 4
 PLATFORMS = ("instagram", "tiktok", "youtube")
@@ -73,6 +74,14 @@ def parse_iso(val: str) -> datetime | None:
         return dt.astimezone(timezone.utc)
     except Exception:
         return None
+
+
+def parse_zernio_slot_utc(notes: str) -> datetime | None:
+    """Extract scheduled_zernio(YYYY-MM-DD HH:MM WAT) timestamp when backlog posts publish later than creation date."""
+    m = re.search(r"scheduled_zernio\((\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})\s*WAT\)", notes or "")
+    if not m:
+        return None
+    return parse_dt(m.group(1), m.group(2))
 
 
 def parse_first_read_utc(notes: str) -> datetime | None:
@@ -143,15 +152,21 @@ def run_health_check(
         views = latest_views(r)
         notes = r.get("notes") or ""
         is_live = ("http://" in notes or "https://" in notes) or (views is not None)
+        zernio_dt = parse_zernio_slot_utc(notes)
         first_seen = parse_first_read_utc(notes)
-        # If the user uploaded a clip after its recommended slot, measure age from when it was first seen live
-        effective_dt = max(dt, first_seen) if (dt and first_seen) else (first_seen or dt)
+        # Measure publish time accurately: prefer Zernio slot timestamp, or scheduled dt if already past & bound via Zernio
+        if zernio_dt:
+            effective_dt = zernio_dt
+        elif "scheduled_zernio" in notes and dt and dt <= now:
+            effective_dt = dt
+        else:
+            effective_dt = max(dt, first_seen) if (dt and first_seen) else (first_seen or dt)
         age_h = (now - effective_dt).total_seconds() / 3600.0 if effective_dt else 0.0
         min_age = STUCK_MIN_AGE_BY_PLATFORM.get(p, STUCK_MIN_AGE_HOURS)
         is_stuck = bool(is_live and views is not None and age_h >= min_age and views < STUCK_PLAYS_THRESHOLD)
         by_platform[p].append({
             "post_id": r.get("post_id"),
-            "dt_utc": dt.isoformat() if dt else None,
+            "dt_utc": effective_dt.isoformat() if effective_dt else (dt.isoformat() if dt else None),
             "age_hours": round(age_h, 2),
             "views": views,
             "is_live": is_live,
@@ -193,9 +208,12 @@ def run_health_check(
             if item["is_stuck"]:
                 stuck_posts.append({"platform": p, **item})
 
-        if live_posts and live_posts[-1]["is_stuck"]:
+        min_age = STUCK_MIN_AGE_BY_PLATFORM.get(p, STUCK_MIN_AGE_HOURS)
+        mature_posts = [x for x in live_posts if x["views"] is not None and x["age_hours"] >= min_age]
+
+        if mature_posts and mature_posts[-1]["is_stuck"]:
             platforms_with_stuck_latest.append(p)
-        if len(live_posts) >= 2 and live_posts[-1]["is_stuck"] and live_posts[-2]["is_stuck"]:
+        if len(mature_posts) >= 2 and mature_posts[-1]["is_stuck"] and mature_posts[-2]["is_stuck"]:
             platforms_two_in_a_row.append(p)
 
         if p == "instagram" and len(live_posts) >= IG_CEILING_STREAK:
@@ -229,16 +247,17 @@ def run_health_check(
         already_paused = set(pause_state.get("paused_pairs", []))
         newly_paused = False
         for p in platforms_two_in_a_row:
-            live_p = [x for x in by_platform[p] if x["is_live"]]
+            min_age = STUCK_MIN_AGE_BY_PLATFORM.get(p, STUCK_MIN_AGE_HOURS)
+            live_p = [x for x in by_platform[p] if x["is_live"] and x["views"] is not None and x["age_hours"] >= min_age]
             live_p.sort(key=lambda x: x["dt_utc"] or "")
             pair_key = f"{p}:{live_p[-2]['post_id']}:{live_p[-1]['post_id']}" if len(live_p) >= 2 else p
             if pair_key in already_paused:
                 continue
             actions.append(
-                f"PAUSE_PLATFORM: {p} has 2 stuck posts in a row ({pair_key}) -> pause {p} for 24h, keep other platforms running, flag human."
+                f"PAUSE_PLATFORM: {p} has 2 stuck posts in a row ({pair_key}) -> pause {p} for {int(PAUSE_HOURS_ON_TWO_STUCK)}h, keep other platforms running, flag human."
             )
             if apply_pauses:
-                until = (now + timedelta(hours=24)).isoformat()
+                until = (now + timedelta(hours=PAUSE_HOURS_ON_TWO_STUCK)).isoformat()
                 pause_state.setdefault("platforms", {})[p] = {
                     "paused": True,
                     "until_utc": until,
@@ -247,7 +266,7 @@ def run_health_check(
                 pause_state.setdefault("paused_pairs", []).append(pair_key)
                 pause_state.setdefault("history", []).append({
                     "at_utc": now.isoformat(),
-                    "action": f"auto_pause_{p}_24h",
+                    "action": f"auto_pause_{p}_{int(PAUSE_HOURS_ON_TWO_STUCK)}h",
                     "pair": pair_key,
                     "until_utc": until,
                 })
@@ -276,6 +295,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Run stuck-post health check per platform.")
     parser.add_argument("--apply-pauses", action="store_true", help="Automatically update data/pause_state.json if thresholds trip")
     parser.add_argument("--strict-auto-pause", action="store_true", help="Also allow global paused_all=True kill switch")
+    parser.add_argument("--notify-telegram", action="store_true", help="Send a Telegram alert if any platform is newly paused or stuck")
     parser.add_argument("--scoreboard", type=Path, default=SCOREBOARD_PATH)
     parser.add_argument("--ledger", type=Path, default=LEDGER_PATH)
     parser.add_argument("--pause-file", type=Path, default=PAUSE_PATH)
@@ -288,6 +308,18 @@ def main() -> int:
         apply_pauses=args.apply_pauses,
         strict_auto_pause=args.strict_auto_pause,
     )
+    if args.notify_telegram and (result.get("recommended_actions") or result.get("urgent_alert_even_overnight")):
+        try:
+            import os, sys
+            sys.path.insert(0, str(ROOT_DIR / "scripts"))
+            from telegram_deliver import send_message
+            if os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID"):
+                alert_lines = ["DISTRIBUTION HEALTH ALERT (Leonida Chaos):"] + [
+                    f"- {a}" for a in result.get("recommended_actions", [])
+                ]
+                send_message("\n".join(alert_lines))
+        except Exception:
+            pass
     print(json.dumps(result, indent=2))
     return 0
 

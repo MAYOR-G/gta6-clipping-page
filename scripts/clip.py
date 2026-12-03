@@ -73,6 +73,25 @@ EMOJI_RE = re.compile(
 )
 
 
+# Hard profanity censor for burned-in text (prevents TikTok/IG/YT OCR suppression or strikes)
+PROFANITY_BURN_RE = re.compile(
+    r"\b(motherfuck(?:er|ing|ed|s)?|fuck(?:ing|ed|er|s)?|shit(?:ty|ting|s)?|"
+    r"bitch(?:es|ing)?|nigg(?:a|as|er|ers)|cunt(?:s)?|pussy|dick(?:head|s)?|"
+    r"asshole(?:s)?|whore|slut)\b",
+    flags=re.IGNORECASE,
+)
+
+
+def censor_burned_profanity(text: str) -> str:
+    """Mask hard profanity in burned-in overlays/subtitles (e.g. FUCKING -> F***ING) to prevent FYF suppression."""
+    def _mask(m: re.Match[str]) -> str:
+        w = m.group(0)
+        if len(w) <= 3:
+            return w[0] + "*" * (len(w) - 1)
+        return w[0] + "***" + (w[-1] if len(w) >= 5 else "")
+    return PROFANITY_BURN_RE.sub(_mask, text or "")
+
+
 def assert_no_emoji(text: str, field_name: str) -> str:
     if EMOJI_RE.search(text or ""):
         raise ValueError(f"Emoji detected in burned-in text field '{field_name}': {text!r}. Remove emoji.")
@@ -331,7 +350,9 @@ def run_ffmpeg(cmd: list[str], quiet: bool = False) -> None:
 
 
 def build_base_video_filter(layout: str, facecam: list[int] | None, game: list[int] | None) -> str:
-    """Build filtergraph converting input [0:v] into 1080x1920 @ 30fps base canvas [basev]."""
+    """Build filtergraph converting input [0:v] into 1080x1920 @ 30fps base canvas [basev] with Originality Ladder polish."""
+    # Subtle color/contrast vibrancy boost + crisp accent divider sets transformed edits apart from raw Twitch rips
+    polish = "eq=contrast=1.06:saturation=1.10:brightness=0.01,unsharp=3:3:0.30"
     if layout == "stack":
         if not facecam or not game:
             raise ValueError("stack layout requires both 'facecam' [x,y,w,h] and 'game' [x,y,w,h]")
@@ -345,8 +366,9 @@ def build_base_video_filter(layout: str, facecam: list[int] | None, game: list[i
             f"[graw]crop={gw}:{gh}:{gx}:{gy},"
             f"scale={OUT_W}:{GAME_H}:force_original_aspect_ratio=increase,"
             f"crop={OUT_W}:{GAME_H},setsar=1[gbot];"
-            f"[ftop][gbot]vstack=inputs=2,"
-            f"drawbox=x=0:y={GAME_Y-2}:w={OUT_W}:h=4:color=white@0.85:t=fill[basev]"
+            f"[ftop][gbot]vstack=inputs=2,{polish},"
+            f"drawbox=x=0:y={GAME_Y-5}:w={OUT_W}:h=10:color=black@0.92:t=fill,"
+            f"drawbox=x=0:y={GAME_Y-2}:w={OUT_W}:h=4:color=0xFFE600@0.95:t=fill[basev]"
         )
     elif layout == "full":
         if game:
@@ -357,7 +379,7 @@ def build_base_video_filter(layout: str, facecam: list[int] | None, game: list[i
         return (
             f"[0:v]fps={FPS},{crop_part}"
             f"scale={OUT_W}:{OUT_H}:force_original_aspect_ratio=increase,"
-            f"crop={OUT_W}:{OUT_H},setsar=1[basev]"
+            f"crop={OUT_W}:{OUT_H},setsar=1,{polish}[basev]"
         )
     else:
         raise ValueError(f"Unsupported layout: {layout!r} (expected 'stack' or 'full')")
@@ -610,17 +632,17 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
         # 4. Generate all transparent PNG overlays (NEVER covering facecam y < 720)
         overlays: list[tuple[Path, float | None, float | None]] = []
 
-        # Permanent credit badge (top-right inside gameplay panel)
+        # Permanent credit badge (subtle top-left inside gameplay panel — zero collision with center captions or right-side app UI)
         credit_png = td_path / "ov_credit.png"
         render_text_overlay(
             f"Credit: {credit}",
             credit_png,
-            y_center=GAME_Y + 34,
-            font_size=28,
+            y_center=GAME_Y + 30,
+            font_size=24,
             stroke_width=4,
-            align="right",
+            align="left",
             prefer_impact=False,
-            fill=(255, 255, 255, 225),
+            fill=(255, 255, 255, 215),
         )
         overlays.append((credit_png, None, None))
 
@@ -632,12 +654,16 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
             if p.kind == "teaser" and p.text:
                 ov = td_path / "ov_teaser.png"
                 render_text_overlay(
-                    p.text.upper(),
+                    censor_burned_profanity(p.text).upper(),
                     ov,
-                    y_center=GAME_Y + 150,
-                    font_size=72,
-                    stroke_width=9,
+                    y_center=GAME_Y + 185,
+                    font_size=70,
+                    max_width=920,
+                    fill=(255, 255, 255, 255),
+                    stroke_width=10,
                     prefer_impact=True,
+                    box_bg=(12, 12, 16, 175),
+                    min_y=GAME_Y + 68,
                 )
                 t_e = max(p.out_start, p.out_end - 0.03)
                 overlays.append((ov, p.out_start, t_e))
@@ -645,29 +671,34 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
             elif p.kind == "freeze" and p.text:
                 ov = td_path / f"ov_freeze_{len(overlays)}.png"
                 render_text_overlay(
-                    p.text.upper(),
+                    censor_burned_profanity(p.text).upper(),
                     ov,
-                    y_center=GAME_Y + 180,
+                    y_center=GAME_Y + 195,
                     font_size=70,
-                    stroke_width=9,
+                    max_width=920,
+                    fill=(255, 230, 0, 255),
+                    stroke_width=10,
                     prefer_impact=True,
+                    min_y=GAME_Y + 68,
                 )
                 overlays.append((ov, p.out_start, p.out_end))
                 punch_ranges.append((p.out_start, p.out_end))
 
         if hook_overlay and hook_overlay.get("text"):
-            h_text = str(hook_overlay["text"]).strip().upper()
+            h_text = censor_burned_profanity(str(hook_overlay["text"]).strip()).upper()
             h_dur = max(0.8, min(4.0, float(hook_overlay.get("duration", 2.0))))
             h_y = GAME_Y + 185 if layout == "stack" else int(OUT_H * 0.25)
-            h_min_y = GAME_Y + 14 if layout == "stack" else 80
+            h_min_y = GAME_Y + 68 if layout == "stack" else 80
             ov_hook = td_path / "ov_hook_overlay.png"
             render_text_overlay(
                 h_text,
                 ov_hook,
                 y_center=h_y,
                 font_size=70,
-                stroke_width=9,
+                max_width=920,
+                stroke_width=10,
                 prefer_impact=True,
+                box_bg=(12, 12, 16, 175),
                 min_y=h_min_y,
             )
             overlays.append((ov_hook, 0.0, h_dur))
@@ -680,21 +711,24 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
                 continue
             ov = td_path / f"ov_punch_{idx}.png"
             render_text_overlay(
-                pl["text"].upper(),
+                censor_burned_profanity(pl["text"]).upper(),
                 ov,
-                y_center=GAME_Y + 170 if layout == "stack" else int(OUT_H * 0.28),
-                font_size=66,
-                stroke_width=8,
+                y_center=GAME_Y + 185 if layout == "stack" else int(OUT_H * 0.28),
+                font_size=68,
+                max_width=920,
+                fill=(255, 230, 0, 255),
+                stroke_width=9,
                 prefer_impact=True,
-                min_y=GAME_Y + 14 if layout == "stack" else 80,
+                box_bg=(12, 12, 16, 155),
+                min_y=GAME_Y + 68 if layout == "stack" else 80,
             )
             for s, e in ranges:
                 overlays.append((ov, s, e))
                 punch_ranges.append((s, e))
 
         # Burned-in SRT subtitles mapped onto body timeline
-        # Kinetic style centers bold 2-3 word captions where the facecam meets the gameplay
-        # and shifts cleanly downward whenever a hook/punchline overlay is active.
+        # Kinetic style places bold yellow 2-3 word bursts cleanly in the safe mid-gameplay zone
+        # (NEVER colliding with Credit at GAME_Y+30, Hook/Punchline at GAME_Y+185, or bottom app UI > 1520).
         def _overlaps(a: tuple[float, float], intervals: list[tuple[float, float]]) -> bool:
             return any(a[1] > b[0] and a[0] < b[1] for b in intervals)
 
@@ -704,30 +738,32 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
                 continue
             for r_idx, (s, e) in enumerate(ranges):
                 ov = td_path / f"ov_sub_{idx}_{r_idx}.png"
+                clean_cue = censor_burned_profanity(cue["text"])
                 if caption_style == "kinetic":
                     collides = _overlaps((s, e), teaser_ranges) or _overlaps((s, e), punch_ranges)
                     if layout == "stack":
-                        sub_y = (GAME_Y + 340) if collides else (GAME_Y + 56)
-                        sub_min_y = GAME_Y - 18
+                        sub_y = (GAME_Y + 410) if collides else (GAME_Y + 235)
+                        sub_min_y = GAME_Y + 120
                     else:
                         sub_y = int(OUT_H * 0.68) if collides else int(OUT_H * 0.56)
-                        sub_min_y = 80
+                        sub_min_y = 120
                     render_text_overlay(
-                        cue["text"].upper(),
+                        clean_cue.upper(),
                         ov,
                         y_center=sub_y,
-                        font_size=62,
-                        max_width=940,
-                        stroke_width=9,
+                        font_size=64,
+                        max_width=920,
+                        fill=(255, 230, 0, 255),
+                        stroke_width=10,
                         prefer_impact=True,
                         box_bg=None,
                         min_y=sub_min_y,
                     )
                 else:
                     render_text_overlay(
-                        cue["text"],
+                        clean_cue,
                         ov,
-                        y_center=GAME_Y + 760,
+                        y_center=GAME_Y + 680,
                         font_size=50,
                         max_width=900,
                         stroke_width=7,
@@ -760,6 +796,7 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
         cmd.extend([
             "-filter_complex", ";".join(filter_parts),
             "-map", last_v, "-map", "0:a:0",
+            "-map_metadata", "-1",
             "-af", af_chain,
             "-c:v", "libx264", "-preset", "medium", "-crf", "19",
             "-r", str(FPS), "-pix_fmt", "yuv420p", "-movflags", "+faststart",

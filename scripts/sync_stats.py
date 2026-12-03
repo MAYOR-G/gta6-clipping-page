@@ -811,6 +811,63 @@ def _import_untracked_live_videos(
     return imported
 
 
+def fetch_zernio_published_bindings() -> dict[tuple[str, str], dict[str, Any]]:
+    """
+    Query Zernio GET /posts and map (post_id, platform) -> {'url', 'published_utc', 'content'}
+    using data/publish_ledger.json zernio_post_id links. Costs 0 Scrape Creators credits and
+    guarantees even 0-view auto-published posts are bound immediately to scoreboard.csv!
+    """
+    z_key = os.environ.get("ZERNIO_API_KEY", "").strip()
+    if not z_key or not LEDGER_PATH.exists():
+        return {}
+    z_url = os.environ.get("ZERNIO_API_URL", "https://zernio.com/api/v1").strip() or "https://zernio.com/api/v1"
+    try:
+        ledger = json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    z_to_post: dict[str, str] = {}
+    for e in ledger.get("entries", []):
+        zid = str(e.get("zernio_post_id") or "").strip()
+        pid = str(e.get("post_id") or "").strip().upper()
+        if zid and pid:
+            z_to_post[zid] = pid
+    if not z_to_post:
+        return {}
+
+    req = urllib.request.Request(
+        f"{z_url.rstrip('/')}/posts?limit=60",
+        headers={"Authorization": f"Bearer {z_key}", "User-Agent": "gta6-sync-stats/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+    except Exception:
+        return {}
+
+    posts = body.get("posts") or body.get("data") or (body if isinstance(body, list) else [])
+    bindings: dict[tuple[str, str], dict[str, Any]] = {}
+    for p in posts:
+        if not isinstance(p, dict):
+            continue
+        zid = str(p.get("_id") or p.get("id") or "").strip()
+        pid = z_to_post.get(zid)
+        if not pid:
+            continue
+        content = str(p.get("content") or "")
+        for pl in p.get("platforms") or []:
+            if not isinstance(pl, dict):
+                continue
+            plat = str(pl.get("platform") or "").strip().lower()
+            purl = str(pl.get("platformPostUrl") or pl.get("postUrl") or "").strip()
+            if plat in ("tiktok", "instagram", "youtube") and purl.startswith("http"):
+                bindings[(pid, plat)] = {
+                    "url": purl,
+                    "published_utc": parse_iso_utc(pl.get("publishedAt") or p.get("scheduledFor")),
+                    "content": content,
+                }
+    return bindings
+
+
 def update_scoreboard(
     platform_data: list[dict[str, Any]],
     scoreboard_path: Path = SCOREBOARD_PATH,
@@ -826,14 +883,29 @@ def update_scoreboard(
 
     by_plat = {d["platform"]: d for d in platform_data}
     ledger_meta = load_ledger_meta()
+    zernio_bindings = fetch_zernio_published_bindings()
     updated_rows = 0
     stamp = utc_now_str()
 
     if repair:
         repair_scoreboard_rows(rows, by_plat, ledger_meta)
 
+    # Pass 0: bind exact published URLs directly from Zernio API for any unbound Zernio rows
+    for row in rows:
+        pid = (row.get("post_id") or "").strip().upper()
+        p = (row.get("platform") or "").strip().lower()
+        zb = zernio_bindings.get((pid, p))
+        if not zb:
+            continue
+        if not extract_bound_video_id(row.get("notes") or "", p):
+            row["notes"] = _clean_notes_with_single_url(row.get("notes") or "", zb["url"], f"bound_zernio({stamp})")
+            clean_t = _clean_live_title(zb.get("content") or "")
+            if len(clean_t) >= 4:
+                row["hook"] = clean_t
+            updated_rows += 1
+
     # Pass 1: claim all already-bound video IDs (1-to-1) so unbound rows can never steal them
-    claimed_ids_by_plat: dict[str, set[str]] = {p: set() for p in by_plat}
+    claimed_ids_by_plat: dict[str, set[str]] = {p: set() for p in ("youtube", "tiktok", "instagram")}
     for row in rows:
         p = (row.get("platform") or "").strip().lower()
         if p not in claimed_ids_by_plat:
@@ -847,25 +919,25 @@ def update_scoreboard(
     for row in rows:
         p = (row.get("platform") or "").strip().lower()
         pdata = by_plat.get(p)
-        if not pdata:
-            continue
-        if pdata.get("followers") is not None:
+        if pdata and pdata.get("followers") is not None:
             row["followers_at_read"] = str(pdata["followers"])
         claimed = claimed_ids_by_plat.setdefault(p, set())
-        plat_videos = pdata.get("videos") or []
-        matched = match_video(row, plat_videos, ledger_meta, claimed_ids=claimed)
+        plat_videos = (pdata.get("videos") or []) if pdata else []
+        matched = match_video(row, plat_videos, ledger_meta, claimed_ids=claimed) if plat_videos else None
         if (
             not matched
             and p == "tiktok"
             and allow_missing_fallback
-            and len(plat_videos) > 0
-            and tt_fallback_used < 5
+            and tt_fallback_used < 15
         ):
             bound_tt_url = next(
                 (u for u in extract_urls_from_notes(row.get("notes") or "") if extract_video_id_from_url(u, "tiktok")),
                 None,
             )
-            if bound_tt_url:
+            # Prioritize rows with missing views or recent Zernio rows so 0-view throttles show up immediately!
+            has_no_views = _to_int_or_none(row.get("views_24h")) is None
+            is_recent = (row.get("date") or "") >= (datetime.now(timezone.utc) - timedelta(days=6)).strftime("%Y-%m-%d")
+            if bound_tt_url and (has_no_views or is_recent):
                 matched = fetch_tiktok_video_detail_ytdlp(bound_tt_url)
                 tt_fallback_used += 1
         if not matched:
@@ -1017,7 +1089,7 @@ def main() -> int:
         if ig_merged["videos"] or has_ig_fol:
             collected.append(ig_merged)
 
-    updated = update_scoreboard(collected, repair=args.repair) if collected else 0
+    updated = update_scoreboard(collected, repair=args.repair)
     print(json.dumps({
         "repair": args.repair,
         "synced_platforms": [d["platform"] for d in collected],

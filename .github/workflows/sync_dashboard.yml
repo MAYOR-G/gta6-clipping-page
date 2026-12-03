@@ -35,6 +35,8 @@ jobs:
         env:
           SCRAPE_CREATORS_API_KEY: ${{ secrets.SCRAPE_CREATORS_API_KEY }}
           SCRAPE_CREATORS_CREDIT_CAP: "12"
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_API_URL: ${{ vars.ZERNIO_API_URL || 'https://zernio.com/api/v1' }}
           YT_CHANNEL_URL: ${{ vars.YT_CHANNEL_URL }}
           TIKTOK_HANDLE: ${{ vars.TIKTOK_HANDLE }}
           IG_HANDLE: ${{ vars.IG_HANDLE }}
@@ -45,7 +47,7 @@ jobs:
         run: |
           python3 scripts/sync_stats.py
           python3 scripts/campaigns.py sync-views || true
-          python3 scripts/stuck_check.py
+          python3 scripts/stuck_check.py --apply-pauses --notify-telegram
           python3 scripts/ai_optimizer.py
           python3 scripts/dashboard_data.py
 

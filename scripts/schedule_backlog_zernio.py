@@ -39,9 +39,13 @@ from daily_cloud_pipeline import (  # noqa: E402
 from safe_publish import (  # noqa: E402
     BANNED_PHRASES,
     LEDGER_PATH,
+    PAUSE_PATH,
     QUEUE_DIR,
+    check_pause_and_quarantine,
+    get_max_daily_posts,
     load_json,
     load_local_dotenv,
+    sanitize_ig_first_comment,
     save_json,
     sha256_file,
     zernio_resolve_account_ids,
@@ -64,14 +68,11 @@ TMP_SPEC_DIR = ROOT_DIR / "specs" / "backlog_tmp"
 TMP_RENDER_DIR = ROOT_DIR / "renders" / "backlog_tmp"
 
 PREFERRED_WAT_SLOTS = [
-    (7, 30),
-    (10, 30),
     (13, 30),
-    (16, 30),
     (19, 30),
     (22, 30),
-    (1, 30),
-    (4, 30),
+    (16, 30),
+    (10, 30),
 ]
 
 
@@ -301,25 +302,30 @@ def render_from_log_source(item: dict[str, Any]) -> Path:
     return out_mp4
 
 
-def compute_future_slots(count: int, spacing_hours: float, start_in_hours: float) -> list[datetime]:
-    """Generate `count` WAT slots spaced >= spacing_hours apart, skipping 05:30-07:00 WAT and ledger collisions."""
+def compute_future_slots(count: int, spacing_hours: float, start_in_hours: float, max_per_day: int = 2) -> list[datetime]:
+    """Generate `count` WAT slots spaced >= spacing_hours apart, capping at `max_per_day` per WAT calendar day."""
     ledger = load_json(LEDGER_PATH, {"entries": []})
     now_utc = datetime.now(timezone.utc)
     booked: list[datetime] = []
+    day_counts: dict[str, int] = {}
     for e in ledger.get("entries", []):
+        if str(e.get("status") or "").lower().startswith("cancelled"):
+            continue
         ts = e.get("scheduled_time_utc")
         if ts:
             try:
                 dt = datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(timezone.utc)
-                if dt > now_utc - timedelta(hours=4):
+                if dt > now_utc - timedelta(hours=24):
                     booked.append(dt)
+                    dk = dt.astimezone(WAT).strftime("%Y-%m-%d")
+                    day_counts[dk] = day_counts.get(dk, 0) + 1
             except Exception:
                 pass
 
     now_wat = datetime.now(WAT)
-    earliest_utc = (now_wat + timedelta(hours=max(0.25, start_in_hours))).astimezone(timezone.utc)
+    earliest_utc = (now_wat + timedelta(hours=max(0.5, start_in_hours))).astimezone(timezone.utc)
     candidate_pool: list[datetime] = []
-    for day_offset in range(0, 14):
+    for day_offset in range(0, 21):
         d = (now_wat + timedelta(days=day_offset)).date()
         for hh, mm in sorted(PREFERRED_WAT_SLOTS):
             dt_wat = datetime(d.year, d.month, d.day, hh, mm, tzinfo=WAT)
@@ -327,15 +333,19 @@ def compute_future_slots(count: int, spacing_hours: float, start_in_hours: float
                 candidate_pool.append(dt_wat)
     candidate_pool.sort()
 
-    min_sec = max(2.6, spacing_hours) * 3600
+    min_sec = max(5.5, spacing_hours) * 3600
     chosen: list[datetime] = []
     for cand_wat in candidate_pool:
         if len(chosen) >= count:
             break
+        dk = cand_wat.strftime("%Y-%m-%d")
+        if day_counts.get(dk, 0) >= max_per_day:
+            continue
         c_utc = cand_wat.astimezone(timezone.utc)
         if all(abs((c_utc - b).total_seconds()) >= min_sec for b in booked):
             chosen.append(cand_wat)
             booked.append(c_utc)
+            day_counts[dk] = day_counts.get(dk, 0) + 1
     return chosen
 
 
@@ -399,13 +409,23 @@ def main() -> int:
     parser.add_argument("--list", action="store_true", help="List all unposted backlog clips and exit")
     parser.add_argument("--from", dest="from_id", default="GTA-033", help="Start scanning backlog from this ID (default: GTA-033)")
     parser.add_argument("--post-ids", nargs="*", help="Explicit post IDs to schedule (overrides --from)")
-    parser.add_argument("--count", type=int, default=5, help="Max number of backlog clips to schedule in this run (default: 5)")
+    parser.add_argument("--count", type=int, default=2, help="Max number of backlog clips to schedule in this run (default: 2)")
     parser.add_argument("--platforms", nargs="+", default=["tiktok", "instagram"], choices=["tiktok", "instagram"])
-    parser.add_argument("--spacing-hours", type=float, default=3.0, help="Hours between scheduled slots (min 2.6h, default: 3.0)")
+    parser.add_argument("--spacing-hours", type=float, default=6.0, help="Hours between scheduled slots (min 5.5h, default: 6.0)")
     parser.add_argument("--start-in-hours", type=float, default=1.0, help="Earliest slot offset from now in hours (default: 1.0)")
     parser.add_argument("--mp4-dir", type=Path, default=None, help="Optional folder containing pre-rendered <POST_ID>.mp4 files")
     parser.add_argument("--dry-run", action="store_true", help="Preview schedule without downloading, rendering, or posting")
     args = parser.parse_args()
+
+    pause_state = load_json(PAUSE_PATH, {"paused_all": False, "platforms": {}, "last_profile_edit_utc": None})
+    active_target_plats = [
+        p for p in args.platforms
+        if not check_pause_and_quarantine([p], datetime.now(timezone.utc) + timedelta(hours=args.start_in_hours), pause_state)
+    ]
+    if not active_target_plats:
+        print(json.dumps({"scheduled": 0, "message": "All requested platforms are currently paused/quarantined in data/pause_state.json."}, indent=2))
+        return 0
+    args.platforms = active_target_plats
 
     items = find_backlog_items(
         from_id=args.from_id,
@@ -434,7 +454,8 @@ def main() -> int:
         print(json.dumps({"scheduled": 0, "message": "No eligible unposted TikTok/Instagram backlog clips found."}, indent=2))
         return 0
 
-    slots = compute_future_slots(len(selected), args.spacing_hours, args.start_in_hours)
+    daily_cap = min(get_max_daily_posts(p) for p in args.platforms)
+    slots = compute_future_slots(len(selected), args.spacing_hours, args.start_in_hours, max_per_day=daily_cap)
     plan = []
     for it, slot_wat in zip(selected, slots):
         cap = build_clean_caption(it)
@@ -445,7 +466,7 @@ def main() -> int:
             "scheduled_wat": slot_wat.strftime("%Y-%m-%d %H:%M WAT"),
             "scheduled_iso": slot_wat.isoformat(),
             "caption_first_line": cap.splitlines()[0],
-            "ig_first_comment": log.get("ig_first_comment") or "",
+            "ig_first_comment": sanitize_ig_first_comment(log.get("ig_first_comment")) or "",
             "source": str(find_existing_mp4(it["post_id"], args.mp4_dir) or log.get("source_url") or ""),
             "_item": it,
             "_slot_wat": slot_wat,

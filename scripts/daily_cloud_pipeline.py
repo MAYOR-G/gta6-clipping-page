@@ -82,16 +82,14 @@ SPECS_DIR = ROOT_DIR / "specs" / "cloud"
 RENDERS_DIR = ROOT_DIR / "renders" / "cloud"
 PROOFS_DIR = ROOT_DIR / "proofs"
 
-# Recommended WAT posting slots starting 3h+ after 10:00 AM WAT (avoids 05:30-07:00 WAT)
+# Prime global WAT posting slots (spaced >=6h apart, skipping weak overnight 04:30/07:30 slots)
 DAILY_WAT_SLOTS = [
-    (13, 30),
-    (16, 30),
-    (19, 30),
-    (22, 30),
-    (1, 30),   # next day
-    (4, 30),   # next day
-    (7, 30),   # next day
-    (10, 30),  # next day
+    (13, 30),  # EU/UK midday + US East morning
+    (19, 30),  # US afternoon + EU evening
+    (22, 30),  # US East prime time
+    (10, 30),  # EU mid-morning + US breakout
+    (16, 30),  # US East midday + EU afternoon
+    (1, 30),   # US West prime time
 ]
 
 UNSAFE_TITLE_RE = re.compile(
@@ -134,6 +132,12 @@ DEFAULT_TWITCH_STREAMERS = [
     "cyr",
     "typicalgamer",
     "darkviperau",
+    "plaqueboymax",
+    "cinna",
+    "extraemily",
+    "mizkif",
+    "nmplol",
+    "shroud",
 ]
 
 GTA_TITLE_HINT_RE = re.compile(
@@ -338,6 +342,23 @@ def scout_twitch_direct_clips(
                 continue
             if UNSAFE_TITLE_RE.search(title):
                 continue
+            # Extract real clip timestamp if provided by yt-dlp (never fake now() for stale 7d clips!)
+            ts_epoch = d.get("timestamp")
+            up_date = str(d.get("upload_date") or "")
+            if ts_epoch:
+                created_iso = datetime.fromtimestamp(float(ts_epoch), tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            elif re.match(r"^\d{8}$", up_date):
+                created_iso = datetime.strptime(up_date, "%Y%m%d").replace(tzinfo=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            else:
+                created_iso = f"unknown({time_range})"
+            # Sweet-spot viral score: strongly prefer fresh 24hr breakout clips (150-80k views) over dead (<40) or saturated (>200k) clips
+            is_fresh_24h = 1 if time_range == "24hr" else 0
+            if 150 <= views <= 80000:
+                sweet_spot = 2
+            elif 40 <= views < 150 or 80000 < views <= 200000:
+                sweet_spot = 1
+            else:
+                sweet_spot = 0
             batch.append({
                 "id": f"tw_{cid}",
                 "broadcaster_name": handle,
@@ -347,13 +368,21 @@ def scout_twitch_direct_clips(
                 "duration": dur,
                 "view_count": views,
                 "gta_hint": 1 if GTA_TITLE_HINT_RE.search(title) else 0,
-                "created_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "fresh_24h": is_fresh_24h,
+                "sweet_spot": sweet_spot,
+                "created_at": created_iso,
             })
-        # Rank GTA-hinted viral clips first, then by real Twitch view_count DESC!
-        batch.sort(key=lambda x: (x["gta_hint"], x["view_count"], -abs(x["duration"] - 22.0)), reverse=True)
+        # Rank fresh <24h GTA-hinted breakout sweet-spot clips FIRST (prevents YouTube duplicate-clip suppression!)
+        batch.sort(
+            key=lambda x: (x["fresh_24h"], x["gta_hint"], x["sweet_spot"], min(x["view_count"], 80000), -abs(x["duration"] - 18.0)),
+            reverse=True,
+        )
         return handle, batch
 
+    # Prioritize fresh 24hr clips; only widen to 7d if 24hr pool is thin (<16 clips)
     for time_range in ("24hr", "7d"):
+        if time_range == "7d" and sum(len(v) for v in by_streamer.values()) >= max(16, limit // 2):
+            break
         if sum(len(v) for v in by_streamer.values()) >= limit:
             break
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
@@ -575,14 +604,15 @@ def detect_facecam_with_openrouter(grid_b64: str | None, streamer: str) -> dict[
     if not api_key or not grid_b64:
         return default
 
-    primary_model = os.environ.get("OPENROUTER_MODEL", "nvidia/nemotron-3.5-super-vl:free").strip()
+    primary_model = os.environ.get("OPENROUTER_MODEL", "google/gemma-4-26b-a4b-it:free").strip()
     models = []
     for m in (
         primary_model,
+        "google/gemma-4-26b-a4b-it:free",
         "nvidia/nemotron-3.5-super-vl:free",
-        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "openrouter/free",
+        "particle-ai/particle-1:free",
         "google/gemma-4-31b-it:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     ):
         if m and m not in models:
             models.append(m)
@@ -659,9 +689,9 @@ def compute_stack_crops(src_w: int, src_h: int, box_pct: list[float]) -> tuple[l
     fx = max(0, min(src_w - fw, fx1 // 2 * 2))
     fy = max(0, min(src_h - fh, fy1 // 2 * 2))
 
-    # Gameplay crop (target ~0.90 aspect ratio to match 1080x1200 bottom section, avoiding facecam & chat edges)
-    gy = int(src_h * 0.04) // 2 * 2
-    gh = int(src_h * 0.88) // 2 * 2
+    # Gameplay crop (target ~0.90 aspect ratio to match 1080x1200 bottom section, trimming top 7.5% to strip donation/sub bars)
+    gy = int(src_h * 0.075) // 2 * 2
+    gh = int(src_h * 0.855) // 2 * 2
     target_gw = int(gh * 0.92) // 2 * 2  # close to 1080:1200 without over-zooming
 
     cam_cx = (x1 + x2) / 2.0
@@ -852,19 +882,31 @@ def generate_copy_with_openrouter(
     return fallback
 
 
-def find_next_open_slot(now_wat: datetime, ledger_path: Path = DATA_DIR / "publish_ledger.json") -> tuple[str, str, str]:
-    """Pick the earliest upcoming WAT slot that is >= 2.6h away from EVERY scheduled post in the ledger."""
+def find_next_open_slot(
+    now_wat: datetime,
+    ledger_path: Path = DATA_DIR / "publish_ledger.json",
+    min_spacing_hours: float = 5.6,
+    max_per_day: int = 2,
+) -> tuple[str, str, str]:
+    """Pick the earliest upcoming prime WAT slot >= min_spacing_hours away and within the daily post cap (prevents spam throttling)."""
     ledger = load_json(ledger_path, {"entries": []})
     booked_utc: list[datetime] = []
+    day_posts: dict[str, set[str]] = {}
     for e in ledger.get("entries", []):
+        if str(e.get("status") or "").lower().startswith("cancelled"):
+            continue
         ts = e.get("scheduled_time_utc")
+        pid = str(e.get("post_id") or "")
         if ts:
             try:
-                booked_utc.append(datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(timezone.utc))
+                dt = datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(timezone.utc)
+                booked_utc.append(dt)
+                dk = dt.astimezone(WAT).strftime("%Y-%m-%d")
+                day_posts.setdefault(dk, set()).add(pid or ts)
             except Exception:
                 pass
 
-    # Scan the next 21 days of preferred WAT slots in chronological order
+    # Scan the next 21 days of prime WAT slots in chronological order
     candidates: list[datetime] = []
     for day_offset in range(0, 21):
         d = (now_wat + timedelta(days=day_offset)).date()
@@ -875,12 +917,15 @@ def find_next_open_slot(now_wat: datetime, ledger_path: Path = DATA_DIR / "publi
 
     candidates.sort()
     for cand_wat in candidates:
+        dk = cand_wat.strftime("%Y-%m-%d")
+        if len(day_posts.get(dk, set())) >= max_per_day:
+            continue
         cand_utc = cand_wat.astimezone(timezone.utc)
-        if all(abs((cand_utc - b).total_seconds()) >= 2.6 * 3600 for b in booked_utc):
+        if all(abs((cand_utc - b).total_seconds()) >= min_spacing_hours * 3600 for b in booked_utc):
             return cand_wat.isoformat(), cand_wat.strftime("%Y-%m-%d"), cand_wat.strftime("%H:%M WAT")
 
     latest_booked = max(booked_utc).astimezone(WAT) if booked_utc else now_wat
-    fallback_wat = max(now_wat, latest_booked) + timedelta(hours=3)
+    fallback_wat = max(now_wat, latest_booked) + timedelta(hours=max(6.0, min_spacing_hours))
     return fallback_wat.isoformat(), fallback_wat.strftime("%Y-%m-%d"), fallback_wat.strftime("%H:%M WAT")
 
 
@@ -910,9 +955,10 @@ def append_scoreboard_rows(
     credit: str,
     proof_rel: str,
     platforms: list[str] | None = None,
-    pillar: str = "stream_clipper_18s",
+    pillar: str = "stream_clipper_16s",
     extra_note: str = "",
     status_by_platform: dict[str, str] | None = None,
+    test_name: str = "EXP-R2-GAP",
 ) -> None:
     if not SCOREBOARD_PATH.exists():
         return
@@ -926,7 +972,7 @@ def append_scoreboard_rows(
             writer.writerow([
                 post_id, date_str, time_str, plat, pillar, "stack_or_full",
                 hook, f"{length_sec:.2f}", credit,
-                "", "", "", "", "", "", "", "", "EXP-R1",
+                "", "", "", "", "", "", "", "", test_name,
                 note_str,
             ])
 
@@ -987,9 +1033,9 @@ def load_active_campaign(campaign_id: str) -> dict[str, Any] | None:
 def main() -> int:
     load_local_dotenv()
     parser = argparse.ArgumentParser(description="Daily WAT headless cloud & local YouTube-streamer pipeline.")
-    parser.add_argument("--clip-count", type=int, default=int(os.environ.get("DAILY_CLIP_COUNT", "3")))
-    parser.add_argument("--target-sec", type=str, default=os.environ.get("TARGET_CLIP_SEC", "18"),
-                        help="Target clip duration in seconds (default: 18, or 'auto' to follow AI optimizer)")
+    parser.add_argument("--clip-count", type=int, default=int(os.environ.get("DAILY_CLIP_COUNT", "2")))
+    parser.add_argument("--target-sec", type=str, default=os.environ.get("TARGET_CLIP_SEC", "auto"),
+                        help="Target clip duration in seconds (default: 'auto' to follow AI optimizer 14-18s sweet spot)")
     parser.add_argument("--source", choices=("auto", "twitch", "youtube"), default="auto",
                         help="Clip source: auto/twitch (cloud default) or youtube (local Mac YouTube-only streamers)")
     parser.add_argument("--streamers", type=str, default="",
@@ -1061,18 +1107,22 @@ def main() -> int:
         print(f"[warn] AI optimizer skipped ({type(exc).__name__}); using saved strategy.", file=sys.stderr)
 
     env_min_v = os.environ.get("MIN_VIRALITY_SCORE", "").strip()
-    min_virality_score = int(env_min_v) if env_min_v.isdigit() else min(7, int(strategy.get("min_virality_score", 7)))
+    min_virality_score = int(env_min_v) if env_min_v.isdigit() else max(7, min(9, int(strategy.get("min_virality_score", 8))))
     if str(args.target_sec).strip().lower() == "auto":
-        target_sec = float(strategy.get("recommended_target_sec", 18))
+        target_sec = float(strategy.get("recommended_target_sec", 16))
     else:
         target_sec = float(args.target_sec)
-    target_sec = max(14.0, min(35.0, target_sec))
+    target_sec = max(13.0, min(19.0, target_sec))
     if active_campaign and active_campaign.get("max_length_sec"):
         target_sec = min(target_sec, float(active_campaign["max_length_sec"]))
-    print(f"[strategy-active] Effective target_sec={target_sec:.0f}s | min_stranger_score>={min_virality_score}/10")
+    daily_caps = strategy.get("daily_cap_by_platform") or {}
+    effective_daily_cap = min(
+        [int(v) for v in daily_caps.values() if isinstance(v, int) and v > 0] or [2]
+    )
+    print(f"[strategy-active] Effective target_sec={target_sec:.0f}s | min_score>={min_virality_score}/10 | daily_cap={effective_daily_cap}/day")
 
-    # 2. Health check (advisory by default so Telegram fallback windows keep working)
-    health = run_health_check(apply_pauses=False)
+    # 2. Health check (auto-pause individual stuck platforms for 48h, NEVER global pause unless strict)
+    health = run_health_check(apply_pauses=not args.dry_run, strict_auto_pause=False)
     pause_state = health.get("pause_state") or {}
     now_utc = datetime.now(timezone.utc)
 
@@ -1229,8 +1279,8 @@ def main() -> int:
                     raw_mp4.unlink(missing_ok=True)
                     seen_set.add(cid)
                     continue
-                if s_score < min_virality_score or s_energy in ("slow_menu", "boring_idle", "needs_context"):
-                    reason = copy.get("reject_reason") or f"low stranger score ({s_energy}, s={s_score}, v={v_score} < {min_virality_score})"
+                if s_score < min_virality_score or v_score < min_virality_score or s_energy in ("slow_menu", "boring_idle", "needs_context"):
+                    reason = copy.get("reject_reason") or f"below quality gate ({s_energy}, s={s_score}, v={v_score} < {min_virality_score})"
                     print(f"[skip] {cid} (@{streamer}) rejected by quality gate: {reason}")
                     raw_mp4.unlink(missing_ok=True)
                     seen_set.add(cid)
@@ -1283,18 +1333,19 @@ def main() -> int:
                     "-i", str(raw_mp4), "-frames:v", "1", str(proof_png),
                 ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-                # Build tight setup-to-payoff window with dead-air removal (`silencedetect`)
-                payoff_end = float(copy.get("payoff_end_sec") or min(src_dur - 0.25, max(target_sec + 4.0, min(src_dur - 0.25, 24.0))))
-                payoff_end = max(13.0, min(src_dur - 0.2, payoff_end))
-                teaser_dur = 2.2
-                teaser_start = max(2.5, payoff_end - teaser_dur - 0.35)
+                # Build tight 13-19s setup-to-payoff window with dead-air removal (`silencedetect`)
+                payoff_end = float(copy.get("payoff_end_sec") or min(src_dur - 0.25, max(target_sec + 2.0, min(src_dur - 0.25, 20.0))))
+                payoff_end = max(12.0, min(src_dur - 0.2, payoff_end))
+                teaser_dur = 2.0
+                teaser_start = max(2.0, payoff_end - teaser_dur - 0.35)
                 teaser_end = min(payoff_end, teaser_start + teaser_dur)
 
-                body_raw_len = max(10.5, target_sec - teaser_dur - 0.14 - 0.65)
+                # Hard cap body length so final rendered video (teaser 2.0 + flash 0.14 + body + slowmo 0.55) stays <= target_sec + 1.5s
+                body_raw_len = max(9.5, min(15.5, target_sec - teaser_dur - 0.14 - 0.55))
                 body_start = max(0.0, payoff_end - body_raw_len)
                 if copy.get("setup_start_sec") is not None:
                     ai_start = float(copy["setup_start_sec"])
-                    if 8.0 <= (payoff_end - ai_start) <= body_raw_len + 4.0:
+                    if 8.5 <= (payoff_end - ai_start) <= body_raw_len + 1.2:
                         body_start = max(0.0, ai_start)
                 body_end = payoff_end
 
@@ -1348,7 +1399,7 @@ def main() -> int:
 
                 render_info = render_clip(spec_path, make_qa=True, make_sheet=False)
                 out_mp4 = Path(render_info["out"])
-                slot_iso, date_str, time_str = find_next_open_slot(now_wat)
+                slot_iso, date_str, time_str = find_next_open_slot(now_wat, max_per_day=effective_daily_cap)
 
                 # Apply campaign compliance fixes & checks if a clipping campaign is active
                 final_caption = apply_campaign_caption_fixes(copy["caption"], active_campaign) if active_campaign else copy["caption"]
@@ -1434,10 +1485,11 @@ def main() -> int:
                         post_id, date_str, time_str, copy["hook"],
                         render_info["duration_sec"], f"@{streamer} ({src_plat})",
                         f"proofs/{post_id}_proof.png",
-                        platforms=["instagram", "tiktok", "youtube"],
+                        platforms=active_platforms,
                         pillar=f"stream_clipper_{int(round(target_sec))}s",
-                        extra_note=f"stranger={s_score}/10 | captions={'yes' if srt_path else 'no'}",
+                        extra_note=f"stranger={s_score}/10 | viral={v_score}/10 | captions={'yes' if srt_path else 'no'}",
                         status_by_platform=status_by_platform,
+                        test_name=str(copy.get("experiment_arm") or strategy.get("active_experiment_arm") or "EXP-R2-GAP"),
                     )
                     append_log_entry(
                         post_id, f"{date_str} {time_str}", streamer, src_plat, clip_url,

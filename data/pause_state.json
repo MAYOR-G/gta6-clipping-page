@@ -13,9 +13,9 @@
       "reason": null
     },
     "tiktok": {
-      "paused": false,
-      "until_utc": null,
-      "reason": null
+      "paused": true,
+      "until_utc": "2026-12-05T05:32:19.264492+00:00",
+      "reason": "14 consecutive 0-3 view posts after 8/day Zernio flood (GTA-039..GTA-052); 48h cooldown to clear TikTok spam throttle"
     }
   },
   "last_profile_edit_utc": null,
@@ -24,6 +24,12 @@
       "at_utc": "2026-11-26T13:55:00+00:00",
       "action": "reset_pause_state",
       "reason": "Cleared stale auto-pauses for multi-window Telegram fallback"
+    },
+    {
+      "at_utc": "2026-12-03T05:32:19.264492+00:00",
+      "action": "pause_tiktok",
+      "until_utc": "2026-12-05T05:32:19.264492+00:00",
+      "reason": "14 consecutive 0-3 view posts after 8/day Zernio flood (GTA-039..GTA-052); 48h cooldown to clear TikTok spam throttle"
     }
   ],
   "paused_pairs": []

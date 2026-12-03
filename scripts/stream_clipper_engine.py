@@ -559,6 +559,71 @@ def transcribe_with_words(video_path: Path) -> dict[str, Any]:
     return {"backend": "none", "text": "", "words": []}
 
 
+PROFANITY_CENSOR_RE = re.compile(
+    r"\b(motherfuck(?:er|ing|ed|s)?|fuck(?:ing|ed|er|s)?|shit(?:ty|ting|s)?|"
+    r"bitch(?:es|ing)?|nigg(?:a|as|er|ers)|cunt(?:s)?|pussy|dick(?:head|s)?|"
+    r"asshole(?:s)?|whore|slut)\b",
+    flags=re.IGNORECASE,
+)
+
+ORPHAN_FILLER_WORDS = {
+    "a", "an", "the", "of", "to", "in", "on", "at", "by", "for", "or", "as",
+    "is", "it", "be", "my", "we", "he", "so", "if", "and", "but", "that", "this",
+}
+
+
+def censor_profanity(text: str) -> str:
+    """Mask hard profanity so burned-in text, titles, and captions never trigger FYF suppression."""
+    def _mask(m: re.Match[str]) -> str:
+        w = m.group(0)
+        if len(w) <= 3:
+            return w[0] + "*" * (len(w) - 1)
+        return w[0] + "***" + (w[-1] if len(w) >= 5 else "")
+    return PROFANITY_CENSOR_RE.sub(_mask, text or "")
+
+
+def _is_lazy_descriptive_hook(hook: str, streamer: str) -> bool:
+    """Detect banned robotic 'STREAMER DOES X' / 'STREAMER GTA 6 MOMENT' hooks."""
+    h = re.sub(r"[^a-z0-9\s]", "", (hook or "").lower()).strip()
+    if not h or len(h.split()) < 3:
+        return True
+    s_clean = re.sub(r"[^a-z0-9]", "", (streamer or "").lower())
+    # Generic filler suffixes that repeatedly flopped at 0-4 views
+    if re.search(r"\b(moment|gameplay|scene|clip|chaos|glitch)\s*$", h):
+        return True
+    # Starts with streamer name + literal verb ('hasan truck flips over', 'ohnepixel gta 6 character falls')
+    if s_clean and len(s_clean) >= 3 and h.startswith(s_clean) and re.search(r"\b(gta\s*6|gta\s*vi|reacts|watches|watching|moment|falls|flips)\b", h):
+        return True
+    return False
+
+
+def _sanitize_ig_first_comment(raw_comment: str, context_hint: str = "") -> str:
+    """Guarantee an engaging self-referential question (NEVER 'source: @...' or 'credit @...')."""
+    c = censor_profanity((raw_comment or "").strip())
+    bad_re = re.compile(r"(?i)^(source|credit|full\s+clip|clip\s+from|via)\b|@")
+    if not c or bad_re.search(c) or "?" not in c or len(c) < 16:
+        fallbacks = [
+            "Be honest, are you surviving this or folding in 3 seconds?",
+            "Real talk, how fast would your controller be across the room?",
+            "Scale of 1 to 10, how hard would you have panicked right here?",
+            "Would you have kept driving or abandoned the mission immediately?",
+        ]
+        idx = sum(ord(ch) for ch in (context_hint or "gta6")) % len(fallbacks)
+        return fallbacks[idx]
+    return c
+
+
+def _is_robotic_yt_title(title: str) -> bool:
+    t = (title or "").lower().strip()
+    if not t or len(t) < 18:
+        return True
+    if re.search(r"\breacts to\b.*\b(moment|gameplay|scene|clip)\b", t):
+        return True
+    if re.search(r"\bgta\s*(6|vi)\s*(moment|chaos|gameplay|scene)\s*$", t):
+        return True
+    return False
+
+
 def words_to_kinetic_srt(
     words: list[dict[str, Any]],
     out_srt: Path,
@@ -566,14 +631,14 @@ def words_to_kinetic_srt(
     max_dur: float = 1.4,
     uppercase: bool = True,
 ) -> Path | None:
-    """Group word timestamps into crisp 2-3 word kinetic SRT cues."""
+    """Group word timestamps into crisp 2-3 word kinetic SRT cues, merging orphan filler words and censoring profanity."""
     if not words:
         return None
     chunks: list[dict[str, Any]] = []
     cur: list[dict[str, Any]] = []
 
     for w in words:
-        txt = _strip_emoji_and_clean(w.get("word") or "")
+        txt = censor_profanity(_strip_emoji_and_clean(w.get("word") or ""))
         if not txt:
             continue
         item = {"word": txt, "start": float(w["start"]), "end": float(w["end"])}
@@ -601,11 +666,30 @@ def words_to_kinetic_srt(
             "text": " ".join(c["word"] for c in cur),
         })
 
-    if not chunks:
+    # Post-pass: merge lonely 1-word filler orphans (e.g. 'OF', 'THE', 'TO') into neighbor cues
+    merged: list[dict[str, Any]] = []
+    for ch in chunks:
+        toks = ch["text"].split()
+        is_orphan = len(toks) == 1 and re.sub(r"[^a-z]", "", toks[0].lower()) in ORPHAN_FILLER_WORDS
+        if is_orphan and merged and (ch["start"] - merged[-1]["end"]) <= 0.65 and len(merged[-1]["text"].split()) <= 3:
+            merged[-1]["text"] = f"{merged[-1]['text']} {ch['text']}".strip()
+            merged[-1]["end"] = max(merged[-1]["end"], ch["end"])
+        else:
+            merged.append(ch)
+    # Also fold any leading orphan into the next cue
+    if len(merged) >= 2:
+        first_toks = merged[0]["text"].split()
+        if len(first_toks) == 1 and re.sub(r"[^a-z]", "", first_toks[0].lower()) in ORPHAN_FILLER_WORDS:
+            if (merged[1]["start"] - merged[0]["end"]) <= 0.65:
+                merged[1]["text"] = f"{merged[0]['text']} {merged[1]['text']}".strip()
+                merged[1]["start"] = merged[0]["start"]
+                merged.pop(0)
+
+    if not merged:
         return None
 
     lines: list[str] = []
-    for idx, ch in enumerate(chunks, start=1):
+    for idx, ch in enumerate(merged, start=1):
         txt = ch["text"].upper() if uppercase else ch["text"]
         lines.append(f"{idx}\n{_format_srt_ts(ch['start'])} --> {_format_srt_ts(ch['end'])}\n{txt}\n")
     out_srt.parent.mkdir(parents=True, exist_ok=True)
@@ -789,23 +873,42 @@ def score_moment_for_strangers(
     if not api_key:
         return fallback
 
-    primary_model = os.environ.get("OPENROUTER_MODEL", "nvidia/nemotron-3.5-super-vl:free").strip()
+    primary_model = os.environ.get("OPENROUTER_MODEL", "google/gemma-4-26b-a4b-it:free").strip()
     vision_models: list[str] = []
     for m in (
         primary_model,
+        "google/gemma-4-26b-a4b-it:free",
         "nvidia/nemotron-3.5-super-vl:free",
-        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "openrouter/free",
+        "particle-ai/particle-1:free",
         "google/gemma-4-31b-it:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     ):
         if m and m not in vision_models:
             vision_models.append(m)
-    text_fallbacks = ["nvidia/nemotron-3.5-lightning:free", "openrouter/free"]
+    text_fallbacks = ["nvidia/nemotron-3-ultra-550b-a55b:free", "nvidia/nemotron-3.5-lightning:free", "openrouter/free"]
 
     strat = strategy or {}
     win_str = "; ".join(strat.get("winning_patterns") or ["instant-karma crashes, chases, sudden fails, shocked reactions"])
     avoid_str = "; ".join(strat.get("avoid_patterns") or ["opening phone/menus, slow walking, idle talking with no payoff"])
     hook_guide = strat.get("hook_style_guidance") or "Lead with a punchy tension/irony hook that makes viewers stop scrolling."
+    win_hooks = strat.get("winning_hook_examples") or [
+        "HE PROMISED CHAT NO MORE CRASHING",
+        "LASTED 3 SECONDS ON THAT BRIDGE",
+        "COPS DID NOT LET THAT SLIDE",
+        "BRO THOUGHT HE WAS SAFE",
+    ]
+    banned_hooks = strat.get("banned_hook_patterns") or [
+        "STREAMER GTA 6 MOMENT",
+        "STREAMER TRUCK FLIPS OVER",
+        "STREAMER CHARACTER FALLS",
+        "XQC VAN CHAOS",
+    ]
+    exp_arm = str(strat.get("active_experiment_arm") or "EXP-R2-GAP").strip()
+    exp_hint = (
+        "EXPERIMENT STYLE (CURIOSITY GAP): Tease an unexpected outcome in the hook without spoiling the exact ending."
+        if "GAP" in exp_arm.upper()
+        else "EXPERIMENT STYLE (PROVOCATIVE CLAIM): Make a sharp, funny, bold claim about GTA 6 physics/cops/NPCs."
+    )
     transcript_str = _format_transcript_for_prompt(words or [])
     campaign_block = ""
     if campaign:
@@ -816,25 +919,32 @@ def score_moment_for_strangers(
         )
 
     prompt = (
-        f"You are the Lead Shorts Producer for a viral gaming clipping channel (source duration: {src_dur:.1f}s).\n"
+        f"You are the Lead Viral Shorts Editor for a top GTA 6 clipping page (source duration: {src_dur:.1f}s).\n"
         f"Streamer: @{streamer} ({source_platform}). Original clip title: {clip_title!r}.\n"
         f"WORD TRANSCRIPT (with timestamps):\n{transcript_str}\n\n"
-        f"ANALYTICS STRATEGY:\n"
+        f"LIVE ANALYTICS STRATEGY:\n"
         f"- DOUBLE DOWN ON: {win_str}\n"
         f"- REJECT: {avoid_str}\n"
-        f"- HOOK STYLE: {hook_guide}{campaign_block}\n\n"
-        "EVALUATE THIS CLIP STRICTLY ON SAFETY FIRST, THEN VIRALITY:\n"
-        "\"Would someone who has NEVER seen this streamer understand what is happening and why it is funny/wild within the FIRST 2 SECONDS?\"\n"
+        f"- HOOK STYLE: {hook_guide}\n"
+        f"- {exp_hint}\n"
+        f"- GOOD HOOK EXAMPLES (irony/tension/stakes): {win_hooks}\n"
+        f"- BANNED LAZY HOOKS (NEVER write literal descriptions like these!): {banned_hooks}{campaign_block}\n\n"
+        "EVALUATE THIS CLIP STRICTLY ON SAFETY FIRST, THEN VIRAL SCROLL-STOP POWER:\n"
+        "\"Would a stranger scrolling TikTok/YouTube Shorts at 100mph STOP in 0.5 seconds, watch to the loop, and SEND this to a friend?\"\n"
         "Rules:\n"
-        "0. ZERO-TOLERANCE TIKTOK/IG SAFETY CHECK FIRST: Inspect ALL 6 frames, the title, and the transcript. Set is_safe_for_tiktok_ig=false, scene_energy='unsafe_nsfw', and explain in nsfw_reason/reject_reason if ANY frame or text shows or suggests: full or partial nudity, bare breasts/chest (female), bare buttocks, strip clubs, pole dancing, lap dances, twerking, lingerie, bikinis/underwear/thongs as focus, bedroom/shower/intimate scenes, sexualized poses/gestures, or graphic gore/slurs. Even inside GTA 6 (strip clubs, beach/club cutscenes, revealing NPC outfits), if there is ANY risk of a TikTok or Instagram community guidelines warning or takedown, set is_safe_for_tiktok_ig=false.\n"
-        "1. Describe ONLY what is literally visible in the 6 frames or spoken in the transcript. NEVER hallucinate events.\n"
-        f"2. is_gta6=true ONLY if frames show Grand Theft Auto open-world gameplay (Vice City/Leonida streets, GTA characters/HUD/cars/police). Set false for shooters/FIFA/Minecraft/IRL-only/menus. (Note: require_gta6={require_gta6}).\n"
-        "3. Score stranger_score (0-10) and virality_score (1-10):\n"
-        "   - 8-10 ('high_action' or 'funny_reaction'): Immediate conflict, crash, fail, clutch, or hilarious outburst with clear setup & payoff.\n"
-        "   - 1-6 ('needs_context', 'slow_menu', or 'boring_idle'): Inside jokes, slow menus/phones, aimless walking, or needs earlier VOD context.\n"
-        "4. Pick exact setup_start_sec (float within 0..duration) right where the setup starts (<=1s before setup line, never dead air) and payoff_end_sec (float) right after the reaction lands (ideally 14-22s span).\n"
-        "5. Write yt_title specifically for YouTube Shorts search/browse: 38-60 chars, intriguing human story/curiosity (NO hashtags, NO 'Credit:', NO all-caps spam).\n"
-        "6. Write hook (4-7 words ALL CAPS, NO emoji) for the 2-second on-screen overlay, punchline (2-4 words ALL CAPS, NO emoji), and caption_line (3-7 words lowercase friend voice for IG/TikTok, NO question mark, NO em dash).\n\n"
+        "0. ZERO-TOLERANCE TIKTOK/IG/YT SAFETY CHECK FIRST: Inspect ALL 6 frames, title, and transcript. Set is_safe_for_tiktok_ig=false, scene_energy='unsafe_nsfw' if ANY frame or text shows/suggests nudity, bare chest/buttocks, strip clubs, pole/lap dance, twerking, lingerie, bikini/underwear focus, bedroom/shower sexual scenes, graphic gore, or slurs. ALSO NEVER put profanity (fuck/shit/bitch/etc.) in hook, punchline, yt_title, caption_line, or ig_first_comment.\n"
+        "1. Describe ONLY what is literally visible in the 6 frames or spoken in the transcript. NEVER hallucinate.\n"
+        f"2. is_gta6=true ONLY if frames show Grand Theft Auto open-world gameplay (Vice City/Leonida streets, GTA characters/HUD/cars/police). Set false for shooters/FIFA/Minecraft/IRL-only/menus. (require_gta6={require_gta6}).\n"
+        "3. BE BRUTALLY HARSH on stranger_score (0-10) and virality_score (1-10) — reject 70%+ of clips!\n"
+        "   - Give 8-10 ('high_action' or 'funny_reaction') ONLY if there is an OBVIOUS visual crash, explosion, absurd NPC/cop ambush, instant karma fail, or explosive laugh/scream visible in the frames + transcript.\n"
+        "   - Give 1-6 ('needs_context', 'slow_menu', or 'boring_idle') if the streamer is quietly looking at a trunk/menu/phone, walking around talking, mildly smiling, or if a stranger needs context to care.\n"
+        "4. Pick tight setup_start_sec and payoff_end_sec spanning 11-16 seconds MAX (start <=0.8s before setup, cut immediately after reaction peaks for a snappy loop!).\n"
+        "5. yt_title (YouTube Shorts): 36-56 chars, human story/curiosity hook (e.g. 'He lasted 3 seconds on that GTA 6 bridge' or 'GTA 6 cops did not let him breathe'). STRICTLY BANNED: '<Name> reacts to GTA VI ... moment', hashtags, 'Credit:', all-caps spam.\n"
+        "6. hook (4-7 words ALL CAPS, NO emoji, NO profanity): Adds irony/tension/stakes for Frame 1. STRICTLY BANNED: '<STREAMER> GTA 6 MOMENT', '<STREAMER> TRUCK FLIPS OVER', or literal boring descriptions.\n"
+        "7. punchline (2-4 words ALL CAPS, NO emoji, NO profanity): Sharp comedic reaction tag (e.g. 'INSTANT KARMA', 'ZERO CHILL', 'CONTROLLER GONE').\n"
+        "8. caption_line (3-7 words lowercase friend voice for IG/TikTok, NO question mark, NO em dash, NO profanity, <=1 emoji).\n"
+        "9. ig_first_comment: MUST be a genuine, fun question ending in '?' viewers answer about themselves (e.g. 'Be honest, how fast are you rage-quitting after that?'). NEVER write 'source:', 'credit:', or '@handles'.\n"
+        "10. send_test: MUST be a concrete sentence naming WHO a viewer sends this to and WHAT they type (e.g. 'Send to your friend who always wrecks the squad car: bro this is literally you').\n\n"
         "Return STRICT JSON ONLY with keys: is_safe_for_tiktok_ig, nsfw_reason, is_gta6, stranger_score, virality_score, scene_energy, reject_reason, "
         "game_detected, visual_summary, setup_start_sec, payoff_end_sec, hook, punchline, yt_title, caption_line, "
         "ig_first_comment, send_test, campaign_safe."
@@ -893,20 +1003,43 @@ def score_moment_for_strangers(
 
             s_start = float(parsed.get("setup_start_sec") if parsed.get("setup_start_sec") is not None else default_setup)
             p_end = float(parsed.get("payoff_end_sec") if parsed.get("payoff_end_sec") is not None else default_payoff)
-            s_start = max(0.0, min(max(0.0, src_dur - 12.0), s_start))
-            p_end = max(s_start + 12.0, min(src_dur - 0.15, p_end))
+            s_start = max(0.0, min(max(0.0, src_dur - 11.0), s_start))
+            p_end = max(s_start + 11.0, min(src_dur - 0.15, p_end))
 
-            hook_raw = _strip_emoji_and_clean(str(parsed.get("hook") or ""))
-            hook_clean = re.sub(r"[^A-Za-z0-9 ':!.,?-]+", "", hook_raw).strip()[:54].upper() or fallback_hook
-            punch_raw = _strip_emoji_and_clean(str(parsed.get("punchline") or ""))
-            punch_clean = re.sub(r"[^A-Za-z0-9 ':!.,?-]+", "", punch_raw).strip()[:40].upper() or "ZERO CHILL ON STREAM"
+            hook_raw = censor_profanity(_strip_emoji_and_clean(str(parsed.get("hook") or "")))
+            hook_clean = re.sub(r"[^A-Za-z0-9 ':!.,?-]+", "", hook_raw).strip()[:52].upper() or fallback_hook
+            # Penalize lazy descriptive 'STREAMER GTA 6 MOMENT' hooks so they either get rewritten or filtered out
+            if _is_lazy_descriptive_hook(hook_clean, streamer):
+                viral_s = min(viral_s, 6)
+                reject_reason = reject_reason or f"Lazy descriptive hook rejected ({hook_clean!r})"
+            punch_raw = censor_profanity(_strip_emoji_and_clean(str(parsed.get("punchline") or "")))
+            punch_clean = re.sub(r"[^A-Za-z0-9 ':!.,?-]+", "", punch_raw).strip()[:36].upper() or "INSTANT KARMA"
 
-            yt_title = _make_clean_yt_title(str(parsed.get("yt_title") or ""), streamer, game_det, is_gta6)
+            yt_title_raw = censor_profanity(str(parsed.get("yt_title") or ""))
+            yt_title = _make_clean_yt_title(yt_title_raw, streamer, game_det, is_gta6)
+            if _is_robotic_yt_title(yt_title):
+                # Prefer natural sentence-case hook or caption_line over robotic '<Name> reacts to GTA VI moment'
+                alt_yt = _make_clean_yt_title(
+                    f"{str(parsed.get('caption_line') or hook_clean.capitalize())} (GTA 6)" if is_gta6 else hook_clean.capitalize(),
+                    streamer,
+                    game_det,
+                    is_gta6,
+                )
+                if not _is_robotic_yt_title(alt_yt):
+                    yt_title = alt_yt
 
-            cap_line = str(parsed.get("caption_line") or "bro did not expect that 💀").strip()
+            cap_line = censor_profanity(str(parsed.get("caption_line") or "bro did not survive 3 seconds 💀").strip())
             cap_line = cap_line.replace("—", " ").replace("--", " ").rstrip("?").strip()
-            if re.search(r"\b(official|leak|early|giveaway|free copy)\b", cap_line, re.I):
-                cap_line = "bro did not expect that 💀"
+            if re.search(r"\b(official|leak|early|giveaway|free copy)\b", cap_line, re.I) or PROFANITY_CENSOR_RE.search(cap_line):
+                cap_line = "bro did not survive 3 seconds 💀"
+
+            ig_fc = _sanitize_ig_first_comment(str(parsed.get("ig_first_comment") or ""), f"{streamer}:{hook_clean}")
+            raw_send = parsed.get("send_test")
+            send_test = (
+                str(raw_send).strip()
+                if isinstance(raw_send, str) and len(raw_send.strip()) >= 12 and raw_send.strip().lower() not in ("true", "false")
+                else f"Send to your friend who plays GTA like this: 'bro watch @{streamer} right here'"
+            )
 
             tag1 = "#gta6" if is_gta6 else f"#{re.sub(r'[^a-z0-9]', '', game_det.lower()) or 'gaming'}"
             tag3 = "#vicecity" if is_gta6 else ("#youtubeclips" if source_platform.lower() == "youtube" else "#twitchclips")
@@ -938,9 +1071,10 @@ def score_moment_for_strangers(
                 "yt_title": yt_title,
                 "caption_line": cap_line,
                 "caption": caption,
-                "ig_first_comment": str(parsed.get("ig_first_comment") or fallback["ig_first_comment"]).strip(),
-                "send_test": str(parsed.get("send_test") or fallback["send_test"]).strip(),
+                "ig_first_comment": ig_fc,
+                "send_test": send_test,
                 "campaign_safe": bool(parsed.get("campaign_safe", True)),
+                "experiment_arm": exp_arm,
                 "model_used": model,
             }
         except Exception:

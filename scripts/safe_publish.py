@@ -56,9 +56,28 @@ ALLOWED_ACCOUNT_IDS: dict[str, str] = {
 }
 
 VALID_PLATFORMS = tuple(ALLOWED_ACCOUNT_IDS.keys())
-MIN_SPACING_HOURS = 2.5
+MIN_SPACING_HOURS = float(os.environ.get("MIN_SPACING_HOURS", "5.5"))
+DEFAULT_MAX_DAILY_POSTS: dict[str, int] = {
+    "tiktok": 2,
+    "instagram": 2,
+    "youtube": 2,
+}
 PROFILE_QUARANTINE_HOURS = 2.0
 CAPTION_DEDUPE_DAYS = 7
+
+PROFANITY_PATTERNS = [
+    r"\bf+u+c+k+(?:ing|ed|er|s)?\b",
+    r"\bs+h+i+t+(?:ty|ting|s)?\b",
+    r"\bb+i+t+c+h+(?:es|ing)?\b",
+    r"\bn+i+g+g+(?:a|as|er|ers)\b",
+    r"\bc+u+n+t+s?\b",
+    r"\bp+u+s+s+y+\b",
+    r"\bd+i+c+k+(?:head|s)?\b",
+    r"\ba+s+s+h+o+l+e+s?\b",
+    r"\bm+o+t+h+e+r+f+u+c+k+(?:er|ing)?\b",
+    r"\bwhore\b",
+    r"\bslut\b",
+]
 
 BANNED_PHRASES = [
     r"\bofficial\b",
@@ -84,7 +103,7 @@ BANNED_PHRASES = [
     r"\btopless\b",
     r"\bporn(?:o|ography)?\b",
     r"\bonlyfans\b",
-]
+] + PROFANITY_PATTERNS
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
@@ -223,6 +242,44 @@ def check_pause_and_quarantine(
     return errors
 
 
+def get_max_daily_posts(platform: str) -> int:
+    """Resolve safe daily post cap per platform (env > strategy.json > conservative default of 2/day)."""
+    env_map = {
+        "tiktok": "MAX_DAILY_TIKTOK",
+        "instagram": "MAX_DAILY_IG",
+        "youtube": "MAX_DAILY_YT",
+    }
+    env_val = os.environ.get(env_map.get(platform, ""), "").strip()
+    if env_val.isdigit() and int(env_val) > 0:
+        return int(env_val)
+    strat_path = DATA_DIR / "strategy.json"
+    if strat_path.exists():
+        try:
+            strat = json.loads(strat_path.read_text(encoding="utf-8"))
+            cap = (strat.get("daily_cap_by_platform") or {}).get(platform)
+            if isinstance(cap, int) and 1 <= cap <= 6:
+                return cap
+        except Exception:
+            pass
+    return DEFAULT_MAX_DAILY_POSTS.get(platform, 2)
+
+
+def sanitize_ig_first_comment(comment: str | None) -> str | None:
+    """Ensure IG first comment is an engaging question, never bot-like 'source: @...' spam."""
+    if not comment:
+        return None
+    c = comment.strip()
+    if not c:
+        return None
+    bad_re = re.compile(r"(?i)^(source|credit|full\s+clip|clip\s+from|via)\b|@")
+    if bad_re.search(c) or "?" not in c or len(c) < 15:
+        return "Be honest, would you have survived that or folded instantly?"
+    for pat in PROFANITY_PATTERNS:
+        if re.search(pat, c, flags=re.IGNORECASE):
+            return "Be honest, would you have survived that or folded instantly?"
+    return c
+
+
 def check_ledger_and_spacing(
     post_id: str,
     video_sha256: str,
@@ -233,10 +290,17 @@ def check_ledger_and_spacing(
 ) -> list[str]:
     errors: list[str] = []
     entries = ledger.get("entries", [])
+    wat_tz = timezone(timedelta(hours=1))
+    sched_wat_day = scheduled_utc.astimezone(wat_tz).date()
 
     for p in platforms:
+        same_day_count = 0
+        rolling_24h_count = 0
         for rec in entries:
             if rec.get("platform") != p:
+                continue
+            status_val = str(rec.get("status") or "").lower()
+            if status_val.startswith("cancelled"):
                 continue
             if rec.get("post_id") == post_id:
                 errors.append(f"Double-post blocked: post_id {post_id!r} already submitted to {p!r}.")
@@ -245,17 +309,27 @@ def check_ledger_and_spacing(
                     f"Duplicate file blocked: exact video SHA-256 already submitted to {p!r} "
                     f"(as post_id={rec.get('post_id')}). Cut a fresh version before reposting."
                 )
-            if not force_spacing and rec.get("scheduled_time_utc"):
+            if rec.get("scheduled_time_utc"):
                 try:
                     prev_dt = parse_iso_dt(rec["scheduled_time_utc"])
                     gap_hours = abs((scheduled_utc - prev_dt).total_seconds()) / 3600.0
-                    if gap_hours < MIN_SPACING_HOURS:
+                    if not force_spacing and gap_hours < MIN_SPACING_HOURS:
                         errors.append(
                             f"Spacing violation on {p!r}: {gap_hours:.2f}h from {rec.get('post_id')} "
                             f"(minimum {MIN_SPACING_HOURS}h apart)."
                         )
+                    if prev_dt.astimezone(wat_tz).date() == sched_wat_day:
+                        same_day_count += 1
+                    if 0 <= (scheduled_utc - prev_dt).total_seconds() < 24 * 3600:
+                        rolling_24h_count += 1
                 except Exception:
                     pass
+        max_daily = get_max_daily_posts(p)
+        if not force_spacing and (same_day_count >= max_daily or rolling_24h_count >= max_daily):
+            errors.append(
+                f"Daily cap reached on {p!r}: {max(same_day_count, rolling_24h_count)}/{max_daily} posts "
+                f"scheduled on {sched_wat_day} / rolling 24h (prevents spam throttling)."
+            )
     return errors
 
 
@@ -415,22 +489,34 @@ def zernio_schedule_post(
     yt_title: str | None,
     tz_name: str = "Africa/Lagos",
 ) -> dict[str, Any]:
-    """Schedule a video post to one or more connected platforms via Zernio POST /v1/posts."""
+    """Schedule a video post to one or more connected platforms via Zernio POST /v1/posts with human-like time jitter."""
     wat_tz = timezone(timedelta(hours=1))
     now_utc = utc_now()
-    eff_utc = scheduled_utc if scheduled_utc > (now_utc + timedelta(minutes=5)) else (now_utc + timedelta(minutes=10))
+    # Deterministic-random human minute jitter (+6..+24 min) so posts never fire at bot-like :00/:30 clockwork
+    seed_val = int(hashlib.sha256(f"{media_public_url}:{scheduled_utc.isoformat()}".encode()).hexdigest()[:8], 16)
+    base_jitter_min = 6 + (seed_val % 19)
+    tt_extra_min = 17 + ((seed_val >> 8) % 21)
+
+    eff_base = scheduled_utc if scheduled_utc > (now_utc + timedelta(minutes=5)) else (now_utc + timedelta(minutes=10))
+    eff_utc = eff_base + timedelta(minutes=base_jitter_min)
     scheduled_wat_str = eff_utc.astimezone(wat_tz).strftime("%Y-%m-%dT%H:%M:%S")
 
+    clean_ig_fc = sanitize_ig_first_comment(ig_first_comment)
     platform_entries: list[dict[str, Any]] = []
     has_tiktok = False
     for plat, acct_id in platform_accounts.items():
-        entry: dict[str, Any] = {"platform": plat, "accountId": acct_id}
+        plat_dt = eff_utc + timedelta(minutes=tt_extra_min) if (plat == "tiktok" and len(platform_accounts) > 1) else eff_utc
+        entry: dict[str, Any] = {
+            "platform": plat,
+            "accountId": acct_id,
+            "scheduledFor": plat_dt.astimezone(wat_tz).strftime("%Y-%m-%dT%H:%M:%S"),
+        }
         if plat == "tiktok":
             has_tiktok = True
         elif plat == "instagram":
             ig_data: dict[str, Any] = {"thumbOffset": 250}
-            if ig_first_comment:
-                ig_data["firstComment"] = ig_first_comment.strip()
+            if clean_ig_fc:
+                ig_data["firstComment"] = clean_ig_fc
             entry["platformSpecificData"] = ig_data
         elif plat == "youtube":
             entry["platformSpecificData"] = {
@@ -758,6 +844,9 @@ def main() -> int:
         for err in errors:
             print(f"  - {err}", file=sys.stderr)
         return 1
+
+    ig_fc_clean = sanitize_ig_first_comment(args.ig_first_comment)
+    args.ig_first_comment = ig_fc_clean
 
     # Cover frame preparation
     cover_path = args.cover_frame

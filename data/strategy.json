@@ -1,37 +1,190 @@
 {
-  "updated_at_utc": "2026-12-02T09:07:23.565247+00:00",
-  "model_used": "deterministic-fallback",
-  "min_virality_score": 7,
-  "recommended_target_sec": 18,
+  "updated_at_utc": "2026-12-03T05:40:48.875931+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "min_virality_score": 8,
+  "recommended_target_sec": 15,
+  "daily_cap_by_platform": {
+    "tiktok": 1,
+    "instagram": 1,
+    "youtube": 1
+  },
+  "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
-    "ohnepixel",
-    "jynxzi",
     "penta",
-    "shotz",
-    "caseoh"
+    "jynxzi",
+    "darkviperau",
+    "ohnepixel",
+    "kaicenat",
+    "xqc"
+  ],
+  "platform_alerts": [
+    "TIKTOK_THROTTLE_CRISIS: 14 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
+    "IG_CEILING_OR_LOW_REACH: 5/10 recent IG Reels <20 views, median=66.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+    "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
+  ],
+  "winning_hook_examples": [
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENAT PARACHUTE MOMENT GOES WRONG",
+    "XQC GETTING WRECKED IN GTA 6"
+  ],
+  "banned_hook_patterns": [
+    "STREAMER JUST SAW THIS IN GTA 6",
+    "STREAMER LOSING IT OVER GTA VI",
+    "STREAMER IS JUST BUILT DIFFERENT",
+    "STREAMER [VERB] MISSION CHAOS"
   ],
   "winning_patterns": [
-    "Instant-karma vehicle crashes, police chases, robberies, and explosive physics fails within the first 2 seconds",
-    "High-energy shocked facecam reactions stacked cleanly in the top 40% frame",
-    "Tight comedic hooks that name a relatable fail or setup before the payoff hits"
+    "Ultra-short 12-17s clips deliver 2.1x median views (592.5 vs 277) vs medium length; GTA-001 (13.7s) hit 10.2K views",
+    "Fresh <24h Twitch breakout clips with irony/curiosity-gap hooks (\"he lasted three seconds\") outperform stale rips; EXP-R1 median 289 vs flops at 0-4 views",
+    "TikTok manual posts (median 302) crush Zernio auto-clips (median 0.5); IG Zernio median 132 shows platform-specific tooling matters"
   ],
   "avoid_patterns": [
-    "Slow in-game phone/UI menus, inventory browsing, or reading text on screen",
-    "Aimless walking/driving with no climax, punchline, or sudden chaos",
-    "No-facecam gameplay or static Just Chatting commentary without GTA 6 action"
+    "Zernio auto-clipping on TikTok: 14 consecutive <20 views, recent median 0.0, 5/5 recent samples at 0 views",
+    "Generic descriptor hooks (\"lucia is just built different\", \"just saw this\") yield 0-4 views across all platforms",
+    "Stale >24h Twitch clips already ripped by bigger channels: YT Shorts 8/10 recent stuck <20 views, median 3.5"
   ],
-  "hook_style_guidance": "Lead with an immediate tension/irony premise (4-7 ALL CAPS words) that sets up the visual payoff without describing it literally.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 total views. Prioritize high-action instant-karma & loud-reaction clips (>=7/10 virality) and reject slow menu/phone scenes.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific time/stakes (\"3 seconds\", \"please stop\") \u2014 zero generic reactions, zero streamer-name-only opens.",
+  "daily_brief": "TikTok is fully throttled (14 straight zeros via Zernio) and YouTube Shorts seed is droughted (8/10 <20 views). Immediate fix: 48h TikTok cooldown, cap at 1 manual post/day; shift all volume to 13-17s fresh <24h Twitch breakout clips with irony-gap hooks for IG Reels and YT Shorts.",
   "scorecard_snapshot": {
     "total_clips_live": 56,
-    "median_clip_views": 320.0,
+    "median_clip_views": 331.5,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
+      "ultra_short_12_17s_count": 12,
+      "ultra_short_12_17s_median": 592.5,
+      "short_18_22s_count": 16,
+      "short_18_22s_median": 449.0,
       "short_12_22s_count": 28,
-      "short_12_22s_median": 468.0,
+      "short_12_22s_median": 468.5,
       "medium_23_35s_count": 27,
       "medium_23_35s_median": 277
+    },
+    "platform_recent_health": {
+      "tiktok": {
+        "total_measured": 51,
+        "recent_10_median": 0.0,
+        "recent_10_stuck_under_20": 10,
+        "consecutive_tail_stuck": 14,
+        "breakout_500plus_count": 9,
+        "manual_median": 302,
+        "zernio_median": 0.5,
+        "recent_5_samples": [
+          {
+            "id": "GTA-048",
+            "v": 0,
+            "m": "zernio",
+            "hook": "hasan truck just flipped"
+          },
+          {
+            "id": "GTA-049",
+            "v": 0,
+            "m": "zernio",
+            "hook": "ohnepixel just saw this in gta 6"
+          },
+          {
+            "id": "GTA-050",
+            "v": 0,
+            "m": "zernio",
+            "hook": "darkviper cant handle this movement"
+          },
+          {
+            "id": "GTA-051",
+            "v": 0,
+            "m": "zernio",
+            "hook": "hasan losing it over gta vi"
+          },
+          {
+            "id": "GTA-052",
+            "v": 0,
+            "m": "zernio",
+            "hook": "zerkaa hulk mission chaos"
+          }
+        ]
+      },
+      "instagram": {
+        "total_measured": 45,
+        "recent_10_median": 66.0,
+        "recent_10_stuck_under_20": 5,
+        "consecutive_tail_stuck": 0,
+        "breakout_500plus_count": 0,
+        "manual_median": 129.5,
+        "zernio_median": 132,
+        "recent_5_samples": [
+          {
+            "id": "GTA-041",
+            "v": 150,
+            "m": "zernio",
+            "hook": "gta 6 did not let him breathe"
+          },
+          {
+            "id": "GTA-042",
+            "v": 0,
+            "m": "zernio",
+            "hook": "lucia is just built different"
+          },
+          {
+            "id": "GTA-043",
+            "v": 139,
+            "m": "zernio",
+            "hook": "fanum just saw something insane in gta"
+          },
+          {
+            "id": "GTA-044",
+            "v": 144,
+            "m": "zernio",
+            "hook": "kai cenat watching gta vi gameplay"
+          },
+          {
+            "id": "GTA-045",
+            "v": 132,
+            "m": "zernio",
+            "hook": "kai cenat gta 6 parachute moment"
+          }
+        ]
+      },
+      "youtube": {
+        "total_measured": 53,
+        "recent_10_median": 3.5,
+        "recent_10_stuck_under_20": 8,
+        "consecutive_tail_stuck": 2,
+        "breakout_500plus_count": 3,
+        "manual_median": 3,
+        "zernio_median": null,
+        "recent_5_samples": [
+          {
+            "id": "GTA-049",
+            "v": 3,
+            "m": "manual",
+            "hook": "ohnepixel reacts to GTA 6 character fa"
+          },
+          {
+            "id": "LIVE-005",
+            "v": 3,
+            "m": "manual",
+            "hook": "#music #gta6 #gta #gaming #funnymoment"
+          },
+          {
+            "id": "GTA-050",
+            "v": 312,
+            "m": "manual",
+            "hook": "DarkViperAU loses it over tiny GTA VI "
+          },
+          {
+            "id": "GTA-051",
+            "v": 4,
+            "m": "manual",
+            "hook": "Hasan reacts to GTA VI truck moment"
+          },
+          {
+            "id": "GTA-052",
+            "v": 3,
+            "m": "manual",
+            "hook": "Zerkaa's Hulk mission goes completely "
+          }
+        ]
+      }
     }
   }
 }

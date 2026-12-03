@@ -1090,7 +1090,7 @@
   <script>
 /* === DASHBOARD_DATA_START === */
 const DASHBOARD_DATA = {
-  "generated_at_utc": "2026-12-02T09:28:32.961442+00:00",
+  "generated_at_utc": "2026-12-03T05:42:25.227653+00:00",
   "page_name": "Leonida Chaos",
   "timezone": "WAT (UTC+1)",
   "platforms": {
@@ -1337,7 +1337,7 @@ const DASHBOARD_DATA = {
       ]
     },
     "tiktok": {
-      "views": 14740,
+      "views": 14751,
       "likes": 197,
       "shares": 6,
       "comments": 4,
@@ -1358,7 +1358,7 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-004 (2026-11-21)",
-          "views": 990
+          "views": 993
         },
         {
           "label": "GTA-005 (2026-11-21)",
@@ -1418,7 +1418,7 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-019 (2026-11-23)",
-          "views": 170
+          "views": 171
         },
         {
           "label": "GTA-020 (2026-11-23)",
@@ -1466,7 +1466,7 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-031 (2026-11-27)",
-          "views": 651
+          "views": 653
         },
         {
           "label": "GTA-032 (2026-11-27)",
@@ -1474,7 +1474,7 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-033 (2026-11-27)",
-          "views": 471
+          "views": 472
         },
         {
           "label": "GTA-034 (2026-11-27)",
@@ -1506,7 +1506,7 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-038 (2026-11-28)",
-          "views": 472
+          "views": 473
         },
         {
           "label": "GTA-039 (2026-11-28)",
@@ -1526,7 +1526,7 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-043 (2026-11-29)",
-          "views": 0
+          "views": 3
         },
         {
           "label": "GTA-044 (2026-11-30)",
@@ -1579,7 +1579,7 @@ const DASHBOARD_DATA = {
       ]
     },
     "youtube": {
-      "views": 12787,
+      "views": 13247,
       "likes": 37,
       "shares": 0,
       "comments": 0,
@@ -1732,7 +1732,7 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-035 (2026-11-28)",
-          "views": 1000
+          "views": 1100
         },
         {
           "label": "GTA-036 (2026-11-28)",
@@ -1772,7 +1772,7 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-045 (2026-11-30)",
-          "views": 1400
+          "views": 1500
         },
         {
           "label": "GTA-046 (2026-11-30)",
@@ -1780,7 +1780,7 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-047 (2026-11-30)",
-          "views": 10
+          "views": 11
         },
         {
           "label": "GTA-048 (2026-11-30)",
@@ -1788,19 +1788,19 @@ const DASHBOARD_DATA = {
         },
         {
           "label": "GTA-049 (2026-11-30)",
-          "views": 0
+          "views": 3
         },
         {
           "label": "GTA-050 (2026-12-02)",
-          "views": 63
+          "views": 312
         },
         {
           "label": "GTA-051 (2026-12-03)",
-          "views": 0
+          "views": 4
         },
         {
           "label": "GTA-052 (2026-12-03)",
-          "views": 0
+          "views": 3
         },
         {
           "label": "GTA-053 (2026-12-03)",
@@ -1822,7 +1822,7 @@ const DASHBOARD_DATA = {
     }
   },
   "totals": {
-    "views": 31928,
+    "views": 32399,
     "likes": 264,
     "shares": 6,
     "comments": 18,
@@ -2219,42 +2219,225 @@ const DASHBOARD_DATA = {
         "followers": 1,
         "posts": 58
       }
+    },
+    {
+      "date": "2026-12-03",
+      "youtube": {
+        "views": 13247,
+        "views_delta": 460,
+        "likes": 37,
+        "likes_delta": 0,
+        "shares": 0,
+        "followers": 1,
+        "posts": 58
+      },
+      "tiktok": {
+        "views": 14751,
+        "views_delta": 11,
+        "likes": 197,
+        "likes_delta": 0,
+        "shares": 6,
+        "followers": 0,
+        "posts": 58
+      },
+      "instagram": {
+        "views": 4401,
+        "views_delta": 0,
+        "likes": 30,
+        "likes_delta": 0,
+        "shares": 0,
+        "followers": 1,
+        "posts": 58
+      }
     }
   ],
   "strategy": {
-    "updated_at_utc": "2026-12-02T09:07:23.565247+00:00",
-    "model_used": "deterministic-fallback",
-    "min_virality_score": 7,
-    "recommended_target_sec": 18,
+    "updated_at_utc": "2026-12-03T05:40:48.875931+00:00",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "min_virality_score": 8,
+    "recommended_target_sec": 15,
+    "daily_cap_by_platform": {
+      "tiktok": 1,
+      "instagram": 1,
+      "youtube": 1
+    },
+    "active_experiment_arm": "EXP-R2-GAP",
     "priority_streamers": [
-      "ohnepixel",
-      "jynxzi",
       "penta",
-      "shotz",
-      "caseoh"
+      "jynxzi",
+      "darkviperau",
+      "ohnepixel",
+      "kaicenat",
+      "xqc"
+    ],
+    "platform_alerts": [
+      "TIKTOK_THROTTLE_CRISIS: 14 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
+      "IG_CEILING_OR_LOW_REACH: 5/10 recent IG Reels <20 views, median=66.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+      "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
+    ],
+    "winning_hook_examples": [
+      "HE LASTED THREE SECONDS ON THAT BRIDGE",
+      "JASON PLEASE STOP THE CHAOS NOW",
+      "KAI CENAT PARACHUTE MOMENT GOES WRONG",
+      "XQC GETTING WRECKED IN GTA 6"
+    ],
+    "banned_hook_patterns": [
+      "STREAMER JUST SAW THIS IN GTA 6",
+      "STREAMER LOSING IT OVER GTA VI",
+      "STREAMER IS JUST BUILT DIFFERENT",
+      "STREAMER [VERB] MISSION CHAOS"
     ],
     "winning_patterns": [
-      "Instant-karma vehicle crashes, police chases, robberies, and explosive physics fails within the first 2 seconds",
-      "High-energy shocked facecam reactions stacked cleanly in the top 40% frame",
-      "Tight comedic hooks that name a relatable fail or setup before the payoff hits"
+      "Ultra-short 12-17s clips deliver 2.1x median views (592.5 vs 277) vs medium length; GTA-001 (13.7s) hit 10.2K views",
+      "Fresh <24h Twitch breakout clips with irony/curiosity-gap hooks (\"he lasted three seconds\") outperform stale rips; EXP-R1 median 289 vs flops at 0-4 views",
+      "TikTok manual posts (median 302) crush Zernio auto-clips (median 0.5); IG Zernio median 132 shows platform-specific tooling matters"
     ],
     "avoid_patterns": [
-      "Slow in-game phone/UI menus, inventory browsing, or reading text on screen",
-      "Aimless walking/driving with no climax, punchline, or sudden chaos",
-      "No-facecam gameplay or static Just Chatting commentary without GTA 6 action"
+      "Zernio auto-clipping on TikTok: 14 consecutive <20 views, recent median 0.0, 5/5 recent samples at 0 views",
+      "Generic descriptor hooks (\"lucia is just built different\", \"just saw this\") yield 0-4 views across all platforms",
+      "Stale >24h Twitch clips already ripped by bigger channels: YT Shorts 8/10 recent stuck <20 views, median 3.5"
     ],
-    "hook_style_guidance": "Lead with an immediate tension/irony premise (4-7 ALL CAPS words) that sets up the visual payoff without describing it literally.",
-    "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 total views. Prioritize high-action instant-karma & loud-reaction clips (>=7/10 virality) and reject slow menu/phone scenes.",
+    "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific time/stakes (\"3 seconds\", \"please stop\") \u2014 zero generic reactions, zero streamer-name-only opens.",
+    "daily_brief": "TikTok is fully throttled (14 straight zeros via Zernio) and YouTube Shorts seed is droughted (8/10 <20 views). Immediate fix: 48h TikTok cooldown, cap at 1 manual post/day; shift all volume to 13-17s fresh <24h Twitch breakout clips with irony-gap hooks for IG Reels and YT Shorts.",
     "scorecard_snapshot": {
       "total_clips_live": 56,
-      "median_clip_views": 320.0,
+      "median_clip_views": 331.5,
       "top_post_id": "GTA-001",
       "top_post_views": 10272,
       "short_vs_medium": {
+        "ultra_short_12_17s_count": 12,
+        "ultra_short_12_17s_median": 592.5,
+        "short_18_22s_count": 16,
+        "short_18_22s_median": 449.0,
         "short_12_22s_count": 28,
-        "short_12_22s_median": 468.0,
+        "short_12_22s_median": 468.5,
         "medium_23_35s_count": 27,
         "medium_23_35s_median": 277
+      },
+      "platform_recent_health": {
+        "tiktok": {
+          "total_measured": 51,
+          "recent_10_median": 0.0,
+          "recent_10_stuck_under_20": 10,
+          "consecutive_tail_stuck": 14,
+          "breakout_500plus_count": 9,
+          "manual_median": 302,
+          "zernio_median": 0.5,
+          "recent_5_samples": [
+            {
+              "id": "GTA-048",
+              "v": 0,
+              "m": "zernio",
+              "hook": "hasan truck just flipped"
+            },
+            {
+              "id": "GTA-049",
+              "v": 0,
+              "m": "zernio",
+              "hook": "ohnepixel just saw this in gta 6"
+            },
+            {
+              "id": "GTA-050",
+              "v": 0,
+              "m": "zernio",
+              "hook": "darkviper cant handle this movement"
+            },
+            {
+              "id": "GTA-051",
+              "v": 0,
+              "m": "zernio",
+              "hook": "hasan losing it over gta vi"
+            },
+            {
+              "id": "GTA-052",
+              "v": 0,
+              "m": "zernio",
+              "hook": "zerkaa hulk mission chaos"
+            }
+          ]
+        },
+        "instagram": {
+          "total_measured": 45,
+          "recent_10_median": 66.0,
+          "recent_10_stuck_under_20": 5,
+          "consecutive_tail_stuck": 0,
+          "breakout_500plus_count": 0,
+          "manual_median": 129.5,
+          "zernio_median": 132,
+          "recent_5_samples": [
+            {
+              "id": "GTA-041",
+              "v": 150,
+              "m": "zernio",
+              "hook": "gta 6 did not let him breathe"
+            },
+            {
+              "id": "GTA-042",
+              "v": 0,
+              "m": "zernio",
+              "hook": "lucia is just built different"
+            },
+            {
+              "id": "GTA-043",
+              "v": 139,
+              "m": "zernio",
+              "hook": "fanum just saw something insane in gta"
+            },
+            {
+              "id": "GTA-044",
+              "v": 144,
+              "m": "zernio",
+              "hook": "kai cenat watching gta vi gameplay"
+            },
+            {
+              "id": "GTA-045",
+              "v": 132,
+              "m": "zernio",
+              "hook": "kai cenat gta 6 parachute moment"
+            }
+          ]
+        },
+        "youtube": {
+          "total_measured": 53,
+          "recent_10_median": 3.5,
+          "recent_10_stuck_under_20": 8,
+          "consecutive_tail_stuck": 2,
+          "breakout_500plus_count": 3,
+          "manual_median": 3,
+          "zernio_median": null,
+          "recent_5_samples": [
+            {
+              "id": "GTA-049",
+              "v": 3,
+              "m": "manual",
+              "hook": "ohnepixel reacts to GTA 6 character fa"
+            },
+            {
+              "id": "LIVE-005",
+              "v": 3,
+              "m": "manual",
+              "hook": "#music #gta6 #gta #gaming #funnymoment"
+            },
+            {
+              "id": "GTA-050",
+              "v": 312,
+              "m": "manual",
+              "hook": "DarkViperAU loses it over tiny GTA VI "
+            },
+            {
+              "id": "GTA-051",
+              "v": 4,
+              "m": "manual",
+              "hook": "Hasan reacts to GTA VI truck moment"
+            },
+            {
+              "id": "GTA-052",
+              "v": 3,
+              "m": "manual",
+              "hook": "Zerkaa's Hulk mission goes completely "
+            }
+          ]
+        }
       }
     }
   },
@@ -2301,7 +2484,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.7,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710170672416296200 | queued_local | proof:proofs/GTA-001_proof.png | read(2026-11-30T17:29Z):v=853 | read(2026-11-30T23:12Z):v=853 | read(2026-12-01T00:09Z):v=853 | read(2026-12-01T02:34Z):v=853 | read(2026-12-01T05:06Z):v=853 | read(2026-12-01T08:36Z):v=853 | read(2026-12-01T13:46Z):v=853 | read(2026-12-02T03:01Z):v=853 | read(2026-12-02T06:07Z):v=853 | read(2026-12-02T09:07Z):v=853"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710170672416296200 | queued_local | proof:proofs/GTA-001_proof.png | read(2026-11-30T23:12Z):v=853 | read(2026-12-01T00:09Z):v=853 | read(2026-12-01T02:34Z):v=853 | read(2026-12-01T05:06Z):v=853 | read(2026-12-01T08:36Z):v=853 | read(2026-12-01T13:46Z):v=853 | read(2026-12-02T03:01Z):v=853 | read(2026-12-02T06:07Z):v=853 | read(2026-12-02T09:07Z):v=853 | read(2026-12-03T05:40Z):v=853"
     },
     {
       "post_id": "GTA-001",
@@ -2323,7 +2506,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.36,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/W1H_U7FzdlE | queued_local | proof:proofs/GTA-001_proof.png | read(2026-11-30T17:29Z):v=9261 | read(2026-11-30T23:12Z):v=9261 | read(2026-12-01T00:09Z):v=9261 | read(2026-12-01T02:34Z):v=9261 | read(2026-12-01T05:06Z):v=9261 | read(2026-12-01T08:36Z):v=9261 | read(2026-12-01T13:46Z):v=9261 | read(2026-12-02T03:01Z):v=9261 | read(2026-12-02T06:07Z):v=9261 | read(2026-12-02T09:07Z):v=9261"
+      "notes": "https://www.youtube.com/shorts/W1H_U7FzdlE | queued_local | proof:proofs/GTA-001_proof.png | read(2026-11-30T23:12Z):v=9261 | read(2026-12-01T00:09Z):v=9261 | read(2026-12-01T02:34Z):v=9261 | read(2026-12-01T05:06Z):v=9261 | read(2026-12-01T08:36Z):v=9261 | read(2026-12-01T13:46Z):v=9261 | read(2026-12-02T03:01Z):v=9261 | read(2026-12-02T06:07Z):v=9261 | read(2026-12-02T09:07Z):v=9261 | read(2026-12-03T05:40Z):v=9261"
     },
     {
       "post_id": "GTA-002",
@@ -2367,7 +2550,7 @@ const DASHBOARD_DATA = {
       "like_rate": 1.5,
       "comment_rate": 0.0,
       "test_name": "EXP-R1+EXP-R3",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710199728046148872 | queued_local | proof:proofs/GTA-002_proof.png | read(2026-11-30T17:29Z):v=936 | read(2026-11-30T23:12Z):v=936 | read(2026-12-01T00:09Z):v=936 | read(2026-12-01T02:34Z):v=936 | read(2026-12-01T05:06Z):v=936 | read(2026-12-01T08:36Z):v=936 | read(2026-12-01T13:46Z):v=936 | read(2026-12-02T03:01Z):v=936 | read(2026-12-02T06:07Z):v=936 | read(2026-12-02T09:07Z):v=936"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710199728046148872 | queued_local | proof:proofs/GTA-002_proof.png | read(2026-11-30T23:12Z):v=936 | read(2026-12-01T00:09Z):v=936 | read(2026-12-01T02:34Z):v=936 | read(2026-12-01T05:06Z):v=936 | read(2026-12-01T08:36Z):v=936 | read(2026-12-01T13:46Z):v=936 | read(2026-12-02T03:01Z):v=936 | read(2026-12-02T06:07Z):v=936 | read(2026-12-02T09:07Z):v=936 | read(2026-12-03T05:40Z):v=936"
     },
     {
       "post_id": "GTA-002",
@@ -2389,7 +2572,7 @@ const DASHBOARD_DATA = {
       "like_rate": 12.5,
       "comment_rate": 0.0,
       "test_name": "EXP-R1+EXP-R3",
-      "notes": "https://www.youtube.com/shorts/2FEyQJJ8w4U | queued_local | proof:proofs/GTA-002_proof.png | read(2026-11-30T17:29Z):v=6 | read(2026-11-30T23:12Z):v=6 | read(2026-12-01T00:09Z):v=6 | read(2026-12-01T02:34Z):v=6 | read(2026-12-01T05:06Z):v=7 | read(2026-12-01T08:36Z):v=7 | read(2026-12-01T13:46Z):v=7 | read(2026-12-02T03:01Z):v=8 | read(2026-12-02T06:07Z):v=8 | read(2026-12-02T09:07Z):v=8"
+      "notes": "https://www.youtube.com/shorts/2FEyQJJ8w4U | queued_local | proof:proofs/GTA-002_proof.png | read(2026-11-30T23:12Z):v=6 | read(2026-12-01T00:09Z):v=6 | read(2026-12-01T02:34Z):v=6 | read(2026-12-01T05:06Z):v=7 | read(2026-12-01T08:36Z):v=7 | read(2026-12-01T13:46Z):v=7 | read(2026-12-02T03:01Z):v=8 | read(2026-12-02T06:07Z):v=8 | read(2026-12-02T09:07Z):v=8 | read(2026-12-03T05:40Z):v=8"
     },
     {
       "post_id": "GTA-003",
@@ -2433,7 +2616,7 @@ const DASHBOARD_DATA = {
       "like_rate": 4.33,
       "comment_rate": 0.0,
       "test_name": "EXP-R3",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710265204336119048 | queued_local | proof:proofs/GTA-003_proof.png | read(2026-11-30T17:29Z):v=485 | read(2026-11-30T23:12Z):v=485 | read(2026-12-01T00:09Z):v=485 | read(2026-12-01T02:34Z):v=485 | read(2026-12-01T05:06Z):v=485 | read(2026-12-01T08:36Z):v=485 | read(2026-12-01T13:46Z):v=485 | read(2026-12-02T03:01Z):v=485 | read(2026-12-02T06:07Z):v=485 | read(2026-12-02T09:07Z):v=485"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710265204336119048 | queued_local | proof:proofs/GTA-003_proof.png | read(2026-11-30T23:12Z):v=485 | read(2026-12-01T00:09Z):v=485 | read(2026-12-01T02:34Z):v=485 | read(2026-12-01T05:06Z):v=485 | read(2026-12-01T08:36Z):v=485 | read(2026-12-01T13:46Z):v=485 | read(2026-12-02T03:01Z):v=485 | read(2026-12-02T06:07Z):v=485 | read(2026-12-02T09:07Z):v=485 | read(2026-12-03T05:40Z):v=485"
     },
     {
       "post_id": "GTA-003",
@@ -2455,7 +2638,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R3",
-      "notes": "https://www.youtube.com/shorts/v2DcM3n1tbo | queued_local | proof:proofs/GTA-003_proof.png | read(2026-11-30T17:29Z):v=8 | read(2026-11-30T23:12Z):v=8 | read(2026-12-01T00:09Z):v=8 | read(2026-12-01T02:34Z):v=8 | read(2026-12-01T05:06Z):v=8 | read(2026-12-01T08:36Z):v=8 | read(2026-12-01T13:46Z):v=8 | read(2026-12-02T03:01Z):v=9 | read(2026-12-02T06:07Z):v=9 | read(2026-12-02T09:07Z):v=9"
+      "notes": "https://www.youtube.com/shorts/v2DcM3n1tbo | queued_local | proof:proofs/GTA-003_proof.png | read(2026-11-30T23:12Z):v=8 | read(2026-12-01T00:09Z):v=8 | read(2026-12-01T02:34Z):v=8 | read(2026-12-01T05:06Z):v=8 | read(2026-12-01T08:36Z):v=8 | read(2026-12-01T13:46Z):v=8 | read(2026-12-02T03:01Z):v=9 | read(2026-12-02T06:07Z):v=9 | read(2026-12-02T09:07Z):v=9 | read(2026-12-03T05:40Z):v=9"
     },
     {
       "post_id": "GTA-004",
@@ -2490,16 +2673,16 @@ const DASHBOARD_DATA = {
       "yt_title": "",
       "length_sec": 20.04,
       "credit": "@xqc (Twitch)",
-      "views": 990,
+      "views": 993,
       "likes": 15,
       "shares": 4,
       "comments": 0,
       "saves": 2,
       "share_rate": 0.4,
-      "like_rate": 1.52,
+      "like_rate": 1.51,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710585391920712967 | delivered_telegram | proof:proofs/GTA-004_proof.png | read(2026-11-30T17:29Z):v=984 | read(2026-11-30T23:12Z):v=984 | read(2026-12-01T00:09Z):v=984 | read(2026-12-01T02:34Z):v=984 | read(2026-12-01T05:06Z):v=985 | read(2026-12-01T08:36Z):v=985 | read(2026-12-01T13:46Z):v=986 | read(2026-12-02T03:01Z):v=990 | read(2026-12-02T06:07Z):v=990 | read(2026-12-02T09:07Z):v=990"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710585391920712967 | delivered_telegram | proof:proofs/GTA-004_proof.png | read(2026-11-30T23:12Z):v=984 | read(2026-12-01T00:09Z):v=984 | read(2026-12-01T02:34Z):v=984 | read(2026-12-01T05:06Z):v=985 | read(2026-12-01T08:36Z):v=985 | read(2026-12-01T13:46Z):v=986 | read(2026-12-02T03:01Z):v=990 | read(2026-12-02T06:07Z):v=990 | read(2026-12-02T09:07Z):v=990 | read(2026-12-03T05:40Z):v=993"
     },
     {
       "post_id": "GTA-004",
@@ -2521,7 +2704,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/Fm05bHstqNo | delivered_telegram | proof:proofs/GTA-004_proof.png | read(2026-11-30T17:29Z):v=2 | read(2026-11-30T23:12Z):v=2 | read(2026-12-01T00:09Z):v=2 | read(2026-12-01T02:34Z):v=2 | read(2026-12-01T05:06Z):v=2 | read(2026-12-01T08:36Z):v=2 | read(2026-12-01T13:46Z):v=2 | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3"
+      "notes": "https://www.youtube.com/shorts/Fm05bHstqNo | delivered_telegram | proof:proofs/GTA-004_proof.png | read(2026-11-30T23:12Z):v=2 | read(2026-12-01T00:09Z):v=2 | read(2026-12-01T02:34Z):v=2 | read(2026-12-01T05:06Z):v=2 | read(2026-12-01T08:36Z):v=2 | read(2026-12-01T13:46Z):v=2 | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3 | read(2026-12-03T05:40Z):v=3"
     },
     {
       "post_id": "GTA-005",
@@ -2565,7 +2748,7 @@ const DASHBOARD_DATA = {
       "like_rate": 3.68,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710628720364506376 | delivered_telegram | proof:proofs/GTA-005_proof.png | read(2026-11-30T17:29Z):v=163 | read(2026-11-30T23:12Z):v=163 | read(2026-12-01T00:09Z):v=163 | read(2026-12-01T02:34Z):v=163 | read(2026-12-01T05:06Z):v=163 | read(2026-12-01T08:36Z):v=163 | read(2026-12-01T13:46Z):v=163 | read(2026-12-02T03:01Z):v=163 | read(2026-12-02T06:07Z):v=163 | read(2026-12-02T09:07Z):v=163"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710628720364506376 | delivered_telegram | proof:proofs/GTA-005_proof.png | read(2026-11-30T23:12Z):v=163 | read(2026-12-01T00:09Z):v=163 | read(2026-12-01T02:34Z):v=163 | read(2026-12-01T05:06Z):v=163 | read(2026-12-01T08:36Z):v=163 | read(2026-12-01T13:46Z):v=163 | read(2026-12-02T03:01Z):v=163 | read(2026-12-02T06:07Z):v=163 | read(2026-12-02T09:07Z):v=163 | read(2026-12-03T05:40Z):v=163"
     },
     {
       "post_id": "GTA-005",
@@ -2587,7 +2770,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/NpiMqAtJ2_4 | delivered_telegram | proof:proofs/GTA-005_proof.png | read(2026-11-30T17:29Z):v=5 | read(2026-11-30T23:12Z):v=5 | read(2026-12-01T00:09Z):v=5 | read(2026-12-01T02:34Z):v=5 | read(2026-12-01T05:06Z):v=5 | read(2026-12-01T08:36Z):v=5 | read(2026-12-01T13:46Z):v=5 | read(2026-12-02T03:01Z):v=6 | read(2026-12-02T06:07Z):v=6 | read(2026-12-02T09:07Z):v=6"
+      "notes": "https://www.youtube.com/shorts/NpiMqAtJ2_4 | delivered_telegram | proof:proofs/GTA-005_proof.png | read(2026-11-30T23:12Z):v=5 | read(2026-12-01T00:09Z):v=5 | read(2026-12-01T02:34Z):v=5 | read(2026-12-01T05:06Z):v=5 | read(2026-12-01T08:36Z):v=5 | read(2026-12-01T13:46Z):v=5 | read(2026-12-02T03:01Z):v=6 | read(2026-12-02T06:07Z):v=6 | read(2026-12-02T09:07Z):v=6 | read(2026-12-03T05:40Z):v=6"
     },
     {
       "post_id": "GTA-006",
@@ -2631,7 +2814,7 @@ const DASHBOARD_DATA = {
       "like_rate": 1.03,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710644058322095368 | delivered_telegram | proof:proofs/GTA-006_proof.png | read(2026-11-30T17:29Z):v=195 | read(2026-11-30T23:12Z):v=195 | read(2026-12-01T00:09Z):v=195 | read(2026-12-01T02:34Z):v=195 | read(2026-12-01T05:06Z):v=195 | read(2026-12-01T08:36Z):v=195 | read(2026-12-01T13:46Z):v=195 | read(2026-12-02T03:01Z):v=195 | read(2026-12-02T06:07Z):v=195 | read(2026-12-02T09:07Z):v=195"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710644058322095368 | delivered_telegram | proof:proofs/GTA-006_proof.png | read(2026-11-30T23:12Z):v=195 | read(2026-12-01T00:09Z):v=195 | read(2026-12-01T02:34Z):v=195 | read(2026-12-01T05:06Z):v=195 | read(2026-12-01T08:36Z):v=195 | read(2026-12-01T13:46Z):v=195 | read(2026-12-02T03:01Z):v=195 | read(2026-12-02T06:07Z):v=195 | read(2026-12-02T09:07Z):v=195 | read(2026-12-03T05:40Z):v=195"
     },
     {
       "post_id": "GTA-006",
@@ -2653,7 +2836,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/QVONYqH4vaQ | delivered_telegram | proof:proofs/GTA-006_proof.png | read(2026-11-30T17:29Z):v=4 | read(2026-11-30T23:12Z):v=4 | read(2026-12-01T00:09Z):v=4 | read(2026-12-01T02:34Z):v=4 | read(2026-12-01T05:06Z):v=4 | read(2026-12-01T08:36Z):v=4 | read(2026-12-01T13:46Z):v=4 | read(2026-12-02T03:01Z):v=5 | read(2026-12-02T06:07Z):v=5 | read(2026-12-02T09:07Z):v=5"
+      "notes": "https://www.youtube.com/shorts/QVONYqH4vaQ | delivered_telegram | proof:proofs/GTA-006_proof.png | read(2026-11-30T23:12Z):v=4 | read(2026-12-01T00:09Z):v=4 | read(2026-12-01T02:34Z):v=4 | read(2026-12-01T05:06Z):v=4 | read(2026-12-01T08:36Z):v=4 | read(2026-12-01T13:46Z):v=4 | read(2026-12-02T03:01Z):v=5 | read(2026-12-02T06:07Z):v=5 | read(2026-12-02T09:07Z):v=5 | read(2026-12-03T05:40Z):v=5"
     },
     {
       "post_id": "GTA-007",
@@ -2763,7 +2946,7 @@ const DASHBOARD_DATA = {
       "like_rate": 1.05,
       "comment_rate": 0.53,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710682988475993352 | delivered_telegram | proof:proofs/GTA-008_proof.png | read(2026-11-30T17:29Z):v=190 | read(2026-11-30T23:12Z):v=190 | read(2026-12-01T00:09Z):v=190 | read(2026-12-01T02:34Z):v=190 | read(2026-12-01T05:06Z):v=190 | read(2026-12-01T08:36Z):v=190 | read(2026-12-01T13:46Z):v=190 | read(2026-12-02T03:01Z):v=190 | read(2026-12-02T06:07Z):v=190 | read(2026-12-02T09:07Z):v=190"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710682988475993352 | delivered_telegram | proof:proofs/GTA-008_proof.png | read(2026-11-30T23:12Z):v=190 | read(2026-12-01T00:09Z):v=190 | read(2026-12-01T02:34Z):v=190 | read(2026-12-01T05:06Z):v=190 | read(2026-12-01T08:36Z):v=190 | read(2026-12-01T13:46Z):v=190 | read(2026-12-02T03:01Z):v=190 | read(2026-12-02T06:07Z):v=190 | read(2026-12-02T09:07Z):v=190 | read(2026-12-03T05:40Z):v=190"
     },
     {
       "post_id": "GTA-008",
@@ -2785,7 +2968,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.47,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/cC0OqEhCRBk | delivered_telegram | proof:proofs/GTA-008_proof.png | read(2026-11-30T17:29Z):v=213 | read(2026-11-30T23:12Z):v=213 | read(2026-12-01T00:09Z):v=213 | read(2026-12-01T02:34Z):v=213 | read(2026-12-01T05:06Z):v=213 | read(2026-12-01T08:36Z):v=213 | read(2026-12-01T13:46Z):v=213 | read(2026-12-02T03:01Z):v=214 | read(2026-12-02T06:07Z):v=214 | read(2026-12-02T09:07Z):v=214"
+      "notes": "https://www.youtube.com/shorts/cC0OqEhCRBk | delivered_telegram | proof:proofs/GTA-008_proof.png | read(2026-11-30T23:12Z):v=213 | read(2026-12-01T00:09Z):v=213 | read(2026-12-01T02:34Z):v=213 | read(2026-12-01T05:06Z):v=213 | read(2026-12-01T08:36Z):v=213 | read(2026-12-01T13:46Z):v=213 | read(2026-12-02T03:01Z):v=214 | read(2026-12-02T06:07Z):v=214 | read(2026-12-02T09:07Z):v=214 | read(2026-12-03T05:40Z):v=214"
     },
     {
       "post_id": "GTA-009",
@@ -2829,7 +3012,7 @@ const DASHBOARD_DATA = {
       "like_rate": 7.97,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710720375411281159 | delivered_telegram | proof:proofs/GTA-009_proof.png | read(2026-11-30T17:29Z):v=138 | read(2026-11-30T23:12Z):v=138 | read(2026-12-01T00:09Z):v=138 | read(2026-12-01T02:34Z):v=138 | read(2026-12-01T05:06Z):v=138 | read(2026-12-01T08:36Z):v=138 | read(2026-12-01T13:46Z):v=138 | read(2026-12-02T03:01Z):v=138 | read(2026-12-02T06:07Z):v=138 | read(2026-12-02T09:07Z):v=138"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710720375411281159 | delivered_telegram | proof:proofs/GTA-009_proof.png | read(2026-11-30T23:12Z):v=138 | read(2026-12-01T00:09Z):v=138 | read(2026-12-01T02:34Z):v=138 | read(2026-12-01T05:06Z):v=138 | read(2026-12-01T08:36Z):v=138 | read(2026-12-01T13:46Z):v=138 | read(2026-12-02T03:01Z):v=138 | read(2026-12-02T06:07Z):v=138 | read(2026-12-02T09:07Z):v=138 | read(2026-12-03T05:40Z):v=138"
     },
     {
       "post_id": "GTA-009",
@@ -2851,7 +3034,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/hVlxZL_Lm78 | delivered_telegram | proof:proofs/GTA-009_proof.png | read(2026-11-30T17:29Z):v=3 | read(2026-11-30T23:12Z):v=3 | read(2026-12-01T00:09Z):v=3 | read(2026-12-01T02:34Z):v=3 | read(2026-12-01T05:06Z):v=3 | read(2026-12-01T08:36Z):v=3 | read(2026-12-01T13:46Z):v=3 | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4"
+      "notes": "https://www.youtube.com/shorts/hVlxZL_Lm78 | delivered_telegram | proof:proofs/GTA-009_proof.png | read(2026-11-30T23:12Z):v=3 | read(2026-12-01T00:09Z):v=3 | read(2026-12-01T02:34Z):v=3 | read(2026-12-01T05:06Z):v=3 | read(2026-12-01T08:36Z):v=3 | read(2026-12-01T13:46Z):v=3 | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4 | read(2026-12-03T05:40Z):v=4"
     },
     {
       "post_id": "GTA-010",
@@ -2917,7 +3100,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/LGSac2ae3fM | delivered_telegram | proof:proofs/GTA-010_proof.png | read(2026-11-30T17:29Z):v=39 | read(2026-11-30T23:12Z):v=39 | read(2026-12-01T00:09Z):v=39 | read(2026-12-01T02:34Z):v=39 | read(2026-12-01T05:06Z):v=39 | read(2026-12-01T08:36Z):v=39 | read(2026-12-01T13:46Z):v=39 | read(2026-12-02T03:01Z):v=40 | read(2026-12-02T06:07Z):v=40 | read(2026-12-02T09:07Z):v=40"
+      "notes": "https://www.youtube.com/shorts/LGSac2ae3fM | delivered_telegram | proof:proofs/GTA-010_proof.png | read(2026-11-30T23:12Z):v=39 | read(2026-12-01T00:09Z):v=39 | read(2026-12-01T02:34Z):v=39 | read(2026-12-01T05:06Z):v=39 | read(2026-12-01T08:36Z):v=39 | read(2026-12-01T13:46Z):v=39 | read(2026-12-02T03:01Z):v=40 | read(2026-12-02T06:07Z):v=40 | read(2026-12-02T09:07Z):v=40 | read(2026-12-03T05:40Z):v=40"
     },
     {
       "post_id": "GTA-011",
@@ -2961,7 +3144,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.48,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710908204665867528 | delivered_telegram | proof:proofs/GTA-011_proof.png | read(2026-11-30T17:29Z):v=208 | read(2026-11-30T23:12Z):v=208 | read(2026-12-01T00:09Z):v=208 | read(2026-12-01T02:34Z):v=208 | read(2026-12-01T05:06Z):v=208 | read(2026-12-01T08:36Z):v=208 | read(2026-12-01T13:46Z):v=208 | read(2026-12-02T03:01Z):v=208 | read(2026-12-02T06:07Z):v=208 | read(2026-12-02T09:07Z):v=208"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710908204665867528 | delivered_telegram | proof:proofs/GTA-011_proof.png | read(2026-11-30T23:12Z):v=208 | read(2026-12-01T00:09Z):v=208 | read(2026-12-01T02:34Z):v=208 | read(2026-12-01T05:06Z):v=208 | read(2026-12-01T08:36Z):v=208 | read(2026-12-01T13:46Z):v=208 | read(2026-12-02T03:01Z):v=208 | read(2026-12-02T06:07Z):v=208 | read(2026-12-02T09:07Z):v=208 | read(2026-12-03T05:40Z):v=208"
     },
     {
       "post_id": "GTA-011",
@@ -2983,7 +3166,7 @@ const DASHBOARD_DATA = {
       "like_rate": 14.29,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/k4tgu_9NJYo | delivered_telegram | proof:proofs/GTA-011_proof.png | read(2026-11-30T17:29Z):v=6 | read(2026-11-30T23:12Z):v=6 | read(2026-12-01T00:09Z):v=6 | read(2026-12-01T02:34Z):v=6 | read(2026-12-01T05:06Z):v=6 | read(2026-12-01T08:36Z):v=6 | read(2026-12-01T13:46Z):v=6 | read(2026-12-02T03:01Z):v=7 | read(2026-12-02T06:07Z):v=7 | read(2026-12-02T09:07Z):v=7"
+      "notes": "https://www.youtube.com/shorts/k4tgu_9NJYo | delivered_telegram | proof:proofs/GTA-011_proof.png | read(2026-11-30T23:12Z):v=6 | read(2026-12-01T00:09Z):v=6 | read(2026-12-01T02:34Z):v=6 | read(2026-12-01T05:06Z):v=6 | read(2026-12-01T08:36Z):v=6 | read(2026-12-01T13:46Z):v=6 | read(2026-12-02T03:01Z):v=7 | read(2026-12-02T06:07Z):v=7 | read(2026-12-02T09:07Z):v=7 | read(2026-12-03T05:40Z):v=7"
     },
     {
       "post_id": "GTA-012",
@@ -3049,7 +3232,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/9KXUh_74NEY | delivered_telegram | proof:proofs/GTA-012_proof.png | read(2026-11-30T17:29Z):v=2 | read(2026-11-30T23:12Z):v=2 | read(2026-12-01T00:09Z):v=2 | read(2026-12-01T02:34Z):v=2 | read(2026-12-01T05:06Z):v=2 | read(2026-12-01T08:36Z):v=2 | read(2026-12-01T13:46Z):v=2 | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3"
+      "notes": "https://www.youtube.com/shorts/9KXUh_74NEY | delivered_telegram | proof:proofs/GTA-012_proof.png | read(2026-11-30T23:12Z):v=2 | read(2026-12-01T00:09Z):v=2 | read(2026-12-01T02:34Z):v=2 | read(2026-12-01T05:06Z):v=2 | read(2026-12-01T08:36Z):v=2 | read(2026-12-01T13:46Z):v=2 | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3 | read(2026-12-03T05:40Z):v=3"
     },
     {
       "post_id": "GTA-013",
@@ -3093,7 +3276,7 @@ const DASHBOARD_DATA = {
       "like_rate": 2.42,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711306528254479634 | delivered_telegram | proof:proofs/GTA-013_proof.png | read(2026-11-30T17:29Z):v=124 | read(2026-11-30T23:12Z):v=124 | read(2026-12-01T00:09Z):v=124 | read(2026-12-01T02:34Z):v=124 | read(2026-12-01T05:06Z):v=124 | read(2026-12-01T08:36Z):v=124 | read(2026-12-01T13:46Z):v=124 | read(2026-12-02T03:01Z):v=124 | read(2026-12-02T06:07Z):v=124 | read(2026-12-02T09:07Z):v=124"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711306528254479634 | delivered_telegram | proof:proofs/GTA-013_proof.png | read(2026-11-30T23:12Z):v=124 | read(2026-12-01T00:09Z):v=124 | read(2026-12-01T02:34Z):v=124 | read(2026-12-01T05:06Z):v=124 | read(2026-12-01T08:36Z):v=124 | read(2026-12-01T13:46Z):v=124 | read(2026-12-02T03:01Z):v=124 | read(2026-12-02T06:07Z):v=124 | read(2026-12-02T09:07Z):v=124 | read(2026-12-03T05:40Z):v=124"
     },
     {
       "post_id": "GTA-013",
@@ -3115,7 +3298,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/QfNFMO7uoYo | delivered_telegram | proof:proofs/GTA-013_proof.png | read(2026-11-30T17:29Z):v=2 | read(2026-11-30T23:12Z):v=2 | read(2026-12-01T00:09Z):v=2 | read(2026-12-01T02:34Z):v=2 | read(2026-12-01T05:06Z):v=2 | read(2026-12-01T08:36Z):v=2 | read(2026-12-01T13:46Z):v=2 | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3"
+      "notes": "https://www.youtube.com/shorts/QfNFMO7uoYo | delivered_telegram | proof:proofs/GTA-013_proof.png | read(2026-11-30T23:12Z):v=2 | read(2026-12-01T00:09Z):v=2 | read(2026-12-01T02:34Z):v=2 | read(2026-12-01T05:06Z):v=2 | read(2026-12-01T08:36Z):v=2 | read(2026-12-01T13:46Z):v=2 | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3 | read(2026-12-03T05:40Z):v=3"
     },
     {
       "post_id": "GTA-014",
@@ -3159,7 +3342,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.78,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711326417543351570 | delivered_telegram | proof:proofs/GTA-014_proof.png | read(2026-11-30T17:29Z):v=128 | read(2026-11-30T23:12Z):v=128 | read(2026-12-01T00:09Z):v=128 | read(2026-12-01T02:34Z):v=128 | read(2026-12-01T05:06Z):v=128 | read(2026-12-01T08:36Z):v=128 | read(2026-12-01T13:46Z):v=128 | read(2026-12-02T03:01Z):v=128 | read(2026-12-02T06:07Z):v=128 | read(2026-12-02T09:07Z):v=128"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711326417543351570 | delivered_telegram | proof:proofs/GTA-014_proof.png | read(2026-11-30T23:12Z):v=128 | read(2026-12-01T00:09Z):v=128 | read(2026-12-01T02:34Z):v=128 | read(2026-12-01T05:06Z):v=128 | read(2026-12-01T08:36Z):v=128 | read(2026-12-01T13:46Z):v=128 | read(2026-12-02T03:01Z):v=128 | read(2026-12-02T06:07Z):v=128 | read(2026-12-02T09:07Z):v=128 | read(2026-12-03T05:40Z):v=128"
     },
     {
       "post_id": "GTA-014",
@@ -3181,7 +3364,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/NanWn-nlfmA | delivered_telegram | proof:proofs/GTA-014_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/NanWn-nlfmA | delivered_telegram | proof:proofs/GTA-014_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-015",
@@ -3225,7 +3408,7 @@ const DASHBOARD_DATA = {
       "like_rate": 1.53,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711342236117650696 | delivered_telegram | proof:proofs/GTA-015_proof.png | read(2026-11-30T17:29Z):v=131 | read(2026-11-30T23:12Z):v=131 | read(2026-12-01T00:09Z):v=131 | read(2026-12-01T02:34Z):v=131 | read(2026-12-01T05:06Z):v=131 | read(2026-12-01T08:36Z):v=131 | read(2026-12-01T13:46Z):v=131 | read(2026-12-02T03:01Z):v=131 | read(2026-12-02T06:07Z):v=131 | read(2026-12-02T09:07Z):v=131"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711342236117650696 | delivered_telegram | proof:proofs/GTA-015_proof.png | read(2026-11-30T23:12Z):v=131 | read(2026-12-01T00:09Z):v=131 | read(2026-12-01T02:34Z):v=131 | read(2026-12-01T05:06Z):v=131 | read(2026-12-01T08:36Z):v=131 | read(2026-12-01T13:46Z):v=131 | read(2026-12-02T03:01Z):v=131 | read(2026-12-02T06:07Z):v=131 | read(2026-12-02T09:07Z):v=131 | read(2026-12-03T05:40Z):v=131"
     },
     {
       "post_id": "GTA-015",
@@ -3247,7 +3430,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/4-jUNHuU6ts | delivered_telegram | proof:proofs/GTA-015_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/4-jUNHuU6ts | delivered_telegram | proof:proofs/GTA-015_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-016",
@@ -3291,7 +3474,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.65,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711363697045703943 | delivered_telegram | proof:proofs/GTA-016_proof.png | read(2026-11-30T17:29Z):v=155 | read(2026-11-30T23:12Z):v=155 | read(2026-12-01T00:09Z):v=155 | read(2026-12-01T02:34Z):v=155 | read(2026-12-01T05:06Z):v=155 | read(2026-12-01T08:36Z):v=155 | read(2026-12-01T13:46Z):v=155 | read(2026-12-02T03:01Z):v=155 | read(2026-12-02T06:07Z):v=155 | read(2026-12-02T09:07Z):v=155"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711363697045703943 | delivered_telegram | proof:proofs/GTA-016_proof.png | read(2026-11-30T23:12Z):v=155 | read(2026-12-01T00:09Z):v=155 | read(2026-12-01T02:34Z):v=155 | read(2026-12-01T05:06Z):v=155 | read(2026-12-01T08:36Z):v=155 | read(2026-12-01T13:46Z):v=155 | read(2026-12-02T03:01Z):v=155 | read(2026-12-02T06:07Z):v=155 | read(2026-12-02T09:07Z):v=155 | read(2026-12-03T05:40Z):v=155"
     },
     {
       "post_id": "GTA-016",
@@ -3313,7 +3496,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/WAw6WvaBseA | delivered_telegram | proof:proofs/GTA-016_proof.png | read(2026-11-30T17:29Z):v=3 | read(2026-11-30T23:12Z):v=3 | read(2026-12-01T00:09Z):v=3 | read(2026-12-01T02:34Z):v=3 | read(2026-12-01T05:06Z):v=3 | read(2026-12-01T08:36Z):v=3 | read(2026-12-01T13:46Z):v=3 | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4"
+      "notes": "https://www.youtube.com/shorts/WAw6WvaBseA | delivered_telegram | proof:proofs/GTA-016_proof.png | read(2026-11-30T23:12Z):v=3 | read(2026-12-01T00:09Z):v=3 | read(2026-12-01T02:34Z):v=3 | read(2026-12-01T05:06Z):v=3 | read(2026-12-01T08:36Z):v=3 | read(2026-12-01T13:46Z):v=3 | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4 | read(2026-12-03T05:40Z):v=4"
     },
     {
       "post_id": "GTA-017",
@@ -3357,7 +3540,7 @@ const DASHBOARD_DATA = {
       "like_rate": 4.79,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711482973064924424 | delivered_telegram | proof:proofs/GTA-017_proof.png | read(2026-11-30T17:29Z):v=146 | read(2026-11-30T23:12Z):v=146 | read(2026-12-01T00:09Z):v=146 | read(2026-12-01T02:34Z):v=146 | read(2026-12-01T05:06Z):v=146 | read(2026-12-01T08:36Z):v=146 | read(2026-12-01T13:46Z):v=146 | read(2026-12-02T03:01Z):v=146 | read(2026-12-02T06:07Z):v=146 | read(2026-12-02T09:07Z):v=146"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711482973064924424 | delivered_telegram | proof:proofs/GTA-017_proof.png | read(2026-11-30T23:12Z):v=146 | read(2026-12-01T00:09Z):v=146 | read(2026-12-01T02:34Z):v=146 | read(2026-12-01T05:06Z):v=146 | read(2026-12-01T08:36Z):v=146 | read(2026-12-01T13:46Z):v=146 | read(2026-12-02T03:01Z):v=146 | read(2026-12-02T06:07Z):v=146 | read(2026-12-02T09:07Z):v=146 | read(2026-12-03T05:40Z):v=146"
     },
     {
       "post_id": "GTA-017",
@@ -3379,7 +3562,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/FxOPMUu9K9M | delivered_telegram | proof:proofs/GTA-017_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/FxOPMUu9K9M | delivered_telegram | proof:proofs/GTA-017_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-018",
@@ -3423,7 +3606,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711483922701389074 | delivered_telegram | proof:proofs/GTA-018_proof.png | read(2026-11-30T17:29Z):v=153 | read(2026-11-30T23:12Z):v=153 | read(2026-12-01T00:09Z):v=153 | read(2026-12-01T02:34Z):v=153 | read(2026-12-01T05:06Z):v=153 | read(2026-12-01T08:36Z):v=153 | read(2026-12-01T13:46Z):v=153 | read(2026-12-02T03:01Z):v=153 | read(2026-12-02T06:07Z):v=153 | read(2026-12-02T09:07Z):v=153"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711483922701389074 | delivered_telegram | proof:proofs/GTA-018_proof.png | read(2026-11-30T23:12Z):v=153 | read(2026-12-01T00:09Z):v=153 | read(2026-12-01T02:34Z):v=153 | read(2026-12-01T05:06Z):v=153 | read(2026-12-01T08:36Z):v=153 | read(2026-12-01T13:46Z):v=153 | read(2026-12-02T03:01Z):v=153 | read(2026-12-02T06:07Z):v=153 | read(2026-12-02T09:07Z):v=153 | read(2026-12-03T05:40Z):v=153"
     },
     {
       "post_id": "GTA-018",
@@ -3445,7 +3628,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/BzHsMY8Pguw | delivered_telegram | proof:proofs/GTA-018_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/BzHsMY8Pguw | delivered_telegram | proof:proofs/GTA-018_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-019",
@@ -3480,16 +3663,16 @@ const DASHBOARD_DATA = {
       "yt_title": "",
       "length_sec": 30.04,
       "credit": "@Berleezy (YouTube)",
-      "views": 170,
+      "views": 171,
       "likes": 6,
       "shares": 0,
       "comments": 0,
       "saves": 0,
       "share_rate": 0.0,
-      "like_rate": 3.53,
+      "like_rate": 3.51,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711601769738030343 | delivered_telegram | proof:proofs/GTA-019_proof.png | read(2026-11-30T17:29Z):v=168 | read(2026-11-30T23:12Z):v=168 | read(2026-12-01T00:09Z):v=168 | read(2026-12-01T02:34Z):v=168 | read(2026-12-01T05:06Z):v=168 | read(2026-12-01T08:36Z):v=168 | read(2026-12-01T13:46Z):v=168 | read(2026-12-02T03:01Z):v=170 | read(2026-12-02T06:07Z):v=170 | read(2026-12-02T09:07Z):v=170"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711601769738030343 | delivered_telegram | proof:proofs/GTA-019_proof.png | read(2026-11-30T23:12Z):v=168 | read(2026-12-01T00:09Z):v=168 | read(2026-12-01T02:34Z):v=168 | read(2026-12-01T05:06Z):v=168 | read(2026-12-01T08:36Z):v=168 | read(2026-12-01T13:46Z):v=168 | read(2026-12-02T03:01Z):v=170 | read(2026-12-02T06:07Z):v=170 | read(2026-12-02T09:07Z):v=170 | read(2026-12-03T05:40Z):v=171"
     },
     {
       "post_id": "GTA-019",
@@ -3511,7 +3694,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.4,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/BE4gc_NXqLo | delivered_telegram | proof:proofs/GTA-019_proof.png | read(2026-11-30T17:29Z):v=250 | read(2026-11-30T23:12Z):v=250 | read(2026-12-01T00:09Z):v=250 | read(2026-12-01T02:34Z):v=250 | read(2026-12-01T05:06Z):v=250 | read(2026-12-01T08:36Z):v=250 | read(2026-12-01T13:46Z):v=250 | read(2026-12-02T03:01Z):v=251 | read(2026-12-02T06:07Z):v=251 | read(2026-12-02T09:07Z):v=251"
+      "notes": "https://www.youtube.com/shorts/BE4gc_NXqLo | delivered_telegram | proof:proofs/GTA-019_proof.png | read(2026-11-30T23:12Z):v=250 | read(2026-12-01T00:09Z):v=250 | read(2026-12-01T02:34Z):v=250 | read(2026-12-01T05:06Z):v=250 | read(2026-12-01T08:36Z):v=250 | read(2026-12-01T13:46Z):v=250 | read(2026-12-02T03:01Z):v=251 | read(2026-12-02T06:07Z):v=251 | read(2026-12-02T09:07Z):v=251 | read(2026-12-03T05:40Z):v=251"
     },
     {
       "post_id": "GTA-020",
@@ -3555,7 +3738,7 @@ const DASHBOARD_DATA = {
       "like_rate": 5.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711682332620508423 | delivered_telegram | proof:proofs/GTA-020_proof.png | read(2026-11-30T17:29Z):v=120 | read(2026-11-30T23:12Z):v=120 | read(2026-12-01T00:09Z):v=120 | read(2026-12-01T02:34Z):v=120 | read(2026-12-01T05:06Z):v=120 | read(2026-12-01T08:36Z):v=120 | read(2026-12-01T13:46Z):v=120 | read(2026-12-02T03:01Z):v=120 | read(2026-12-02T06:07Z):v=120 | read(2026-12-02T09:07Z):v=120"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711682332620508423 | delivered_telegram | proof:proofs/GTA-020_proof.png | read(2026-11-30T23:12Z):v=120 | read(2026-12-01T00:09Z):v=120 | read(2026-12-01T02:34Z):v=120 | read(2026-12-01T05:06Z):v=120 | read(2026-12-01T08:36Z):v=120 | read(2026-12-01T13:46Z):v=120 | read(2026-12-02T03:01Z):v=120 | read(2026-12-02T06:07Z):v=120 | read(2026-12-02T09:07Z):v=120 | read(2026-12-03T05:40Z):v=120"
     },
     {
       "post_id": "GTA-020",
@@ -3577,7 +3760,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/qE_Oeo-z8QY | delivered_telegram | proof:proofs/GTA-020_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/qE_Oeo-z8QY | delivered_telegram | proof:proofs/GTA-020_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-021",
@@ -3621,7 +3804,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.75,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711709337336466695 | delivered_telegram | proof:proofs/GTA-021_proof.png | read(2026-11-30T17:29Z):v=133 | read(2026-11-30T23:12Z):v=133 | read(2026-12-01T00:09Z):v=133 | read(2026-12-01T02:34Z):v=133 | read(2026-12-01T05:06Z):v=133 | read(2026-12-01T08:36Z):v=133 | read(2026-12-01T13:46Z):v=133 | read(2026-12-02T03:01Z):v=133 | read(2026-12-02T06:07Z):v=133 | read(2026-12-02T09:07Z):v=133"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711709337336466695 | delivered_telegram | proof:proofs/GTA-021_proof.png | read(2026-11-30T23:12Z):v=133 | read(2026-12-01T00:09Z):v=133 | read(2026-12-01T02:34Z):v=133 | read(2026-12-01T05:06Z):v=133 | read(2026-12-01T08:36Z):v=133 | read(2026-12-01T13:46Z):v=133 | read(2026-12-02T03:01Z):v=133 | read(2026-12-02T06:07Z):v=133 | read(2026-12-02T09:07Z):v=133 | read(2026-12-03T05:40Z):v=133"
     },
     {
       "post_id": "GTA-021",
@@ -3643,7 +3826,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/U-nzcT9p1zQ | delivered_telegram | proof:proofs/GTA-021_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/U-nzcT9p1zQ | delivered_telegram | proof:proofs/GTA-021_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-022",
@@ -3687,7 +3870,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.43,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711863160155720967 | delivered_telegram | proof:proofs/GTA-022_proof.png | read(2026-11-30T17:29Z):v=460 | read(2026-11-30T23:12Z):v=460 | read(2026-12-01T00:09Z):v=460 | read(2026-12-01T02:34Z):v=460 | read(2026-12-01T05:06Z):v=460 | read(2026-12-01T08:36Z):v=460 | read(2026-12-01T13:46Z):v=460 | read(2026-12-02T03:01Z):v=460 | read(2026-12-02T06:07Z):v=460 | read(2026-12-02T09:07Z):v=460"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711863160155720967 | delivered_telegram | proof:proofs/GTA-022_proof.png | read(2026-11-30T23:12Z):v=460 | read(2026-12-01T00:09Z):v=460 | read(2026-12-01T02:34Z):v=460 | read(2026-12-01T05:06Z):v=460 | read(2026-12-01T08:36Z):v=460 | read(2026-12-01T13:46Z):v=460 | read(2026-12-02T03:01Z):v=460 | read(2026-12-02T06:07Z):v=460 | read(2026-12-02T09:07Z):v=460 | read(2026-12-03T05:40Z):v=460"
     },
     {
       "post_id": "GTA-022",
@@ -3709,7 +3892,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/awi3_s2sck0 | delivered_telegram | proof:proofs/GTA-022_proof.png | read(2026-11-30T17:29Z):v=1 | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2"
+      "notes": "https://www.youtube.com/shorts/awi3_s2sck0 | delivered_telegram | proof:proofs/GTA-022_proof.png | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2 | read(2026-12-03T05:40Z):v=2"
     },
     {
       "post_id": "GTA-023",
@@ -3753,7 +3936,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.22,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711864764166704391 | delivered_telegram | proof:proofs/GTA-023_proof.png | read(2026-11-30T17:29Z):v=454 | read(2026-11-30T23:12Z):v=454 | read(2026-12-01T00:09Z):v=454 | read(2026-12-01T02:34Z):v=454 | read(2026-12-01T05:06Z):v=454 | read(2026-12-01T08:36Z):v=454 | read(2026-12-01T13:46Z):v=454 | read(2026-12-02T03:01Z):v=454 | read(2026-12-02T06:07Z):v=454 | read(2026-12-02T09:07Z):v=454"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711864764166704391 | delivered_telegram | proof:proofs/GTA-023_proof.png | read(2026-11-30T23:12Z):v=454 | read(2026-12-01T00:09Z):v=454 | read(2026-12-01T02:34Z):v=454 | read(2026-12-01T05:06Z):v=454 | read(2026-12-01T08:36Z):v=454 | read(2026-12-01T13:46Z):v=454 | read(2026-12-02T03:01Z):v=454 | read(2026-12-02T06:07Z):v=454 | read(2026-12-02T09:07Z):v=454 | read(2026-12-03T05:40Z):v=454"
     },
     {
       "post_id": "GTA-023",
@@ -3775,7 +3958,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/CqnfM_zaaZk | delivered_telegram | proof:proofs/GTA-023_proof.png | read(2026-11-30T17:29Z):v=1 | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2"
+      "notes": "https://www.youtube.com/shorts/CqnfM_zaaZk | delivered_telegram | proof:proofs/GTA-023_proof.png | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2 | read(2026-12-03T05:40Z):v=2"
     },
     {
       "post_id": "GTA-024",
@@ -3841,7 +4024,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/LDHUFsQCvKY | delivered_telegram | proof:proofs/GTA-024_proof.png | read(2026-11-30T17:29Z):v=1 | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2"
+      "notes": "https://www.youtube.com/shorts/LDHUFsQCvKY | delivered_telegram | proof:proofs/GTA-024_proof.png | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2 | read(2026-12-03T05:40Z):v=2"
     },
     {
       "post_id": "GTA-025",
@@ -3885,7 +4068,7 @@ const DASHBOARD_DATA = {
       "like_rate": 2.1,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712248087456107784 | delivered_telegram | proof:proofs/GTA-025_proof.png | read(2026-11-30T17:29Z):v=428 | read(2026-11-30T23:12Z):v=428 | read(2026-12-01T00:09Z):v=428 | read(2026-12-01T02:34Z):v=428 | read(2026-12-01T05:06Z):v=428 | read(2026-12-01T08:36Z):v=428 | read(2026-12-01T13:46Z):v=428 | read(2026-12-02T03:01Z):v=428 | read(2026-12-02T06:07Z):v=428 | read(2026-12-02T09:07Z):v=428"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712248087456107784 | delivered_telegram | proof:proofs/GTA-025_proof.png | read(2026-11-30T23:12Z):v=428 | read(2026-12-01T00:09Z):v=428 | read(2026-12-01T02:34Z):v=428 | read(2026-12-01T05:06Z):v=428 | read(2026-12-01T08:36Z):v=428 | read(2026-12-01T13:46Z):v=428 | read(2026-12-02T03:01Z):v=428 | read(2026-12-02T06:07Z):v=428 | read(2026-12-02T09:07Z):v=428 | read(2026-12-03T05:40Z):v=428"
     },
     {
       "post_id": "GTA-025",
@@ -3907,7 +4090,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/zaPZEE58RNE | delivered_telegram | proof:proofs/GTA-025_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/zaPZEE58RNE | delivered_telegram | proof:proofs/GTA-025_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-026",
@@ -3951,7 +4134,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.33,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712210845765225735 | delivered_telegram | proof:proofs/GTA-026_proof.png | read(2026-11-30T17:29Z):v=302 | read(2026-11-30T23:12Z):v=302 | read(2026-12-01T00:09Z):v=302 | read(2026-12-01T02:34Z):v=302 | read(2026-12-01T05:06Z):v=302 | read(2026-12-01T08:36Z):v=302 | read(2026-12-01T13:46Z):v=302 | read(2026-12-02T03:01Z):v=302 | read(2026-12-02T06:07Z):v=302 | read(2026-12-02T09:07Z):v=302"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712210845765225735 | delivered_telegram | proof:proofs/GTA-026_proof.png | read(2026-11-30T23:12Z):v=302 | read(2026-12-01T00:09Z):v=302 | read(2026-12-01T02:34Z):v=302 | read(2026-12-01T05:06Z):v=302 | read(2026-12-01T08:36Z):v=302 | read(2026-12-01T13:46Z):v=302 | read(2026-12-02T03:01Z):v=302 | read(2026-12-02T06:07Z):v=302 | read(2026-12-02T09:07Z):v=302 | read(2026-12-03T05:40Z):v=302"
     },
     {
       "post_id": "GTA-026",
@@ -3973,7 +4156,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/U6QeeFrYnP0 | delivered_telegram | proof:proofs/GTA-026_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=0 | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0"
+      "notes": "https://www.youtube.com/shorts/U6QeeFrYnP0 | delivered_telegram | proof:proofs/GTA-026_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=0 | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0 | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-027",
@@ -4039,7 +4222,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/HrX9gFCM8QA | delivered_telegram | proof:proofs/GTA-027_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/HrX9gFCM8QA | delivered_telegram | proof:proofs/GTA-027_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-028",
@@ -4083,7 +4266,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.69,
       "comment_rate": 0.35,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712496827425197318 | delivered_telegram | proof:proofs/GTA-028_proof.png | read(2026-11-30T17:29Z):v=576 | read(2026-11-30T23:12Z):v=576 | read(2026-12-01T00:09Z):v=576 | read(2026-12-01T02:34Z):v=576 | read(2026-12-01T05:06Z):v=576 | read(2026-12-01T08:36Z):v=576 | read(2026-12-01T13:46Z):v=576 | read(2026-12-02T03:01Z):v=576 | read(2026-12-02T06:07Z):v=576 | read(2026-12-02T09:07Z):v=576"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712496827425197318 | delivered_telegram | proof:proofs/GTA-028_proof.png | read(2026-11-30T23:12Z):v=576 | read(2026-12-01T00:09Z):v=576 | read(2026-12-01T02:34Z):v=576 | read(2026-12-01T05:06Z):v=576 | read(2026-12-01T08:36Z):v=576 | read(2026-12-01T13:46Z):v=576 | read(2026-12-02T03:01Z):v=576 | read(2026-12-02T06:07Z):v=576 | read(2026-12-02T09:07Z):v=576 | read(2026-12-03T05:40Z):v=576"
     },
     {
       "post_id": "GTA-028",
@@ -4105,7 +4288,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/8mQNFbc09sw | delivered_telegram | proof:proofs/GTA-028_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=0 | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0"
+      "notes": "https://www.youtube.com/shorts/8mQNFbc09sw | delivered_telegram | proof:proofs/GTA-028_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=0 | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0 | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-029",
@@ -4149,7 +4332,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.94,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712781691714014482 | delivered_telegram | proof:proofs/GTA-029_proof.png | read(2026-11-30T17:29Z):v=534 | read(2026-11-30T23:12Z):v=534 | read(2026-12-01T00:09Z):v=534 | read(2026-12-01T02:34Z):v=534 | read(2026-12-01T05:06Z):v=534 | read(2026-12-01T08:36Z):v=534 | read(2026-12-01T13:46Z):v=534 | read(2026-12-02T03:01Z):v=534 | read(2026-12-02T06:07Z):v=534 | read(2026-12-02T09:07Z):v=534"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712781691714014482 | delivered_telegram | proof:proofs/GTA-029_proof.png | read(2026-11-30T23:12Z):v=534 | read(2026-12-01T00:09Z):v=534 | read(2026-12-01T02:34Z):v=534 | read(2026-12-01T05:06Z):v=534 | read(2026-12-01T08:36Z):v=534 | read(2026-12-01T13:46Z):v=534 | read(2026-12-02T03:01Z):v=534 | read(2026-12-02T06:07Z):v=534 | read(2026-12-02T09:07Z):v=534 | read(2026-12-03T05:40Z):v=534"
     },
     {
       "post_id": "GTA-029",
@@ -4171,7 +4354,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/XKrrCFFkKJE | delivered_telegram | proof:proofs/GTA-029_proof.png | read(2026-11-30T17:29Z):v=0 | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/XKrrCFFkKJE | delivered_telegram | proof:proofs/GTA-029_proof.png | read(2026-11-30T23:12Z):v=0 | read(2026-12-01T00:09Z):v=0 | read(2026-12-01T02:34Z):v=0 | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=0 | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-030",
@@ -4215,7 +4398,7 @@ const DASHBOARD_DATA = {
       "like_rate": 1.34,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7713105650682842376 | delivered_telegram | proof:proofs/GTA-030_proof.png | stranger=8/10 | captions=no | read(2026-11-30T17:29Z):v=447 | read(2026-11-30T23:12Z):v=447 | read(2026-12-01T00:09Z):v=447 | read(2026-12-01T02:34Z):v=447 | read(2026-12-01T05:06Z):v=447 | read(2026-12-01T08:36Z):v=447 | read(2026-12-01T13:46Z):v=447 | read(2026-12-02T03:01Z):v=448 | read(2026-12-02T06:07Z):v=448 | read(2026-12-02T09:07Z):v=448"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7713105650682842376 | delivered_telegram | proof:proofs/GTA-030_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=447 | read(2026-12-01T00:09Z):v=447 | read(2026-12-01T02:34Z):v=447 | read(2026-12-01T05:06Z):v=447 | read(2026-12-01T08:36Z):v=447 | read(2026-12-01T13:46Z):v=447 | read(2026-12-02T03:01Z):v=448 | read(2026-12-02T06:07Z):v=448 | read(2026-12-02T09:07Z):v=448 | read(2026-12-03T05:40Z):v=448"
     },
     {
       "post_id": "GTA-030",
@@ -4237,7 +4420,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/XanI8NJhUqk | delivered_telegram | proof:proofs/GTA-030_proof.png | stranger=8/10 | captions=no | read(2026-11-30T17:29Z):v=133 | read(2026-11-30T23:12Z):v=133 | read(2026-12-01T00:09Z):v=133 | read(2026-12-01T02:34Z):v=133 | read(2026-12-01T05:06Z):v=133 | read(2026-12-01T08:36Z):v=133 | read(2026-12-01T13:46Z):v=133 | read(2026-12-02T03:01Z):v=134 | read(2026-12-02T06:07Z):v=134 | read(2026-12-02T09:07Z):v=134"
+      "notes": "https://www.youtube.com/shorts/XanI8NJhUqk | delivered_telegram | proof:proofs/GTA-030_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=133 | read(2026-12-01T00:09Z):v=133 | read(2026-12-01T02:34Z):v=133 | read(2026-12-01T05:06Z):v=133 | read(2026-12-01T08:36Z):v=133 | read(2026-12-01T13:46Z):v=133 | read(2026-12-02T03:01Z):v=134 | read(2026-12-02T06:07Z):v=134 | read(2026-12-02T09:07Z):v=134 | read(2026-12-03T05:40Z):v=134"
     },
     {
       "post_id": "GTA-031",
@@ -4272,16 +4455,16 @@ const DASHBOARD_DATA = {
       "yt_title": "Shotz loses control of a mobility scooter in GTA VI",
       "length_sec": 14.83,
       "credit": "@shotz (Twitch)",
-      "views": 651,
+      "views": 653,
       "likes": 2,
       "shares": 0,
       "comments": 0,
-      "saves": 3,
+      "saves": 2,
       "share_rate": 0.0,
       "like_rate": 0.31,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7713305491325177106 | delivered_telegram | proof:proofs/GTA-031_proof.png | stranger=8/10 | captions=no | read(2026-11-30T17:29Z):v=450 | read(2026-11-30T23:12Z):v=450 | read(2026-12-01T00:09Z):v=450 | read(2026-12-01T02:34Z):v=450 | read(2026-12-01T05:06Z):v=450 | read(2026-12-01T08:36Z):v=450 | read(2026-12-01T13:46Z):v=650 | read(2026-12-02T03:01Z):v=651 | read(2026-12-02T06:07Z):v=651 | read(2026-12-02T09:07Z):v=651"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7713305491325177106 | delivered_telegram | proof:proofs/GTA-031_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=450 | read(2026-12-01T00:09Z):v=450 | read(2026-12-01T02:34Z):v=450 | read(2026-12-01T05:06Z):v=450 | read(2026-12-01T08:36Z):v=450 | read(2026-12-01T13:46Z):v=650 | read(2026-12-02T03:01Z):v=651 | read(2026-12-02T06:07Z):v=651 | read(2026-12-02T09:07Z):v=651 | read(2026-12-03T05:40Z):v=653"
     },
     {
       "post_id": "GTA-031",
@@ -4303,7 +4486,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/sxtHQuA9Vm4 | delivered_telegram | proof:proofs/GTA-031_proof.png | stranger=8/10 | captions=no | read(2026-11-30T17:29Z):v=None | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=None | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/sxtHQuA9Vm4 | delivered_telegram | proof:proofs/GTA-031_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=None | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-032",
@@ -4347,7 +4530,7 @@ const DASHBOARD_DATA = {
       "like_rate": 1.23,
       "comment_rate": 0.25,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7713454449867459847 | delivered_telegram | proof:proofs/GTA-032_proof.png | stranger=8/10 | captions=no | read(2026-11-30T17:29Z):v=408 | read(2026-11-30T23:12Z):v=408 | read(2026-12-01T00:09Z):v=408 | read(2026-12-01T02:34Z):v=408 | read(2026-12-01T05:06Z):v=408 | read(2026-12-01T08:36Z):v=408 | read(2026-12-01T13:46Z):v=408 | read(2026-12-02T03:01Z):v=408 | read(2026-12-02T06:07Z):v=408 | read(2026-12-02T09:07Z):v=408"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7713454449867459847 | delivered_telegram | proof:proofs/GTA-032_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=408 | read(2026-12-01T00:09Z):v=408 | read(2026-12-01T02:34Z):v=408 | read(2026-12-01T05:06Z):v=408 | read(2026-12-01T08:36Z):v=408 | read(2026-12-01T13:46Z):v=408 | read(2026-12-02T03:01Z):v=408 | read(2026-12-02T06:07Z):v=408 | read(2026-12-02T09:07Z):v=408 | read(2026-12-03T05:40Z):v=408"
     },
     {
       "post_id": "GTA-032",
@@ -4369,7 +4552,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/tofX2FCSZ_s | delivered_telegram | proof:proofs/GTA-032_proof.png | stranger=8/10 | captions=no | read(2026-11-30T17:29Z):v=7 | read(2026-11-30T23:12Z):v=7 | read(2026-12-01T00:09Z):v=7 | read(2026-12-01T02:34Z):v=7 | read(2026-12-01T05:06Z):v=7 | read(2026-12-01T08:36Z):v=7 | read(2026-12-01T13:46Z):v=7 | read(2026-12-02T03:01Z):v=8 | read(2026-12-02T06:07Z):v=8 | read(2026-12-02T09:07Z):v=8"
+      "notes": "https://www.youtube.com/shorts/tofX2FCSZ_s | delivered_telegram | proof:proofs/GTA-032_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=7 | read(2026-12-01T00:09Z):v=7 | read(2026-12-01T02:34Z):v=7 | read(2026-12-01T05:06Z):v=7 | read(2026-12-01T08:36Z):v=7 | read(2026-12-01T13:46Z):v=7 | read(2026-12-02T03:01Z):v=8 | read(2026-12-02T06:07Z):v=8 | read(2026-12-02T09:07Z):v=8 | read(2026-12-03T05:40Z):v=8"
     },
     {
       "post_id": "GTA-033",
@@ -4404,7 +4587,7 @@ const DASHBOARD_DATA = {
       "yt_title": "Kai Cenat watches a witness get a flying kick for calling the",
       "length_sec": 17.1,
       "credit": "@kaicenat (Twitch)",
-      "views": 471,
+      "views": 472,
       "likes": 2,
       "shares": 0,
       "comments": 0,
@@ -4413,7 +4596,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.42,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714033799360728341 | scheduled_zernio(2026-11-30 19:30 WAT) | proof:proofs/GTA-033_proof.png | stranger=9/10 | captions=no | read(2026-11-30T23:12Z):v=280 | read(2026-12-01T00:09Z):v=401 | read(2026-12-01T02:34Z):v=471 | read(2026-12-01T05:06Z):v=471 | read(2026-12-01T08:36Z):v=471 | read(2026-12-01T13:46Z):v=471 | read(2026-12-02T03:01Z):v=471 | read(2026-12-02T06:07Z):v=471 | read(2026-12-02T09:07Z):v=471"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714033799360728341 | scheduled_zernio(2026-11-30 19:30 WAT) | proof:proofs/GTA-033_proof.png | stranger=9/10 | captions=no | read(2026-11-30T23:12Z):v=280 | read(2026-12-01T00:09Z):v=401 | read(2026-12-01T02:34Z):v=471 | read(2026-12-01T05:06Z):v=471 | read(2026-12-01T08:36Z):v=471 | read(2026-12-01T13:46Z):v=471 | read(2026-12-02T03:01Z):v=471 | read(2026-12-02T06:07Z):v=471 | read(2026-12-02T09:07Z):v=471 | read(2026-12-03T05:40Z):v=472"
     },
     {
       "post_id": "GTA-033",
@@ -4435,7 +4618,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/zc5lorIyke8 | delivered_telegram | proof:proofs/GTA-033_proof.png | stranger=9/10 | captions=no | read(2026-11-30T17:29Z):v=None | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=None | read(2026-12-02T03:01Z):v=None | read(2026-12-02T06:07Z):v=None | read(2026-12-02T09:07Z):v=None"
+      "notes": "https://www.youtube.com/shorts/zc5lorIyke8 | delivered_telegram | proof:proofs/GTA-033_proof.png | stranger=9/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=None | read(2026-12-02T03:01Z):v=None | read(2026-12-02T06:07Z):v=None | read(2026-12-02T09:07Z):v=None | read(2026-12-03T05:40Z):v=None"
     },
     {
       "post_id": "GTA-034",
@@ -4479,7 +4662,7 @@ const DASHBOARD_DATA = {
       "like_rate": 2.3,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714080170751036680 | scheduled_zernio(2026-11-30 22:30 WAT) | proof:proofs/GTA-034_proof.png | stranger=9/10 | captions=no | read(2026-11-30T23:12Z):v=20 | read(2026-12-01T00:09Z):v=28 | read(2026-12-01T02:34Z):v=52 | read(2026-12-01T05:06Z):v=79 | read(2026-12-01T08:36Z):v=185 | read(2026-12-01T13:46Z):v=434 | read(2026-12-02T03:01Z):v=478 | read(2026-12-02T06:07Z):v=478 | read(2026-12-02T09:07Z):v=478"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714080170751036680 | scheduled_zernio(2026-11-30 22:30 WAT) | proof:proofs/GTA-034_proof.png | stranger=9/10 | captions=no | read(2026-11-30T23:12Z):v=20 | read(2026-12-01T00:09Z):v=28 | read(2026-12-01T02:34Z):v=52 | read(2026-12-01T05:06Z):v=79 | read(2026-12-01T08:36Z):v=185 | read(2026-12-01T13:46Z):v=434 | read(2026-12-02T03:01Z):v=478 | read(2026-12-02T06:07Z):v=478 | read(2026-12-02T09:07Z):v=478 | read(2026-12-03T05:40Z):v=478"
     },
     {
       "post_id": "GTA-034",
@@ -4501,7 +4684,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/3s9xCLgcu9k | delivered_telegram | proof:proofs/GTA-034_proof.png | stranger=9/10 | captions=no | read(2026-11-30T17:29Z):v=3 | read(2026-11-30T23:12Z):v=3 | read(2026-12-01T00:09Z):v=3 | read(2026-12-01T02:34Z):v=3 | read(2026-12-01T05:06Z):v=3 | read(2026-12-01T08:36Z):v=3 | read(2026-12-01T13:46Z):v=3 | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4"
+      "notes": "https://www.youtube.com/shorts/3s9xCLgcu9k | delivered_telegram | proof:proofs/GTA-034_proof.png | stranger=9/10 | captions=no | read(2026-11-30T23:12Z):v=3 | read(2026-12-01T00:09Z):v=3 | read(2026-12-01T02:34Z):v=3 | read(2026-12-01T05:06Z):v=3 | read(2026-12-01T08:36Z):v=3 | read(2026-12-01T13:46Z):v=3 | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4 | read(2026-12-03T05:40Z):v=4"
     },
     {
       "post_id": "LIVE-001",
@@ -4545,7 +4728,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.55,
       "comment_rate": 0.0,
       "test_name": "LIVE-SYNC",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711998570408250642 | auto_discovered_live | read(2026-11-30T17:29Z):v=907 | read(2026-11-30T23:12Z):v=907 | read(2026-12-01T00:09Z):v=907 | read(2026-12-01T02:34Z):v=907 | read(2026-12-01T05:06Z):v=907 | read(2026-12-01T08:36Z):v=907 | read(2026-12-01T13:46Z):v=907 | read(2026-12-02T03:01Z):v=907 | read(2026-12-02T06:07Z):v=907 | read(2026-12-02T09:07Z):v=907"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7711998570408250642 | auto_discovered_live | read(2026-11-30T23:12Z):v=907 | read(2026-12-01T00:09Z):v=907 | read(2026-12-01T02:34Z):v=907 | read(2026-12-01T05:06Z):v=907 | read(2026-12-01T08:36Z):v=907 | read(2026-12-01T13:46Z):v=907 | read(2026-12-02T03:01Z):v=907 | read(2026-12-02T06:07Z):v=907 | read(2026-12-02T09:07Z):v=907 | read(2026-12-03T05:40Z):v=907"
     },
     {
       "post_id": "LIVE-001",
@@ -4567,7 +4750,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "LIVE-SYNC",
-      "notes": "https://www.youtube.com/shorts/QtqQQEJwyCA | auto_discovered_live | read(2026-11-30T17:29Z):v=306 | read(2026-11-30T23:12Z):v=306 | read(2026-12-01T00:09Z):v=306 | read(2026-12-01T02:34Z):v=306 | read(2026-12-01T05:06Z):v=305 | read(2026-12-01T08:36Z):v=305 | read(2026-12-01T13:46Z):v=305 | read(2026-12-02T03:01Z):v=306 | read(2026-12-02T06:07Z):v=306 | read(2026-12-02T09:07Z):v=306"
+      "notes": "https://www.youtube.com/shorts/QtqQQEJwyCA | auto_discovered_live | read(2026-11-30T23:12Z):v=306 | read(2026-12-01T00:09Z):v=306 | read(2026-12-01T02:34Z):v=306 | read(2026-12-01T05:06Z):v=305 | read(2026-12-01T08:36Z):v=305 | read(2026-12-01T13:46Z):v=305 | read(2026-12-02T03:01Z):v=306 | read(2026-12-02T06:07Z):v=306 | read(2026-12-02T09:07Z):v=306 | read(2026-12-03T05:40Z):v=306"
     },
     {
       "post_id": "LIVE-002",
@@ -4589,7 +4772,7 @@ const DASHBOARD_DATA = {
       "like_rate": 2.07,
       "comment_rate": 0.0,
       "test_name": "LIVE-SYNC",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712398939969817874 | auto_discovered_live | read(2026-11-30T17:29Z):v=823 | read(2026-11-30T23:12Z):v=823 | read(2026-12-01T00:09Z):v=823 | read(2026-12-01T02:34Z):v=823 | read(2026-12-01T05:06Z):v=823 | read(2026-12-01T08:36Z):v=823 | read(2026-12-01T13:46Z):v=823 | read(2026-12-02T03:01Z):v=823 | read(2026-12-02T06:07Z):v=823 | read(2026-12-02T09:07Z):v=823"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712398939969817874 | auto_discovered_live | read(2026-11-30T23:12Z):v=823 | read(2026-12-01T00:09Z):v=823 | read(2026-12-01T02:34Z):v=823 | read(2026-12-01T05:06Z):v=823 | read(2026-12-01T08:36Z):v=823 | read(2026-12-01T13:46Z):v=823 | read(2026-12-02T03:01Z):v=823 | read(2026-12-02T06:07Z):v=823 | read(2026-12-02T09:07Z):v=823 | read(2026-12-03T05:40Z):v=823"
     },
     {
       "post_id": "LIVE-003",
@@ -4633,7 +4816,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.23,
       "comment_rate": 0.0,
       "test_name": "LIVE-SYNC",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712782892623039751 | auto_discovered_live | read(2026-11-30T17:29Z):v=433 | read(2026-11-30T23:12Z):v=433 | read(2026-12-01T00:09Z):v=433 | read(2026-12-01T02:34Z):v=433 | read(2026-12-01T05:06Z):v=433 | read(2026-12-01T08:36Z):v=433 | read(2026-12-01T13:46Z):v=433 | read(2026-12-02T03:01Z):v=433 | read(2026-12-02T06:07Z):v=433 | read(2026-12-02T09:07Z):v=433"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7712782892623039751 | auto_discovered_live | read(2026-11-30T23:12Z):v=433 | read(2026-12-01T00:09Z):v=433 | read(2026-12-01T02:34Z):v=433 | read(2026-12-01T05:06Z):v=433 | read(2026-12-01T08:36Z):v=433 | read(2026-12-01T13:46Z):v=433 | read(2026-12-02T03:01Z):v=433 | read(2026-12-02T06:07Z):v=433 | read(2026-12-02T09:07Z):v=433 | read(2026-12-03T05:40Z):v=433"
     },
     {
       "post_id": "LIVE-003",
@@ -4655,7 +4838,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "LIVE-SYNC",
-      "notes": "https://www.youtube.com/shorts/YR-A8LWsSgQ | auto_discovered_live | read(2026-11-30T17:29Z):v=1 | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/YR-A8LWsSgQ | auto_discovered_live | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "LIVE-004",
@@ -4721,7 +4904,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.4,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714126508339645717 | scheduled_zernio(2026-12-01 01:30 WAT) | proof:proofs/GTA-035_proof.png | stranger=7/10 | captions=no | read(2026-12-01T02:34Z):v=28 | read(2026-12-01T05:06Z):v=163 | read(2026-12-01T08:36Z):v=500 | read(2026-12-01T13:46Z):v=502 | read(2026-12-02T03:01Z):v=502 | read(2026-12-02T06:07Z):v=502 | read(2026-12-02T09:07Z):v=502"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714126508339645717 | scheduled_zernio(2026-12-01 01:30 WAT) | proof:proofs/GTA-035_proof.png | stranger=7/10 | captions=no | read(2026-12-01T02:34Z):v=28 | read(2026-12-01T05:06Z):v=163 | read(2026-12-01T08:36Z):v=500 | read(2026-12-01T13:46Z):v=502 | read(2026-12-02T03:01Z):v=502 | read(2026-12-02T06:07Z):v=502 | read(2026-12-02T09:07Z):v=502 | read(2026-12-03T05:40Z):v=502"
     },
     {
       "post_id": "GTA-035",
@@ -4734,7 +4917,7 @@ const DASHBOARD_DATA = {
       "yt_title": "Jesus Christ Jason what are you doing",
       "length_sec": 21.1,
       "credit": "@penta (Twitch)",
-      "views": 1000,
+      "views": 1100,
       "likes": 0,
       "shares": 0,
       "comments": 0,
@@ -4743,7 +4926,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/6fx5Wxcde_A | delivered_telegram | proof:proofs/GTA-035_proof.png | stranger=7/10 | captions=no | read(2026-11-30T17:29Z):v=127 | read(2026-11-30T23:12Z):v=208 | read(2026-12-01T00:09Z):v=218 | read(2026-12-01T02:34Z):v=218 | read(2026-12-01T05:06Z):v=244 | read(2026-12-01T08:36Z):v=418 | read(2026-12-01T13:46Z):v=611 | read(2026-12-02T03:01Z):v=1000 | read(2026-12-02T06:07Z):v=1000 | read(2026-12-02T09:07Z):v=1000"
+      "notes": "https://www.youtube.com/shorts/6fx5Wxcde_A | delivered_telegram | proof:proofs/GTA-035_proof.png | stranger=7/10 | captions=no | read(2026-11-30T23:12Z):v=208 | read(2026-12-01T00:09Z):v=218 | read(2026-12-01T02:34Z):v=218 | read(2026-12-01T05:06Z):v=244 | read(2026-12-01T08:36Z):v=418 | read(2026-12-01T13:46Z):v=611 | read(2026-12-02T03:01Z):v=1000 | read(2026-12-02T06:07Z):v=1000 | read(2026-12-02T09:07Z):v=1000 | read(2026-12-03T05:40Z):v=1100"
     },
     {
       "post_id": "GTA-036",
@@ -4787,7 +4970,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.87,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714172986353372424 | scheduled_zernio(2026-12-01 04:30 WAT) | proof:proofs/GTA-036_proof.png | stranger=8/10 | captions=no | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=80 | read(2026-12-01T13:46Z):v=202 | read(2026-12-02T03:01Z):v=458 | read(2026-12-02T06:07Z):v=461 | read(2026-12-02T09:07Z):v=461"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714172986353372424 | scheduled_zernio(2026-12-01 04:30 WAT) | proof:proofs/GTA-036_proof.png | stranger=8/10 | captions=no | read(2026-12-01T05:06Z):v=0 | read(2026-12-01T08:36Z):v=80 | read(2026-12-01T13:46Z):v=202 | read(2026-12-02T03:01Z):v=458 | read(2026-12-02T06:07Z):v=461 | read(2026-12-02T09:07Z):v=461 | read(2026-12-03T05:40Z):v=461"
     },
     {
       "post_id": "GTA-036",
@@ -4809,7 +4992,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/HlXURcF-SBY | delivered_telegram | proof:proofs/GTA-036_proof.png | stranger=8/10 | captions=no | read(2026-11-30T17:29Z):v=1 | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=2 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2"
+      "notes": "https://www.youtube.com/shorts/HlXURcF-SBY | delivered_telegram | proof:proofs/GTA-036_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=1 | read(2026-12-01T00:09Z):v=1 | read(2026-12-01T02:34Z):v=1 | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=2 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2 | read(2026-12-03T05:40Z):v=2"
     },
     {
       "post_id": "GTA-037",
@@ -4853,7 +5036,7 @@ const DASHBOARD_DATA = {
       "like_rate": 1.75,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714219367302499591 | scheduled_zernio(2026-12-01 07:30 WAT) | proof:proofs/GTA-037_proof.png | stranger=8/10 | captions=no | read(2026-12-01T08:36Z):v=28 | read(2026-12-01T13:46Z):v=184 | read(2026-12-02T03:01Z):v=454 | read(2026-12-02T06:07Z):v=455 | read(2026-12-02T09:07Z):v=456"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714219367302499591 | scheduled_zernio(2026-12-01 07:30 WAT) | proof:proofs/GTA-037_proof.png | stranger=8/10 | captions=no | read(2026-12-01T08:36Z):v=28 | read(2026-12-01T13:46Z):v=184 | read(2026-12-02T03:01Z):v=454 | read(2026-12-02T06:07Z):v=455 | read(2026-12-02T09:07Z):v=456 | read(2026-12-03T05:40Z):v=456"
     },
     {
       "post_id": "GTA-037",
@@ -4875,7 +5058,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/kISvOq3gq-M | delivered_telegram | proof:proofs/GTA-037_proof.png | stranger=8/10 | captions=no | read(2026-11-30T17:29Z):v=None | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/kISvOq3gq-M | delivered_telegram | proof:proofs/GTA-037_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-038",
@@ -4910,7 +5093,7 @@ const DASHBOARD_DATA = {
       "yt_title": "DarkViperAU GTA 6 jet ski bridge moment",
       "length_sec": 21.1,
       "credit": "@darkviperau (Twitch)",
-      "views": 472,
+      "views": 473,
       "likes": 6,
       "shares": 0,
       "comments": 0,
@@ -4919,7 +5102,7 @@ const DASHBOARD_DATA = {
       "like_rate": 1.27,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714265980607745298 | scheduled_zernio(2026-12-01 10:30 WAT) | proof:proofs/GTA-038_proof.png | stranger=8/10 | captions=no | read(2026-12-01T13:46Z):v=49 | read(2026-12-02T03:01Z):v=453 | read(2026-12-02T06:07Z):v=472 | read(2026-12-02T09:07Z):v=472"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714265980607745298 | scheduled_zernio(2026-12-01 10:30 WAT) | proof:proofs/GTA-038_proof.png | stranger=8/10 | captions=no | read(2026-12-01T13:46Z):v=49 | read(2026-12-02T03:01Z):v=453 | read(2026-12-02T06:07Z):v=472 | read(2026-12-02T09:07Z):v=472 | read(2026-12-03T05:40Z):v=473"
     },
     {
       "post_id": "GTA-038",
@@ -4941,7 +5124,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/_XtmCrCbOUY | delivered_telegram | proof:proofs/GTA-038_proof.png | stranger=8/10 | captions=no | read(2026-11-30T17:29Z):v=None | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/_XtmCrCbOUY | delivered_telegram | proof:proofs/GTA-038_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-039",
@@ -4985,7 +5168,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714312407870344456 | scheduled_zernio(2026-12-01 13:30 WAT) | proof:proofs/GTA-039_proof.png | stranger=7/10 | captions=no | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714312407870344456 | scheduled_zernio(2026-12-01 13:30 WAT) | proof:proofs/GTA-039_proof.png | stranger=7/10 | captions=no | read(2026-12-01T13:46Z):v=0 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-039",
@@ -5007,7 +5190,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/QbqWAGM1OMI | delivered_telegram | proof:proofs/GTA-039_proof.png | stranger=7/10 | captions=no | read(2026-11-30T17:29Z):v=None | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2"
+      "notes": "https://www.youtube.com/shorts/QbqWAGM1OMI | delivered_telegram | proof:proofs/GTA-039_proof.png | stranger=7/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2 | read(2026-12-03T05:40Z):v=2"
     },
     {
       "post_id": "GTA-040",
@@ -5051,7 +5234,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714358468811017492 | scheduled_zernio(2026-12-01 16:30 WAT) | proof:proofs/GTA-040_proof.png | stranger=8/10 | captions=no | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714358468811017492 | scheduled_zernio(2026-12-01 16:30 WAT) | proof:proofs/GTA-040_proof.png | stranger=8/10 | captions=no | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-040",
@@ -5073,7 +5256,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/DWNafXKkp48 | delivered_telegram | proof:proofs/GTA-040_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3"
+      "notes": "https://www.youtube.com/shorts/DWNafXKkp48 | delivered_telegram | proof:proofs/GTA-040_proof.png | stranger=8/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3 | read(2026-12-03T05:40Z):v=3"
     },
     {
       "post_id": "GTA-041",
@@ -5117,7 +5300,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714404879472610580 | scheduled_zernio(2026-12-01 19:30 WAT) | proof:proofs/GTA-041_proof.png | stranger=7/10 | captions=no | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714404879472610580 | scheduled_zernio(2026-12-01 19:30 WAT) | proof:proofs/GTA-041_proof.png | stranger=7/10 | captions=no | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3 | read(2026-12-03T05:40Z):v=3"
     },
     {
       "post_id": "GTA-041",
@@ -5139,7 +5322,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/56VshXjolvY | delivered_telegram | proof:proofs/GTA-041_proof.png | stranger=7/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=None | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2"
+      "notes": "https://www.youtube.com/shorts/56VshXjolvY | delivered_telegram | proof:proofs/GTA-041_proof.png | stranger=7/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=None | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2 | read(2026-12-03T05:40Z):v=2"
     },
     {
       "post_id": "GTA-042",
@@ -5183,7 +5366,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714451201454116117 | scheduled_zernio(2026-12-01 22:30 WAT) | proof:proofs/GTA-042_proof.png | stranger=9/10 | captions=no | read(2026-12-02T03:01Z):v=0 | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714451201454116117 | scheduled_zernio(2026-12-01 22:30 WAT) | proof:proofs/GTA-042_proof.png | stranger=9/10 | captions=no | read(2026-12-02T03:01Z):v=0 | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0 | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-042",
@@ -5205,7 +5388,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/sH1x7xPEM6k | delivered_telegram | proof:proofs/GTA-042_proof.png | stranger=9/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1"
+      "notes": "https://www.youtube.com/shorts/sH1x7xPEM6k | delivered_telegram | proof:proofs/GTA-042_proof.png | stranger=9/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=1 | read(2026-12-02T06:07Z):v=1 | read(2026-12-02T09:07Z):v=1 | read(2026-12-03T05:40Z):v=1"
     },
     {
       "post_id": "GTA-043",
@@ -5240,7 +5423,7 @@ const DASHBOARD_DATA = {
       "yt_title": "Fanum reacts to wild GTA VI FIB moment",
       "length_sec": 17.1,
       "credit": "@fanum (Twitch)",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "shares": 0,
       "comments": 0,
@@ -5249,7 +5432,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714497628892892424 | scheduled_zernio(2026-12-02 01:30 WAT) | proof:proofs/GTA-043_proof.png | stranger=7/10 | captions=no | read(2026-12-02T03:01Z):v=0 | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714497628892892424 | scheduled_zernio(2026-12-02 01:30 WAT) | proof:proofs/GTA-043_proof.png | stranger=7/10 | captions=no | read(2026-12-02T03:01Z):v=0 | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0 | read(2026-12-03T05:40Z):v=3"
     },
     {
       "post_id": "GTA-043",
@@ -5271,7 +5454,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/DQmZx2oQdfY | delivered_telegram | proof:proofs/GTA-043_proof.png | stranger=7/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=None | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4"
+      "notes": "https://www.youtube.com/shorts/DQmZx2oQdfY | delivered_telegram | proof:proofs/GTA-043_proof.png | stranger=7/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=None | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4 | read(2026-12-03T05:40Z):v=4"
     },
     {
       "post_id": "GTA-044",
@@ -5315,7 +5498,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714544105958739220 | scheduled_zernio(2026-12-02 04:30 WAT) | proof:proofs/GTA-044_proof.png | stranger=7/10 | captions=no | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714544105958739220 | scheduled_zernio(2026-12-02 04:30 WAT) | proof:proofs/GTA-044_proof.png | stranger=7/10 | captions=no | read(2026-12-02T06:07Z):v=0 | read(2026-12-02T09:07Z):v=0 | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-044",
@@ -5337,7 +5520,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/EhHFZD8fRQ8 | delivered_telegram | proof:proofs/GTA-044_proof.png | stranger=7/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2"
+      "notes": "https://www.youtube.com/shorts/EhHFZD8fRQ8 | delivered_telegram | proof:proofs/GTA-044_proof.png | stranger=7/10 | captions=no | read(2026-11-30T23:12Z):v=None | read(2026-12-01T00:09Z):v=None | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=1 | read(2026-12-01T08:36Z):v=1 | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2 | read(2026-12-03T05:40Z):v=2"
     },
     {
       "post_id": "GTA-045",
@@ -5381,7 +5564,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714590868992167186 | scheduled_zernio(2026-12-02 07:30 WAT) | proof:proofs/GTA-045_proof.png | stranger=8/10 | captions=no | read(2026-12-02T09:07Z):v=0"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714590868992167186 | scheduled_zernio(2026-12-02 07:30 WAT) | proof:proofs/GTA-045_proof.png | stranger=8/10 | captions=no | read(2026-12-02T09:07Z):v=0 | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-045",
@@ -5394,7 +5577,7 @@ const DASHBOARD_DATA = {
       "yt_title": "Kai Cenat reacts to GTA 6 parachute landing",
       "length_sec": 23.1,
       "credit": "@kaicenat (Twitch)",
-      "views": 1400,
+      "views": 1500,
       "likes": 0,
       "shares": 0,
       "comments": 0,
@@ -5403,7 +5586,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/lzbrqkspDxk | delivered_telegram | proof:proofs/GTA-045_proof.png | stranger=8/10 | captions=no | read(2026-12-01T02:34Z):v=92 | read(2026-12-01T05:06Z):v=233 | read(2026-12-01T08:36Z):v=491 | read(2026-12-01T13:46Z):v=1000 | read(2026-12-02T03:01Z):v=1400 | read(2026-12-02T06:07Z):v=1400 | read(2026-12-02T09:07Z):v=1400"
+      "notes": "https://www.youtube.com/shorts/lzbrqkspDxk | delivered_telegram | proof:proofs/GTA-045_proof.png | stranger=8/10 | captions=no | read(2026-12-01T02:34Z):v=92 | read(2026-12-01T05:06Z):v=233 | read(2026-12-01T08:36Z):v=491 | read(2026-12-01T13:46Z):v=1000 | read(2026-12-02T03:01Z):v=1400 | read(2026-12-02T06:07Z):v=1400 | read(2026-12-02T09:07Z):v=1400 | read(2026-12-03T05:40Z):v=1500"
     },
     {
       "post_id": "GTA-046",
@@ -5412,7 +5595,7 @@ const DASHBOARD_DATA = {
       "platform": "instagram",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "FANUM GTA 6 WEIGHT LOSS",
+      "hook": "fanum really entered his weight loss arc",
       "yt_title": "Fanum gets his GTA 6 character shredded in the gym",
       "length_sec": 25.1,
       "credit": "@fanum (Twitch)",
@@ -5425,7 +5608,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio(2026-12-02 10:30 WAT) | proof:proofs/GTA-046_proof.png | stranger=9/10 | captions=no"
+      "notes": "https://www.instagram.com/reel/DgcPNBCSIFg/ | scheduled_zernio(2026-12-02 10:30 WAT) | proof:proofs/GTA-046_proof.png | stranger=9/10 | captions=no | bound_zernio(2026-12-03T05:40Z)"
     },
     {
       "post_id": "GTA-046",
@@ -5434,7 +5617,7 @@ const DASHBOARD_DATA = {
       "platform": "tiktok",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "FANUM GTA 6 WEIGHT LOSS",
+      "hook": "fanum really entered his weight loss arc",
       "yt_title": "Fanum gets his GTA 6 character shredded in the gym",
       "length_sec": 25.1,
       "credit": "@fanum (Twitch)",
@@ -5447,7 +5630,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio(2026-12-02 10:30 WAT) | proof:proofs/GTA-046_proof.png | stranger=9/10 | captions=no"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714636796021280018 | scheduled_zernio(2026-12-02 10:30 WAT) | proof:proofs/GTA-046_proof.png | stranger=9/10 | captions=no | bound_zernio(2026-12-03T05:40Z) | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-046",
@@ -5469,7 +5652,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/tQ1o2e-dC1o | delivered_telegram | proof:proofs/GTA-046_proof.png | stranger=9/10 | captions=no | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4"
+      "notes": "https://www.youtube.com/shorts/tQ1o2e-dC1o | delivered_telegram | proof:proofs/GTA-046_proof.png | stranger=9/10 | captions=no | read(2026-12-01T02:34Z):v=None | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=None | read(2026-12-01T13:46Z):v=1 | read(2026-12-02T03:01Z):v=4 | read(2026-12-02T06:07Z):v=4 | read(2026-12-02T09:07Z):v=4 | read(2026-12-03T05:40Z):v=4"
     },
     {
       "post_id": "GTA-047",
@@ -5478,7 +5661,7 @@ const DASHBOARD_DATA = {
       "platform": "instagram",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "XQC GTA VAN CHAOS",
+      "hook": "xqc reacting to gta 6 van",
       "yt_title": "xQc loses it over GTA 6 van physics",
       "length_sec": 19.97,
       "credit": "@xqc (Twitch)",
@@ -5491,7 +5674,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio(2026-12-02 13:30 WAT) | proof:proofs/GTA-047_proof.png | stranger=7/10 | captions=no"
+      "notes": "https://www.instagram.com/reel/Dgcj2FaqyZw/ | scheduled_zernio(2026-12-02 13:30 WAT) | proof:proofs/GTA-047_proof.png | stranger=7/10 | captions=no | bound_zernio(2026-12-03T05:40Z)"
     },
     {
       "post_id": "GTA-047",
@@ -5500,7 +5683,7 @@ const DASHBOARD_DATA = {
       "platform": "tiktok",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "XQC GTA VAN CHAOS",
+      "hook": "xqc reacting to gta 6 van",
       "yt_title": "xQc loses it over GTA 6 van physics",
       "length_sec": 19.97,
       "credit": "@xqc (Twitch)",
@@ -5513,7 +5696,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio(2026-12-02 13:30 WAT) | proof:proofs/GTA-047_proof.png | stranger=7/10 | captions=no"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714683071571741958 | scheduled_zernio(2026-12-02 13:30 WAT) | proof:proofs/GTA-047_proof.png | stranger=7/10 | captions=no | bound_zernio(2026-12-03T05:40Z) | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-047",
@@ -5526,7 +5709,7 @@ const DASHBOARD_DATA = {
       "yt_title": "xQc loses it over GTA 6 van physics",
       "length_sec": 19.97,
       "credit": "@xqc (Twitch)",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "shares": 0,
       "comments": 0,
@@ -5535,7 +5718,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/XcDFz0DWpL8 | delivered_telegram | proof:proofs/GTA-047_proof.png | stranger=7/10 | captions=no | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=8 | read(2026-12-01T13:46Z):v=8 | read(2026-12-02T03:01Z):v=10 | read(2026-12-02T06:07Z):v=10 | read(2026-12-02T09:07Z):v=10"
+      "notes": "https://www.youtube.com/shorts/XcDFz0DWpL8 | delivered_telegram | proof:proofs/GTA-047_proof.png | stranger=7/10 | captions=no | read(2026-12-01T05:06Z):v=None | read(2026-12-01T08:36Z):v=8 | read(2026-12-01T13:46Z):v=8 | read(2026-12-02T03:01Z):v=10 | read(2026-12-02T06:07Z):v=10 | read(2026-12-02T09:07Z):v=10 | read(2026-12-03T05:40Z):v=11"
     },
     {
       "post_id": "GTA-048",
@@ -5544,7 +5727,7 @@ const DASHBOARD_DATA = {
       "platform": "instagram",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "HASAN TRUCK FLIPS OVER",
+      "hook": "hasan truck just flipped",
       "yt_title": "Hasan's truck flips over in GTA 6",
       "length_sec": 17.1,
       "credit": "@hasanabi (Twitch)",
@@ -5557,7 +5740,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio(2026-12-02 16:30 WAT) | proof:proofs/GTA-048_proof.png | stranger=8/10 | captions=no"
+      "notes": "https://www.instagram.com/reel/Dgc4d4fSWjG/ | scheduled_zernio(2026-12-02 16:30 WAT) | proof:proofs/GTA-048_proof.png | stranger=8/10 | captions=no | bound_zernio(2026-12-03T05:40Z)"
     },
     {
       "post_id": "GTA-048",
@@ -5566,7 +5749,7 @@ const DASHBOARD_DATA = {
       "platform": "tiktok",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "HASAN TRUCK FLIPS OVER",
+      "hook": "hasan truck just flipped",
       "yt_title": "Hasan's truck flips over in GTA 6",
       "length_sec": 17.1,
       "credit": "@hasanabi (Twitch)",
@@ -5579,7 +5762,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio(2026-12-02 16:30 WAT) | proof:proofs/GTA-048_proof.png | stranger=8/10 | captions=no"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714729715990334741 | scheduled_zernio(2026-12-02 16:30 WAT) | proof:proofs/GTA-048_proof.png | stranger=8/10 | captions=no | bound_zernio(2026-12-03T05:40Z) | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-048",
@@ -5601,7 +5784,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/Bl1Igl7EJkU | delivered_telegram | proof:proofs/GTA-048_proof.png | stranger=8/10 | captions=no | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2"
+      "notes": "https://www.youtube.com/shorts/Bl1Igl7EJkU | delivered_telegram | proof:proofs/GTA-048_proof.png | stranger=8/10 | captions=no | read(2026-12-02T03:01Z):v=2 | read(2026-12-02T06:07Z):v=2 | read(2026-12-02T09:07Z):v=2 | read(2026-12-03T05:40Z):v=2"
     },
     {
       "post_id": "GTA-049",
@@ -5610,7 +5793,7 @@ const DASHBOARD_DATA = {
       "platform": "instagram",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "OHNEPIXEL GTA 6 CHARACTER FALLS",
+      "hook": "ohnepixel just saw this in gta 6",
       "yt_title": "ohnepixel reacts to GTA 6 character falling flat",
       "length_sec": 17.1,
       "credit": "@ohnepixel (Twitch)",
@@ -5623,7 +5806,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio(2026-12-02 19:30 WAT) | proof:proofs/GTA-049_proof.png | stranger=9/10 | captions=no"
+      "notes": "https://www.instagram.com/reel/DgdNCQ4KA49/ | scheduled_zernio(2026-12-02 19:30 WAT) | proof:proofs/GTA-049_proof.png | stranger=9/10 | captions=no | bound_zernio(2026-12-03T05:40Z)"
     },
     {
       "post_id": "GTA-049",
@@ -5632,7 +5815,7 @@ const DASHBOARD_DATA = {
       "platform": "tiktok",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "OHNEPIXEL GTA 6 CHARACTER FALLS",
+      "hook": "ohnepixel just saw this in gta 6",
       "yt_title": "ohnepixel reacts to GTA 6 character falling flat",
       "length_sec": 17.1,
       "credit": "@ohnepixel (Twitch)",
@@ -5645,7 +5828,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio(2026-12-02 19:30 WAT) | proof:proofs/GTA-049_proof.png | stranger=9/10 | captions=no"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714775983655521557 | scheduled_zernio(2026-12-02 19:30 WAT) | proof:proofs/GTA-049_proof.png | stranger=9/10 | captions=no | bound_zernio(2026-12-03T05:40Z) | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-049",
@@ -5658,7 +5841,7 @@ const DASHBOARD_DATA = {
       "yt_title": "ohnepixel reacts to GTA 6 character falling flat",
       "length_sec": 17.1,
       "credit": "@ohnepixel (Twitch)",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "shares": 0,
       "comments": 0,
@@ -5667,7 +5850,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/P4qMiz55yIU | delivered_telegram | proof:proofs/GTA-049_proof.png | stranger=9/10 | captions=no | read(2026-12-02T03:01Z):v=None | read(2026-12-02T06:07Z):v=None | read(2026-12-02T09:07Z):v=None"
+      "notes": "https://www.youtube.com/shorts/P4qMiz55yIU | delivered_telegram | proof:proofs/GTA-049_proof.png | stranger=9/10 | captions=no | read(2026-12-02T03:01Z):v=None | read(2026-12-02T06:07Z):v=None | read(2026-12-02T09:07Z):v=None | read(2026-12-03T05:40Z):v=3"
     },
     {
       "post_id": "GTA-050",
@@ -5676,7 +5859,7 @@ const DASHBOARD_DATA = {
       "platform": "instagram",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "DARKVIPER GTA VI GLITCH",
+      "hook": "darkviper cant handle this movement",
       "yt_title": "DarkViperAU loses it over tiny GTA VI movement",
       "length_sec": 20.5,
       "credit": "@darkviperau (Twitch)",
@@ -5689,7 +5872,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio | proof:proofs/GTA-050_proof.png | stranger=8/10 | captions=yes"
+      "notes": "https://www.instagram.com/reel/Dgdhq2YpVrl/ | scheduled_zernio | proof:proofs/GTA-050_proof.png | stranger=8/10 | captions=yes | bound_zernio(2026-12-03T05:40Z)"
     },
     {
       "post_id": "GTA-050",
@@ -5698,7 +5881,7 @@ const DASHBOARD_DATA = {
       "platform": "tiktok",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "DARKVIPER GTA VI GLITCH",
+      "hook": "darkviper cant handle this movement",
       "yt_title": "DarkViperAU loses it over tiny GTA VI movement",
       "length_sec": 20.5,
       "credit": "@darkviperau (Twitch)",
@@ -5711,7 +5894,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio | proof:proofs/GTA-050_proof.png | stranger=8/10 | captions=yes"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714822454970961159 | scheduled_zernio | proof:proofs/GTA-050_proof.png | stranger=8/10 | captions=yes | bound_zernio(2026-12-03T05:40Z) | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-050",
@@ -5724,7 +5907,7 @@ const DASHBOARD_DATA = {
       "yt_title": "DarkViperAU loses it over tiny GTA VI movement",
       "length_sec": 20.5,
       "credit": "@darkviperau (Twitch)",
-      "views": 63,
+      "views": 312,
       "likes": 0,
       "shares": 0,
       "comments": 0,
@@ -5733,7 +5916,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/jgHfQYSt6FE | delivered_telegram | proof:proofs/GTA-050_proof.png | stranger=8/10 | captions=yes | read(2026-12-02T03:01Z):v=32 | read(2026-12-02T06:07Z):v=44 | read(2026-12-02T09:07Z):v=63"
+      "notes": "https://www.youtube.com/shorts/jgHfQYSt6FE | delivered_telegram | proof:proofs/GTA-050_proof.png | stranger=8/10 | captions=yes | read(2026-12-02T03:01Z):v=32 | read(2026-12-02T06:07Z):v=44 | read(2026-12-02T09:07Z):v=63 | read(2026-12-03T05:40Z):v=312"
     },
     {
       "post_id": "GTA-051",
@@ -5742,7 +5925,7 @@ const DASHBOARD_DATA = {
       "platform": "instagram",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "HASAN GTA VI TRUCK MOMENT",
+      "hook": "hasan losing it over gta vi",
       "yt_title": "Hasan reacts to GTA VI truck moment",
       "length_sec": 24.47,
       "credit": "@hasanabi (Twitch)",
@@ -5755,7 +5938,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio | proof:proofs/GTA-051_proof.png | stranger=8/10 | captions=yes"
+      "notes": "https://www.instagram.com/reel/Dgd2RyVAUxg/ | scheduled_zernio | proof:proofs/GTA-051_proof.png | stranger=8/10 | captions=yes | bound_zernio(2026-12-03T05:40Z)"
     },
     {
       "post_id": "GTA-051",
@@ -5764,7 +5947,7 @@ const DASHBOARD_DATA = {
       "platform": "tiktok",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "HASAN GTA VI TRUCK MOMENT",
+      "hook": "hasan losing it over gta vi",
       "yt_title": "Hasan reacts to GTA VI truck moment",
       "length_sec": 24.47,
       "credit": "@hasanabi (Twitch)",
@@ -5777,7 +5960,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio | proof:proofs/GTA-051_proof.png | stranger=8/10 | captions=yes"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714868854609972487 | scheduled_zernio | proof:proofs/GTA-051_proof.png | stranger=8/10 | captions=yes | bound_zernio(2026-12-03T05:40Z) | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-051",
@@ -5790,7 +5973,7 @@ const DASHBOARD_DATA = {
       "yt_title": "Hasan reacts to GTA VI truck moment",
       "length_sec": 24.47,
       "credit": "@hasanabi (Twitch)",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "shares": 0,
       "comments": 0,
@@ -5799,7 +5982,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/0yevwFHftYo | delivered_telegram | proof:proofs/GTA-051_proof.png | stranger=8/10 | captions=yes | read(2026-12-02T06:07Z):v=None | read(2026-12-02T09:07Z):v=None"
+      "notes": "https://www.youtube.com/shorts/0yevwFHftYo | delivered_telegram | proof:proofs/GTA-051_proof.png | stranger=8/10 | captions=yes | read(2026-12-02T06:07Z):v=None | read(2026-12-02T09:07Z):v=None | read(2026-12-03T05:40Z):v=4"
     },
     {
       "post_id": "GTA-052",
@@ -5808,7 +5991,7 @@ const DASHBOARD_DATA = {
       "platform": "instagram",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "ZERKAA HULK MISSION CHAOS",
+      "hook": "zerkaa hulk mission chaos",
       "yt_title": "Zerkaa's Hulk mission goes completely wrong",
       "length_sec": 15.1,
       "credit": "@zerkaa (Twitch)",
@@ -5821,7 +6004,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio | proof:proofs/GTA-052_proof.png | stranger=8/10 | captions=yes"
+      "notes": "https://www.instagram.com/reel/DgeK8TIw7gx/ | scheduled_zernio | proof:proofs/GTA-052_proof.png | stranger=8/10 | captions=yes | bound_zernio(2026-12-03T05:40Z)"
     },
     {
       "post_id": "GTA-052",
@@ -5830,7 +6013,7 @@ const DASHBOARD_DATA = {
       "platform": "tiktok",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "ZERKAA HULK MISSION CHAOS",
+      "hook": "zerkaa hulk mission chaos",
       "yt_title": "Zerkaa's Hulk mission goes completely wrong",
       "length_sec": 15.1,
       "credit": "@zerkaa (Twitch)",
@@ -5843,7 +6026,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "scheduled_zernio | proof:proofs/GTA-052_proof.png | stranger=8/10 | captions=yes"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7714915244107140372 | scheduled_zernio | proof:proofs/GTA-052_proof.png | stranger=8/10 | captions=yes | bound_zernio(2026-12-03T05:40Z) | read(2026-12-03T05:40Z):v=0"
     },
     {
       "post_id": "GTA-052",
@@ -5856,7 +6039,7 @@ const DASHBOARD_DATA = {
       "yt_title": "Zerkaa's Hulk mission goes completely wrong",
       "length_sec": 15.1,
       "credit": "@zerkaa (Twitch)",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "shares": 0,
       "comments": 0,
@@ -5865,7 +6048,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/zXH5Y5UBvSc | delivered_telegram | proof:proofs/GTA-052_proof.png | stranger=8/10 | captions=yes | read(2026-12-02T09:07Z):v=None"
+      "notes": "https://www.youtube.com/shorts/zXH5Y5UBvSc | delivered_telegram | proof:proofs/GTA-052_proof.png | stranger=8/10 | captions=yes | read(2026-12-02T09:07Z):v=None | read(2026-12-03T05:40Z):v=3"
     },
     {
       "post_id": "GTA-053",
@@ -5918,7 +6101,7 @@ const DASHBOARD_DATA = {
       "platform": "youtube",
       "pillar": "stream_clipper_30s",
       "format": "stack_or_full",
-      "hook": "AGENT00 IS UNSTOPPABLE",
+      "hook": "Agent00 goes unstoppable in chaotic GTA VI moment",
       "yt_title": "Agent00 goes unstoppable in chaotic GTA VI moment",
       "length_sec": 15.1,
       "credit": "@agent00 (Twitch)",
@@ -5931,7 +6114,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "delivered_telegram | proof:proofs/GTA-053_proof.png | stranger=7/10 | captions=yes"
+      "notes": "https://www.youtube.com/shorts/YxhHlNmajdM | delivered_telegram | proof:proofs/GTA-053_proof.png | stranger=7/10 | captions=yes | read(2026-12-03T05:40Z):v=None"
     },
     {
       "post_id": "LIVE-005",
@@ -5953,7 +6136,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "LIVE-SYNC",
-      "notes": "https://www.youtube.com/shorts/Su8XYIiDVG8 | auto_discovered_live | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3"
+      "notes": "https://www.youtube.com/shorts/Su8XYIiDVG8 | auto_discovered_live | read(2026-12-02T03:01Z):v=3 | read(2026-12-02T06:07Z):v=3 | read(2026-12-02T09:07Z):v=3 | read(2026-12-03T05:40Z):v=3"
     },
     {
       "post_id": "GTA-054",
@@ -6109,7 +6292,7 @@ const DASHBOARD_DATA = {
       "like_rate": 3.68,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710628720364506376 | delivered_telegram | proof:proofs/GTA-005_proof.png | read(2026-11-30T17:29Z):v=163 | read(2026-11-30T23:12Z):v=163 | read(2026-12-01T00:09Z):v=163 | read(2026-12-01T02:34Z):v=163 | read(2026-12-01T05:06Z):v=163 | read(2026-12-01T08:36Z):v=163 | read(2026-12-01T13:46Z):v=163 | read(2026-12-02T03:01Z):v=163 | read(2026-12-02T06:07Z):v=163 | read(2026-12-02T09:07Z):v=163"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710628720364506376 | delivered_telegram | proof:proofs/GTA-005_proof.png | read(2026-11-30T23:12Z):v=163 | read(2026-12-01T00:09Z):v=163 | read(2026-12-01T02:34Z):v=163 | read(2026-12-01T05:06Z):v=163 | read(2026-12-01T08:36Z):v=163 | read(2026-12-01T13:46Z):v=163 | read(2026-12-02T03:01Z):v=163 | read(2026-12-02T06:07Z):v=163 | read(2026-12-02T09:07Z):v=163 | read(2026-12-03T05:40Z):v=163"
     },
     {
       "post_id": "GTA-004",
@@ -6122,16 +6305,16 @@ const DASHBOARD_DATA = {
       "yt_title": "",
       "length_sec": 20.04,
       "credit": "@xqc (Twitch)",
-      "views": 990,
+      "views": 993,
       "likes": 15,
       "shares": 4,
       "comments": 0,
       "saves": 2,
       "share_rate": 0.4,
-      "like_rate": 1.52,
+      "like_rate": 1.51,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710585391920712967 | delivered_telegram | proof:proofs/GTA-004_proof.png | read(2026-11-30T17:29Z):v=984 | read(2026-11-30T23:12Z):v=984 | read(2026-12-01T00:09Z):v=984 | read(2026-12-01T02:34Z):v=984 | read(2026-12-01T05:06Z):v=985 | read(2026-12-01T08:36Z):v=985 | read(2026-12-01T13:46Z):v=986 | read(2026-12-02T03:01Z):v=990 | read(2026-12-02T06:07Z):v=990 | read(2026-12-02T09:07Z):v=990"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710585391920712967 | delivered_telegram | proof:proofs/GTA-004_proof.png | read(2026-11-30T23:12Z):v=984 | read(2026-12-01T00:09Z):v=984 | read(2026-12-01T02:34Z):v=984 | read(2026-12-01T05:06Z):v=985 | read(2026-12-01T08:36Z):v=985 | read(2026-12-01T13:46Z):v=986 | read(2026-12-02T03:01Z):v=990 | read(2026-12-02T06:07Z):v=990 | read(2026-12-02T09:07Z):v=990 | read(2026-12-03T05:40Z):v=993"
     },
     {
       "post_id": "GTA-001",
@@ -6153,7 +6336,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.7,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710170672416296200 | queued_local | proof:proofs/GTA-001_proof.png | read(2026-11-30T17:29Z):v=853 | read(2026-11-30T23:12Z):v=853 | read(2026-12-01T00:09Z):v=853 | read(2026-12-01T02:34Z):v=853 | read(2026-12-01T05:06Z):v=853 | read(2026-12-01T08:36Z):v=853 | read(2026-12-01T13:46Z):v=853 | read(2026-12-02T03:01Z):v=853 | read(2026-12-02T06:07Z):v=853 | read(2026-12-02T09:07Z):v=853"
+      "notes": "https://www.tiktok.com/@leonida.chaos4/video/7710170672416296200 | queued_local | proof:proofs/GTA-001_proof.png | read(2026-11-30T23:12Z):v=853 | read(2026-12-01T00:09Z):v=853 | read(2026-12-01T02:34Z):v=853 | read(2026-12-01T05:06Z):v=853 | read(2026-12-01T08:36Z):v=853 | read(2026-12-01T13:46Z):v=853 | read(2026-12-02T03:01Z):v=853 | read(2026-12-02T06:07Z):v=853 | read(2026-12-02T09:07Z):v=853 | read(2026-12-03T05:40Z):v=853"
     },
     {
       "post_id": "GTA-001",
@@ -6175,7 +6358,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.36,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/W1H_U7FzdlE | queued_local | proof:proofs/GTA-001_proof.png | read(2026-11-30T17:29Z):v=9261 | read(2026-11-30T23:12Z):v=9261 | read(2026-12-01T00:09Z):v=9261 | read(2026-12-01T02:34Z):v=9261 | read(2026-12-01T05:06Z):v=9261 | read(2026-12-01T08:36Z):v=9261 | read(2026-12-01T13:46Z):v=9261 | read(2026-12-02T03:01Z):v=9261 | read(2026-12-02T06:07Z):v=9261 | read(2026-12-02T09:07Z):v=9261"
+      "notes": "https://www.youtube.com/shorts/W1H_U7FzdlE | queued_local | proof:proofs/GTA-001_proof.png | read(2026-11-30T23:12Z):v=9261 | read(2026-12-01T00:09Z):v=9261 | read(2026-12-01T02:34Z):v=9261 | read(2026-12-01T05:06Z):v=9261 | read(2026-12-01T08:36Z):v=9261 | read(2026-12-01T13:46Z):v=9261 | read(2026-12-02T03:01Z):v=9261 | read(2026-12-02T06:07Z):v=9261 | read(2026-12-02T09:07Z):v=9261 | read(2026-12-03T05:40Z):v=9261"
     },
     {
       "post_id": "GTA-045",
@@ -6188,7 +6371,7 @@ const DASHBOARD_DATA = {
       "yt_title": "Kai Cenat reacts to GTA 6 parachute landing",
       "length_sec": 23.1,
       "credit": "@kaicenat (Twitch)",
-      "views": 1400,
+      "views": 1500,
       "likes": 0,
       "shares": 0,
       "comments": 0,
@@ -6197,7 +6380,7 @@ const DASHBOARD_DATA = {
       "like_rate": 0.0,
       "comment_rate": 0.0,
       "test_name": "EXP-R1",
-      "notes": "https://www.youtube.com/shorts/lzbrqkspDxk | delivered_telegram | proof:proofs/GTA-045_proof.png | stranger=8/10 | captions=no | read(2026-12-01T02:34Z):v=92 | read(2026-12-01T05:06Z):v=233 | read(2026-12-01T08:36Z):v=491 | read(2026-12-01T13:46Z):v=1000 | read(2026-12-02T03:01Z):v=1400 | read(2026-12-02T06:07Z):v=1400 | read(2026-12-02T09:07Z):v=1400"
+      "notes": "https://www.youtube.com/shorts/lzbrqkspDxk | delivered_telegram | proof:proofs/GTA-045_proof.png | stranger=8/10 | captions=no | read(2026-12-01T02:34Z):v=92 | read(2026-12-01T05:06Z):v=233 | read(2026-12-01T08:36Z):v=491 | read(2026-12-01T13:46Z):v=1000 | read(2026-12-02T03:01Z):v=1400 | read(2026-12-02T06:07Z):v=1400 | read(2026-12-02T09:07Z):v=1400 | read(2026-12-03T05:40Z):v=1500"
     }
   ],
   "working": [
@@ -6205,7 +6388,7 @@ const DASHBOARD_DATA = {
   ],
   "not_working": [
     "Median share rate is 0.00% (below 1.0% target) \u2014 prioritize instant-comprehension hooks.",
-    "53 post(s) sat below 50% of account median (130 plays)."
+    "56 post(s) sat below 50% of account median (130 plays)."
   ],
   "experiments": [
     {
@@ -6344,7 +6527,7 @@ const DASHBOARD_DATA = {
       "youtube_title": null,
       "scheduled_time_utc": "2026-12-03T06:30:00+00:00",
       "created_at_utc": "2026-12-01T00:20:53.090287+00:00",
-      "status": "scheduled_zernio",
+      "status": "cancelled_cooldown",
       "zernio_post_id": "6b0e12e6562e66b6c1e8143a"
     },
     {
@@ -6357,7 +6540,7 @@ const DASHBOARD_DATA = {
       "youtube_title": null,
       "scheduled_time_utc": "2026-12-03T06:30:00+00:00",
       "created_at_utc": "2026-12-01T00:20:53.090287+00:00",
-      "status": "scheduled_zernio",
+      "status": "cancelled_cooldown",
       "zernio_post_id": "6b0e12e6562e66b6c1e8143a"
     },
     {
@@ -6382,7 +6565,7 @@ const DASHBOARD_DATA = {
       "youtube_title": null,
       "scheduled_time_utc": "2026-12-03T09:30:00+00:00",
       "created_at_utc": "2026-12-02T06:08:29.736332+00:00",
-      "status": "scheduled_zernio",
+      "status": "cancelled_cooldown",
       "zernio_post_id": "6b0fb5df6e1fd7dde8432cfe"
     },
     {
@@ -6395,7 +6578,7 @@ const DASHBOARD_DATA = {
       "youtube_title": null,
       "scheduled_time_utc": "2026-12-03T09:30:00+00:00",
       "created_at_utc": "2026-12-02T06:08:29.736332+00:00",
-      "status": "scheduled_zernio",
+      "status": "cancelled_cooldown",
       "zernio_post_id": "6b0fb5df6e1fd7dde8432cfe"
     },
     {
@@ -6420,7 +6603,7 @@ const DASHBOARD_DATA = {
       "youtube_title": null,
       "scheduled_time_utc": "2026-12-03T12:30:00+00:00",
       "created_at_utc": "2026-12-02T06:09:56.623828+00:00",
-      "status": "scheduled_zernio",
+      "status": "cancelled_cooldown",
       "zernio_post_id": "6b0fb637fc99488535675d84"
     },
     {
@@ -6433,7 +6616,7 @@ const DASHBOARD_DATA = {
       "youtube_title": null,
       "scheduled_time_utc": "2026-12-03T12:30:00+00:00",
       "created_at_utc": "2026-12-02T06:09:56.623828+00:00",
-      "status": "scheduled_zernio",
+      "status": "cancelled_cooldown",
       "zernio_post_id": "6b0fb637fc99488535675d84"
     },
     {
@@ -6450,13 +6633,13 @@ const DASHBOARD_DATA = {
     }
   ],
   "health": {
-    "checked_at_utc": "2026-12-02T09:28:32.943297+00:00",
+    "checked_at_utc": "2026-12-03T05:42:25.216354+00:00",
     "stuck_posts": [
       {
         "platform": "instagram",
         "post_id": "GTA-002",
-        "dt_utc": "2026-11-20T15:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 3,
         "is_live": true,
         "is_stuck": true,
@@ -6465,8 +6648,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-018",
-        "dt_utc": "2026-11-23T15:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6475,8 +6658,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-021",
-        "dt_utc": "2026-11-24T00:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -6485,8 +6668,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-022",
-        "dt_utc": "2026-11-24T03:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6495,8 +6678,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-023",
-        "dt_utc": "2026-11-24T06:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6504,19 +6687,9 @@ const DASHBOARD_DATA = {
       },
       {
         "platform": "instagram",
-        "post_id": "LIVE-004",
-        "dt_utc": "2026-11-24T11:37:00+00:00",
-        "age_hours": 39.99,
-        "views": 1,
-        "is_live": true,
-        "is_stuck": true,
-        "hook": "caseoh just saw that crash happen"
-      },
-      {
-        "platform": "instagram",
         "post_id": "GTA-024",
-        "dt_utc": "2026-11-24T21:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6525,8 +6698,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-028",
-        "dt_utc": "2026-11-25T18:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6535,8 +6708,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-029",
-        "dt_utc": "2026-11-25T21:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6545,8 +6718,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-030",
-        "dt_utc": "2026-11-27T03:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -6555,8 +6728,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "LIVE-003",
-        "dt_utc": "2026-11-27T09:34:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6564,9 +6737,19 @@ const DASHBOARD_DATA = {
       },
       {
         "platform": "instagram",
+        "post_id": "LIVE-004",
+        "dt_utc": "2026-11-30T17:29:00+00:00",
+        "age_hours": 60.22,
+        "views": 1,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "caseoh just saw that crash happen"
+      },
+      {
+        "platform": "instagram",
         "post_id": "GTA-036",
-        "dt_utc": "2026-11-28T06:30:00+00:00",
-        "age_hours": 28.38,
+        "dt_utc": "2026-12-01T03:30:00+00:00",
+        "age_hours": 50.21,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6575,8 +6758,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-038",
-        "dt_utc": "2026-11-28T12:30:00+00:00",
-        "age_hours": 19.71,
+        "dt_utc": "2026-12-01T09:30:00+00:00",
+        "age_hours": 44.21,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6585,8 +6768,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-039",
-        "dt_utc": "2026-11-28T15:30:00+00:00",
-        "age_hours": 19.71,
+        "dt_utc": "2026-12-01T12:30:00+00:00",
+        "age_hours": 41.21,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -6595,8 +6778,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-040",
-        "dt_utc": "2026-11-29T00:30:00+00:00",
-        "age_hours": 6.46,
+        "dt_utc": "2026-12-01T15:30:00+00:00",
+        "age_hours": 38.21,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -6605,8 +6788,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "instagram",
         "post_id": "GTA-042",
-        "dt_utc": "2026-11-29T18:30:00+00:00",
-        "age_hours": 6.46,
+        "dt_utc": "2026-12-01T21:30:00+00:00",
+        "age_hours": 32.21,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6615,8 +6798,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "tiktok",
         "post_id": "GTA-039",
-        "dt_utc": "2026-11-28T15:30:00+00:00",
-        "age_hours": 19.71,
+        "dt_utc": "2026-12-01T12:30:00+00:00",
+        "age_hours": 41.21,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6625,8 +6808,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "tiktok",
         "post_id": "GTA-040",
-        "dt_utc": "2026-11-29T00:30:00+00:00",
-        "age_hours": 6.46,
+        "dt_utc": "2026-12-01T15:30:00+00:00",
+        "age_hours": 38.21,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6635,8 +6818,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "tiktok",
         "post_id": "GTA-041",
-        "dt_utc": "2026-11-29T03:30:00+00:00",
-        "age_hours": 6.46,
+        "dt_utc": "2026-12-01T18:30:00+00:00",
+        "age_hours": 35.21,
         "views": 3,
         "is_live": true,
         "is_stuck": true,
@@ -6645,8 +6828,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "tiktok",
         "post_id": "GTA-042",
-        "dt_utc": "2026-11-29T18:30:00+00:00",
-        "age_hours": 6.46,
+        "dt_utc": "2026-12-01T21:30:00+00:00",
+        "age_hours": 32.21,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6655,9 +6838,9 @@ const DASHBOARD_DATA = {
       {
         "platform": "tiktok",
         "post_id": "GTA-043",
-        "dt_utc": "2026-11-29T21:30:00+00:00",
-        "age_hours": 6.46,
-        "views": 0,
+        "dt_utc": "2026-12-02T00:30:00+00:00",
+        "age_hours": 29.21,
+        "views": 3,
         "is_live": true,
         "is_stuck": true,
         "hook": "fanum just saw something insane in gta 6"
@@ -6665,18 +6848,98 @@ const DASHBOARD_DATA = {
       {
         "platform": "tiktok",
         "post_id": "GTA-044",
-        "dt_utc": "2026-11-30T00:30:00+00:00",
-        "age_hours": 3.36,
+        "dt_utc": "2026-12-02T03:30:00+00:00",
+        "age_hours": 26.21,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
         "hook": "kai cenat watching gta vi gameplay"
       },
       {
+        "platform": "tiktok",
+        "post_id": "GTA-045",
+        "dt_utc": "2026-12-02T06:30:00+00:00",
+        "age_hours": 23.21,
+        "views": 0,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "kai cenat gta 6 parachute moment"
+      },
+      {
+        "platform": "tiktok",
+        "post_id": "GTA-046",
+        "dt_utc": "2026-12-02T09:30:00+00:00",
+        "age_hours": 20.21,
+        "views": 0,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "fanum really entered his weight loss arc"
+      },
+      {
+        "platform": "tiktok",
+        "post_id": "GTA-047",
+        "dt_utc": "2026-12-02T12:30:00+00:00",
+        "age_hours": 17.21,
+        "views": 0,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "xqc reacting to gta 6 van"
+      },
+      {
+        "platform": "tiktok",
+        "post_id": "GTA-048",
+        "dt_utc": "2026-12-02T15:30:00+00:00",
+        "age_hours": 14.21,
+        "views": 0,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "hasan truck just flipped"
+      },
+      {
+        "platform": "tiktok",
+        "post_id": "GTA-049",
+        "dt_utc": "2026-12-02T18:30:00+00:00",
+        "age_hours": 11.21,
+        "views": 0,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "ohnepixel just saw this in gta 6"
+      },
+      {
+        "platform": "tiktok",
+        "post_id": "GTA-050",
+        "dt_utc": "2026-12-02T21:30:00+00:00",
+        "age_hours": 8.21,
+        "views": 0,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "darkviper cant handle this movement"
+      },
+      {
+        "platform": "tiktok",
+        "post_id": "GTA-051",
+        "dt_utc": "2026-12-03T00:30:00+00:00",
+        "age_hours": 5.21,
+        "views": 0,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "hasan losing it over gta vi"
+      },
+      {
+        "platform": "tiktok",
+        "post_id": "GTA-052",
+        "dt_utc": "2026-12-03T03:30:00+00:00",
+        "age_hours": 2.21,
+        "views": 0,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "zerkaa hulk mission chaos"
+      },
+      {
         "platform": "youtube",
         "post_id": "GTA-002",
-        "dt_utc": "2026-11-20T15:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 8,
         "is_live": true,
         "is_stuck": true,
@@ -6685,8 +6948,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-003",
-        "dt_utc": "2026-11-20T18:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 9,
         "is_live": true,
         "is_stuck": true,
@@ -6695,8 +6958,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-004",
-        "dt_utc": "2026-11-21T12:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 3,
         "is_live": true,
         "is_stuck": true,
@@ -6705,8 +6968,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-005",
-        "dt_utc": "2026-11-21T15:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 6,
         "is_live": true,
         "is_stuck": true,
@@ -6715,8 +6978,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-006",
-        "dt_utc": "2026-11-21T18:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 5,
         "is_live": true,
         "is_stuck": true,
@@ -6725,8 +6988,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-009",
-        "dt_utc": "2026-11-22T03:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 4,
         "is_live": true,
         "is_stuck": true,
@@ -6735,8 +6998,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-011",
-        "dt_utc": "2026-11-22T09:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 7,
         "is_live": true,
         "is_stuck": true,
@@ -6745,8 +7008,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-012",
-        "dt_utc": "2026-11-22T18:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 3,
         "is_live": true,
         "is_stuck": true,
@@ -6755,8 +7018,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-013",
-        "dt_utc": "2026-11-22T21:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 3,
         "is_live": true,
         "is_stuck": true,
@@ -6765,8 +7028,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-014",
-        "dt_utc": "2026-11-23T00:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6775,8 +7038,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-015",
-        "dt_utc": "2026-11-23T03:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6785,8 +7048,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-016",
-        "dt_utc": "2026-11-23T06:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 4,
         "is_live": true,
         "is_stuck": true,
@@ -6795,8 +7058,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-017",
-        "dt_utc": "2026-11-23T12:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6805,8 +7068,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-018",
-        "dt_utc": "2026-11-23T15:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6815,8 +7078,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-020",
-        "dt_utc": "2026-11-23T21:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6825,8 +7088,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-021",
-        "dt_utc": "2026-11-24T00:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6835,8 +7098,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-022",
-        "dt_utc": "2026-11-24T03:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -6845,8 +7108,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-023",
-        "dt_utc": "2026-11-24T06:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -6855,8 +7118,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-024",
-        "dt_utc": "2026-11-24T21:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -6865,8 +7128,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-025",
-        "dt_utc": "2026-11-25T00:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6875,8 +7138,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-026",
-        "dt_utc": "2026-11-25T03:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6885,8 +7148,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-027",
-        "dt_utc": "2026-11-25T06:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6895,8 +7158,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-028",
-        "dt_utc": "2026-11-25T18:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 0,
         "is_live": true,
         "is_stuck": true,
@@ -6905,8 +7168,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-029",
-        "dt_utc": "2026-11-25T21:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6915,8 +7178,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-031",
-        "dt_utc": "2026-11-27T06:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6925,8 +7188,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-032",
-        "dt_utc": "2026-11-27T09:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 8,
         "is_live": true,
         "is_stuck": true,
@@ -6934,19 +7197,9 @@ const DASHBOARD_DATA = {
       },
       {
         "platform": "youtube",
-        "post_id": "LIVE-003",
-        "dt_utc": "2026-11-27T09:36:00+00:00",
-        "age_hours": 39.99,
-        "views": 1,
-        "is_live": true,
-        "is_stuck": true,
-        "hook": "They literally fell out of the sky in GTA 6"
-      },
-      {
-        "platform": "youtube",
         "post_id": "GTA-034",
-        "dt_utc": "2026-11-27T15:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 4,
         "is_live": true,
         "is_stuck": true,
@@ -6954,9 +7207,19 @@ const DASHBOARD_DATA = {
       },
       {
         "platform": "youtube",
+        "post_id": "LIVE-003",
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
+        "views": 1,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "They literally fell out of the sky in GTA 6"
+      },
+      {
+        "platform": "youtube",
         "post_id": "GTA-036",
-        "dt_utc": "2026-11-28T06:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -6965,8 +7228,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-037",
-        "dt_utc": "2026-11-28T09:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6975,8 +7238,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-038",
-        "dt_utc": "2026-11-28T12:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -6985,8 +7248,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-039",
-        "dt_utc": "2026-11-28T15:30:00+00:00",
-        "age_hours": 39.99,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -6995,8 +7258,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-040",
-        "dt_utc": "2026-11-29T00:30:00+00:00",
-        "age_hours": 34.28,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 3,
         "is_live": true,
         "is_stuck": true,
@@ -7005,8 +7268,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-041",
-        "dt_utc": "2026-11-29T03:30:00+00:00",
-        "age_hours": 34.28,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -7015,8 +7278,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-042",
-        "dt_utc": "2026-11-29T18:30:00+00:00",
-        "age_hours": 34.28,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 1,
         "is_live": true,
         "is_stuck": true,
@@ -7025,8 +7288,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-043",
-        "dt_utc": "2026-11-29T21:30:00+00:00",
-        "age_hours": 34.28,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 4,
         "is_live": true,
         "is_stuck": true,
@@ -7035,8 +7298,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-044",
-        "dt_utc": "2026-11-30T00:30:00+00:00",
-        "age_hours": 34.28,
+        "dt_utc": "2026-11-30T23:12:00+00:00",
+        "age_hours": 54.51,
         "views": 2,
         "is_live": true,
         "is_stuck": true,
@@ -7045,8 +7308,8 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-046",
-        "dt_utc": "2026-11-30T06:30:00+00:00",
-        "age_hours": 30.91,
+        "dt_utc": "2026-12-01T02:34:00+00:00",
+        "age_hours": 51.14,
         "views": 4,
         "is_live": true,
         "is_stuck": true,
@@ -7055,19 +7318,55 @@ const DASHBOARD_DATA = {
       {
         "platform": "youtube",
         "post_id": "GTA-047",
-        "dt_utc": "2026-11-30T09:30:00+00:00",
-        "age_hours": 28.38,
-        "views": 10,
+        "dt_utc": "2026-12-01T05:06:00+00:00",
+        "age_hours": 48.61,
+        "views": 11,
         "is_live": true,
         "is_stuck": true,
         "hook": "xQc loses it over GTA 6 van physics"
+      },
+      {
+        "platform": "youtube",
+        "post_id": "GTA-048",
+        "dt_utc": "2026-12-02T03:01:00+00:00",
+        "age_hours": 26.69,
+        "views": 2,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "Hasan's truck flips over in GTA 6"
+      },
+      {
+        "platform": "youtube",
+        "post_id": "GTA-049",
+        "dt_utc": "2026-12-02T03:01:00+00:00",
+        "age_hours": 26.69,
+        "views": 3,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "ohnepixel reacts to GTA 6 character falling flat"
+      },
+      {
+        "platform": "youtube",
+        "post_id": "LIVE-005",
+        "dt_utc": "2026-12-02T03:01:00+00:00",
+        "age_hours": 26.69,
+        "views": 3,
+        "is_live": true,
+        "is_stuck": true,
+        "hook": "#music #gta6 #gta #gaming #funnymoments #shorts"
       }
     ],
     "unconfirmed_scheduled": [],
-    "platforms_two_in_a_row": [],
+    "platforms_two_in_a_row": [
+      "tiktok",
+      "youtube"
+    ],
     "ig_ceiling_alert": false,
     "urgent_alert_even_overnight": false,
-    "recommended_actions": [],
+    "recommended_actions": [
+      "PAUSE_PLATFORM: tiktok has 2 stuck posts in a row (tiktok:GTA-051:GTA-052) -> pause tiktok for 48h, keep other platforms running, flag human.",
+      "PAUSE_PLATFORM: youtube has 2 stuck posts in a row (youtube:GTA-049:LIVE-005) -> pause youtube for 48h, keep other platforms running, flag human."
+    ],
     "pause_state": {
       "paused_all": false,
       "platforms": {
@@ -7082,9 +7381,9 @@ const DASHBOARD_DATA = {
           "reason": null
         },
         "tiktok": {
-          "paused": false,
-          "until_utc": null,
-          "reason": null
+          "paused": true,
+          "until_utc": "2026-12-05T05:32:19.264492+00:00",
+          "reason": "14 consecutive 0-3 view posts after 8/day Zernio flood (GTA-039..GTA-052); 48h cooldown to clear TikTok spam throttle"
         }
       },
       "last_profile_edit_utc": null
@@ -7092,7 +7391,7 @@ const DASHBOARD_DATA = {
   },
   "monetization": {
     "phase": "Phase 1 \u2014 Audience Only (Days 1-14)",
-    "days_completed": 12,
+    "days_completed": 13,
     "days_required_phase1": 14,
     "triggers": [
       {
@@ -7512,16 +7811,13 @@ const DASHBOARD_DATA = {
     "submissions": []
   },
   "automation": {
-    "today_wat": "2026-12-02",
-    "now_wat": "2026-12-02 10:28 WAT",
-    "today_status": "partial",
-    "today_slot_used": "09:37 WAT (Primary)",
-    "today_clips_delivered": 2,
-    "today_target_clips": 5,
-    "today_post_ids": [
-      "GTA-054",
-      "GTA-055"
-    ],
+    "today_wat": "2026-12-03",
+    "now_wat": "2026-12-03 06:42 WAT",
+    "today_status": "armed",
+    "today_slot_used": null,
+    "today_clips_delivered": 0,
+    "today_target_clips": 3,
+    "today_post_ids": [],
     "schedule_windows": [
       {
         "id": "primary",
@@ -7833,7 +8129,7 @@ const DASHBOARD_DATA = {
       }
     ],
     "auto_publish": {
-      "backend": "zernio",
+      "backend": "queue",
       "zernio_configured": true,
       "auto_platforms": [
         "tiktok",
@@ -7848,10 +8144,10 @@ const DASHBOARD_DATA = {
   },
   "youtube_diagnostics": {
     "total_shorts_tracked": 58,
-    "live_count": 54,
-    "zero_or_low_count": 45,
+    "live_count": 55,
+    "zero_or_low_count": 46,
     "breakout_count": 3,
-    "median_views": 2.0,
+    "median_views": 3,
     "avg_length_sec": 23.2,
     "long_24s_plus_count": 24,
     "recommendations": [
