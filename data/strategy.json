@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-03T10:38:59.662247+00:00",
-  "model_used": "google/gemma-4-26b-a4b-it:free",
+  "updated_at_utc": "2026-12-03T13:36:19.974683+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
   "daily_cap_by_platform": {
@@ -11,41 +11,41 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
+    "shotz",
+    "caseoh",
     "jynxzi",
-    "darkviperau",
-    "ohnepixel",
-    "kaicenat",
-    "caseoh"
+    "berleezy",
+    "darkviperau"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
-    "IG_CEILING_OR_LOW_REACH: 2/10 recent IG Reels <20 views, median=130.5, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+    "IG_CEILING_OR_LOW_REACH: 2/10 recent IG Reels <20 views, median=134.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE ACTUALLY DID THAT",
-    "THIS MOVEMENT IS ILLEGAL",
-    "THEY NEVER SAW THIS",
-    "WAIT FOR THE END"
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "JASON PLEASE STOP THE CAR",
+    "KAI CENAT PARACHUTE FAIL GOES WRONG",
+    "XQC GETTING WRECKED IN GTA 6"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "#MUSIC #GTA6 #GTA #GAMING",
-    "STREAMER NAME REACTS TO",
-    "LUCIA IS JUST BUILT DIFFERENT"
+    "#MUSIC #GTA6 #GAMING #FUNNYMOMENTS",
+    "HASAN TRUCK JUST FLIPPED",
+    "ZERKAA HULK MISSION CHAOS"
   ],
   "winning_patterns": [
-    "Ultra-short duration (12-17s) is the primary growth driver with a median of 592.5 views, significantly outperforming medium-length clips.",
-    "Hybrid testing (EXP-R1+EXP-R3) yields the highest efficiency, evidenced by the 947 view median for GTA-002.",
-    "YouTube Shorts is currently the strongest engine for raw volume, contributing the majority of total views despite low engagement metrics."
+    "Ultra-short 13-17s clips deliver 2.1x median views (592.5) vs 23-35s (276.0) \u2014 fast loops win on all platforms",
+    "Manual curation on TikTok yields 510x median views (255 vs 0.5) \u2014 Zernio auto-clips are dead on arrival",
+    "Fresh <24h breakout clips from top reactors (ohnepixel, xQc, Kai) drive 947-10272 views; stale >24h Twitch rips flatline at 0-5 views"
   ],
   "avoid_patterns": [
-    "TikTok shadow-throttle: Stop all high-frequency posting immediately to break the 15-clip consecutive zero-view streak.",
-    "Hashtag-only hooks: Eliminate 'LIVE-005' style posts that use generic tags like #music or #gaming instead of narrative hooks.",
-    "Stale content: Avoid clips older than 24h that have already been saturated by larger channels, as seen in the YT seed drought."
+    "Posting Zernio clips to TikTok \u2014 15 consecutive <20 views, recent median 0.0, triggers throttle crisis",
+    "Using generic milestone/music hooks (#milestone, #music #gta6) \u2014 0 views across all platforms, no streamer credit",
+    "Reposting >24h stale Twitch clips already clipped by bigger channels \u2014 YT Shorts 8/10 stuck <20 views"
   ],
-  "hook_style_guidance": "Replace descriptive summaries with high-stakes curiosity gaps that force the viewer to watch the next 3 seconds to resolve the tension.",
-  "daily_brief": "TikTok is in a critical throttle state with a 15-post zero-view streak requiring an immediate 48-hour posting freeze. The primary bottleneck is content freshness on YouTube, so pivot to 15-second ultra-short clips of breaking Twitch moments to bypass the seed drought.",
+  "hook_style_guidance": "Lead with ironic outcome + specific character action in first 0.5s (e.g. 'HE LASTED THREE SECONDS ON THAT BRIDGE') \u2014 curiosity gap + visual payoff drives scroll-stop and sends",
+  "daily_brief": "TikTok is throttled (15 straight zeros from Zernio), YouTube Shorts starved of fresh clips (8/10 recent <20 views), Instagram flat at 134 median with zero shares. Immediate fix: 48h TikTok cooldown, cap at 1-2 manual posts/day from fresh <24h ohnepixel/xQc/Kai reactions at 13-17s with irony-gap hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 57,
     "median_clip_views": 351,
@@ -55,7 +55,7 @@
       "ultra_short_12_17s_count": 12,
       "ultra_short_12_17s_median": 592.5,
       "short_18_22s_count": 16,
-      "short_18_22s_median": 460.5,
+      "short_18_22s_median": 462.0,
       "short_12_22s_count": 28,
       "short_12_22s_median": 468.5,
       "medium_23_35s_count": 28,
@@ -105,12 +105,12 @@
       },
       "instagram": {
         "total_measured": 52,
-        "recent_10_median": 130.5,
+        "recent_10_median": 134.0,
         "recent_10_stuck_under_20": 2,
         "consecutive_tail_stuck": 1,
         "breakout_500plus_count": 0,
         "manual_median": 129.5,
-        "zernio_median": 129.0,
+        "zernio_median": 131.5,
         "recent_5_samples": [
           {
             "id": "GTA-048",
@@ -132,7 +132,7 @@
           },
           {
             "id": "GTA-051",
-            "v": 107,
+            "v": 201,
             "m": "zernio",
             "hook": "hasan losing it over gta vi"
           },
@@ -167,7 +167,7 @@
           },
           {
             "id": "GTA-050",
-            "v": 323,
+            "v": 326,
             "m": "manual",
             "hook": "DarkViperAU loses it over tiny GTA VI "
           },

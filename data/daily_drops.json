@@ -296,9 +296,16 @@
           "status": "failed",
           "added_posts": [],
           "note": "GTA-056 publish:   - Daily cap reached on 'youtube': 4/1 posts scheduled on 2026-12-04 / rolling 24h (prevents spam throttling)."
+        },
+        {
+          "at_utc": "2026-12-03T13:41:09.393152+00:00",
+          "slot_label": "12:17 WAT (Backup 1)",
+          "status": "failed",
+          "added_posts": [],
+          "note": "GTA-056 publish:   - Daily cap reached on 'youtube': 4/1 posts scheduled on 2026-12-04 / rolling 24h (prevents spam throttling)."
         }
       ],
-      "updated_at_utc": "2026-12-03T10:45:07.116950+00:00"
+      "updated_at_utc": "2026-12-03T13:41:09.393136+00:00"
     }
   }
 }
