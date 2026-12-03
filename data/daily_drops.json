@@ -310,9 +310,16 @@
           "status": "failed",
           "added_posts": [],
           "note": "Delivered 0 clip(s)"
+        },
+        {
+          "at_utc": "2026-12-03T19:36:08.053229+00:00",
+          "slot_label": "19:19 WAT (Backup 3)",
+          "status": "failed",
+          "added_posts": [],
+          "note": "Delivered 0 clip(s)"
         }
       ],
-      "updated_at_utc": "2026-12-03T17:07:38.502145+00:00"
+      "updated_at_utc": "2026-12-03T19:36:08.053216+00:00"
     }
   }
 }
