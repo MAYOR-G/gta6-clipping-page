@@ -281,6 +281,24 @@
         }
       ],
       "updated_at_utc": "2026-12-02T09:28:32.940044+00:00"
+    },
+    "2026-12-03": {
+      "date_wat": "2026-12-03",
+      "status": "failed",
+      "clips_delivered": 0,
+      "target_clips": 2,
+      "post_ids": [],
+      "slot_used": null,
+      "attempts": [
+        {
+          "at_utc": "2026-12-03T10:45:07.116964+00:00",
+          "slot_label": "09:37 WAT (Primary)",
+          "status": "failed",
+          "added_posts": [],
+          "note": "GTA-056 publish:   - Daily cap reached on 'youtube': 4/1 posts scheduled on 2026-12-04 / rolling 24h (prevents spam throttling)."
+        }
+      ],
+      "updated_at_utc": "2026-12-03T10:45:07.116950+00:00"
     }
   }
 }
