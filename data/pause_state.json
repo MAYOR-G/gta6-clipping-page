@@ -13,9 +13,9 @@
       "reason": null
     },
     "tiktok": {
-      "paused": true,
-      "until_utc": "2026-12-05T17:06:01.866715+00:00",
-      "reason": "2 consecutive stuck posts (tiktok:GTA-052:LIVE-006)"
+      "paused": false,
+      "until_utc": null,
+      "reason": null
     }
   },
   "last_profile_edit_utc": null,
@@ -36,6 +36,11 @@
       "action": "auto_pause_tiktok_48h",
       "pair": "tiktok:GTA-052:LIVE-006",
       "until_utc": "2026-12-05T17:06:01.866715+00:00"
+    },
+    {
+      "at_utc": "2026-12-04T06:50:48.674747+00:00",
+      "action": "unpause_tiktok",
+      "reason": "Decoupled TikTok from Zernio Direct Post API; now native manual via Telegram only"
     }
   ],
   "paused_pairs": [

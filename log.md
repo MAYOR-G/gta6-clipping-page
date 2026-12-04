@@ -974,6 +974,42 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-056 — @kaicenat (Stream Clipper 15.2s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-04 10:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 15.23s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `KAI PUTS HIM IN THE OCEAN`
+- **YouTube Shorts Title:** `Kai Cenat throws player into ocean in GTA 6`
+- **Punchline:** `INSTANT KARMA`
+- **Source URL & Created At:** `https://www.twitch.tv/kaicenat/clip/CautiousCrackyArtichokeHoneyBadger-DPDp8XXDtoTjvtQl` (2026-12-03T07:59:13Z)
+- **Credit:** `@kaicenat (Twitch)`
+- **Proof Frame:** `proofs/GTA-056_proof.png`
+- **Send Test:** Send to your friend who always betrays you in GTA: bro this is literally you
+- **IG First Comment:** `Would you throw your friend into the ocean in GTA 6?`
+
+---
+
+
+### GTA-057 — @ohnepixel (Stream Clipper 15.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-05 01:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 15.13s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `HE LASTED THREE SECONDS`
+- **YouTube Shorts Title:** `He lasted 3 seconds on that GTA 6 bridge`
+- **Punchline:** `INSTANT KARMA`
+- **Source URL & Created At:** `https://www.twitch.tv/ohnepixel/clip/BloodyCogentClintCharlieBitMe-nDFmCex0aNALQO8K` (2026-12-03T20:56:18Z)
+- **Credit:** `@ohnepixel (Twitch)`
+- **Proof Frame:** `proofs/GTA-057_proof.png`
+- **Send Test:** Send to your friend who always wrecks the squad car: bro this is literally you
+- **IG First Comment:** `Be honest, how fast do you rage-quit after a crash like that?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*

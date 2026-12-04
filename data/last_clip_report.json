@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-02T06:15:19.479263+00:00",
-  "slot_label": "09:37 WAT (Primary)",
+  "generated_at_utc": "2026-12-04T06:58:00.149542+00:00",
+  "slot_label": "09:37 WAT (Overhaul Live Drop)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-054",
-      "file": "GTA-054.mp4",
-      "streamer": "ohnepixel",
+      "post_id": "GTA-056",
+      "file": "GTA-056.mp4",
+      "streamer": "kaicenat",
       "source_platform": "Twitch",
-      "duration_sec": 15.1,
-      "timestamp": "5.7s-17.7s",
+      "duration_sec": 15.23,
+      "timestamp": "3.5s-16.0s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
@@ -18,29 +18,28 @@
       "stranger_score": 8,
       "virality_score": 8,
       "has_captions": true,
-      "whisper_backend": "groq",
-      "hook": "HE REFUSES TO PAY 6K",
-      "yt_title": "He refuses to pay 6k for GTA 6 car repairs",
+      "whisper_backend": "mlx",
+      "hook": "KAI PUTS HIM IN THE OCEAN",
+      "yt_title": "Kai Cenat throws player into ocean in GTA 6",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-03 10:30 WAT",
+      "slot": "2026-12-04 10:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
-        "instagram",
-        "tiktok"
+        "instagram"
       ]
     },
     {
-      "post_id": "GTA-055",
-      "file": "GTA-055.mp4",
-      "streamer": "darkviperau",
+      "post_id": "GTA-057",
+      "file": "GTA-057.mp4",
+      "streamer": "ohnepixel",
       "source_platform": "Twitch",
-      "duration_sec": 16.1,
-      "timestamp": "0.0s-13.0s",
+      "duration_sec": 15.13,
+      "timestamp": "13.2s-25.6s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
@@ -48,20 +47,19 @@
       "stranger_score": 8,
       "virality_score": 8,
       "has_captions": true,
-      "whisper_backend": "groq",
-      "hook": "JET SKI PLAYERS FALL OFF",
-      "yt_title": "Darkviperau jet ski players fall into GTA VI water",
+      "whisper_backend": "mlx",
+      "hook": "HE LASTED THREE SECONDS",
+      "yt_title": "He lasted 3 seconds on that GTA 6 bridge",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-03 13:30 WAT",
+      "slot": "2026-12-05 01:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
-        "instagram",
-        "tiktok"
+        "instagram"
       ]
     }
   ]

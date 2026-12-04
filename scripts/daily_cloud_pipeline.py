@@ -887,26 +887,33 @@ def find_next_open_slot(
     ledger_path: Path = DATA_DIR / "publish_ledger.json",
     min_spacing_hours: float = 5.6,
     max_per_day: int = 2,
+    platforms: list[str] | None = None,
 ) -> tuple[str, str, str]:
-    """Pick the earliest upcoming prime WAT slot >= min_spacing_hours away and within the daily post cap (prevents spam throttling)."""
+    """Pick the earliest upcoming prime WAT slot clearing spacing + per-platform same-day & auto rolling-24h caps."""
+    from safe_publish import get_max_daily_posts
+
+    target_plats = platforms or ["instagram", "youtube"]
     ledger = load_json(ledger_path, {"entries": []})
-    booked_utc: list[datetime] = []
-    day_posts: dict[str, set[str]] = {}
-    for e in ledger.get("entries", []):
+    entries = ledger.get("entries", [])
+
+    # Pre-index active entries per platform so we match safe_publish.py's exact rules
+    by_plat: dict[str, list[tuple[datetime, str]]] = {p: [] for p in target_plats}
+    for e in entries:
         if str(e.get("status") or "").lower().startswith("cancelled"):
             continue
+        p = str(e.get("platform") or "").lower()
+        if p not in by_plat:
+            continue
         ts = e.get("scheduled_time_utc")
-        pid = str(e.get("post_id") or "")
         if ts:
             try:
                 dt = datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(timezone.utc)
-                booked_utc.append(dt)
-                dk = dt.astimezone(WAT).strftime("%Y-%m-%d")
-                day_posts.setdefault(dk, set()).add(pid or ts)
+                by_plat[p].append((dt, str(e.get("backend") or "queue")))
             except Exception:
                 pass
 
-    # Scan the next 21 days of prime WAT slots in chronological order
+    caps = {p: min(max_per_day, get_max_daily_posts(p)) if max_per_day > 0 else get_max_daily_posts(p) for p in target_plats}
+
     candidates: list[datetime] = []
     for day_offset in range(0, 21):
         d = (now_wat + timedelta(days=day_offset)).date()
@@ -917,14 +924,29 @@ def find_next_open_slot(
 
     candidates.sort()
     for cand_wat in candidates:
-        dk = cand_wat.strftime("%Y-%m-%d")
-        if len(day_posts.get(dk, set())) >= max_per_day:
-            continue
         cand_utc = cand_wat.astimezone(timezone.utc)
-        if all(abs((cand_utc - b).total_seconds()) >= min_spacing_hours * 3600 for b in booked_utc):
+        cand_day = cand_wat.date()
+        ok = True
+        for p in target_plats:
+            p_entries = by_plat.get(p) or []
+            same_day = 0
+            roll_24h = 0
+            for prev_dt, backend in p_entries:
+                if abs((cand_utc - prev_dt).total_seconds()) < min_spacing_hours * 3600:
+                    ok = False
+                    break
+                if prev_dt.astimezone(WAT).date() == cand_day:
+                    same_day += 1
+                if backend in ("zernio", "postiz") and 0 <= (cand_utc - prev_dt).total_seconds() < 24 * 3600:
+                    roll_24h += 1
+            if not ok or same_day >= caps[p] or roll_24h >= caps[p]:
+                ok = False
+                break
+        if ok:
             return cand_wat.isoformat(), cand_wat.strftime("%Y-%m-%d"), cand_wat.strftime("%H:%M WAT")
 
-    latest_booked = max(booked_utc).astimezone(WAT) if booked_utc else now_wat
+    all_dts = [dt for plist in by_plat.values() for dt, _ in plist]
+    latest_booked = max(all_dts).astimezone(WAT) if all_dts else now_wat
     fallback_wat = max(now_wat, latest_booked) + timedelta(hours=max(6.0, min_spacing_hours))
     return fallback_wat.isoformat(), fallback_wat.strftime("%Y-%m-%d"), fallback_wat.strftime("%H:%M WAT")
 
@@ -1195,12 +1217,19 @@ def main() -> int:
     if candidates and active_platforms:
         post_num = next_post_number()
         attempts = 0
-        max_attempts = max(32, remaining_target * 10)
+        max_attempts = max(36, remaining_target * 14)
         streamer_counts_today: dict[str, int] = {}
 
-        # Pass 1: max 1 clip per streamer for diversity; Pass 2 (only if still short): allow up to 2 per streamer
-        pass_queue = [(1, clip_meta) for clip_meta in candidates] + [(2, clip_meta) for clip_meta in candidates]
-        for max_per_streamer, clip_meta in pass_queue:
+        # Two-tier quality queue so consistent daily delivery NEVER stalls at 0 clips:
+        # Pass 1: strict min_virality_score (8/10), max 1/streamer.
+        # Pass 2 (only if still short): relax gate to 7/10 (still blocking NSFW, non-GTA6, no-facecam, boring/menu), max 2/streamer.
+        relaxed_min = max(7, min_virality_score - 1)
+        pass_queue = [
+            (1, min_virality_score, clip_meta) for clip_meta in candidates[:18]
+        ] + [
+            (2, relaxed_min, clip_meta) for clip_meta in candidates
+        ]
+        for max_per_streamer, eff_min_score, clip_meta in pass_queue:
             if len(produced) >= remaining_target or attempts >= max_attempts:
                 break
             cid = clip_meta["id"]
@@ -1279,11 +1308,13 @@ def main() -> int:
                     raw_mp4.unlink(missing_ok=True)
                     seen_set.add(cid)
                     continue
-                if s_score < min_virality_score or v_score < min_virality_score or s_energy in ("slow_menu", "boring_idle", "needs_context"):
-                    reason = copy.get("reject_reason") or f"below quality gate ({s_energy}, s={s_score}, v={v_score} < {min_virality_score})"
+                if s_score < eff_min_score or v_score < eff_min_score or s_energy in ("slow_menu", "boring_idle", "needs_context"):
+                    reason = copy.get("reject_reason") or f"below quality gate ({s_energy}, s={s_score}, v={v_score} < {eff_min_score})"
                     print(f"[skip] {cid} (@{streamer}) rejected by quality gate: {reason}")
                     raw_mp4.unlink(missing_ok=True)
-                    seen_set.add(cid)
+                    # Only permanently mark seen if clearly bad (<7 or boring/menu); let 7/10 clips retry in Pass 2 if needed!
+                    if s_score < 7 or v_score < 7 or s_energy in ("slow_menu", "boring_idle", "needs_context"):
+                        seen_set.add(cid)
                     continue
                 if UNSAFE_TITLE_RE.search(f"{copy.get('hook','')} {copy.get('punchline','')} {copy.get('yt_title','')} {copy.get('visual_summary','')} {copy.get('caption','')}"):
                     print(f"[skip] {cid} (@{streamer}) rejected by content safety check on vision summary.")
@@ -1333,11 +1364,17 @@ def main() -> int:
                     "-i", str(raw_mp4), "-frames:v", "1", str(proof_png),
                 ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-                # Build tight 13-19s setup-to-payoff window with dead-air removal (`silencedetect`)
+                # Build tight 13-18s setup-to-payoff window with dead-air removal (`silencedetect`)
                 payoff_end = float(copy.get("payoff_end_sec") or min(src_dur - 0.25, max(target_sec + 2.0, min(src_dur - 0.25, 20.0))))
                 payoff_end = max(12.0, min(src_dur - 0.2, payoff_end))
-                teaser_dur = 2.0
-                teaser_start = max(2.0, payoff_end - teaser_dur - 0.35)
+                teaser_dur = 1.85
+                # Anchor teaser right on the strongest audio peak near the payoff so Frame 1 is instant chaos!
+                peak_in_win = [p for p in audio_peaks if max(2.0, payoff_end - 6.0) <= float(p.get("timestamp") or 0) <= payoff_end]
+                if peak_in_win:
+                    peak_ts = float(peak_in_win[0]["timestamp"])
+                    teaser_start = max(1.5, min(payoff_end - teaser_dur, peak_ts - 0.6))
+                else:
+                    teaser_start = max(2.0, payoff_end - teaser_dur - 0.35)
                 teaser_end = min(payoff_end, teaser_start + teaser_dur)
 
                 # Hard cap body length so final rendered video (teaser 2.0 + flash 0.14 + body + slowmo 0.55) stays <= target_sec + 1.5s
@@ -1399,7 +1436,7 @@ def main() -> int:
 
                 render_info = render_clip(spec_path, make_qa=True, make_sheet=False)
                 out_mp4 = Path(render_info["out"])
-                slot_iso, date_str, time_str = find_next_open_slot(now_wat, max_per_day=effective_daily_cap)
+                slot_iso, date_str, time_str = find_next_open_slot(now_wat, max_per_day=max(2, effective_daily_cap), platforms=active_platforms)
 
                 # Apply campaign compliance fixes & checks if a clipping campaign is active
                 final_caption = apply_campaign_caption_fixes(copy["caption"], active_campaign) if active_campaign else copy["caption"]

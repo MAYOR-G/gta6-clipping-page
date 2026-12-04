@@ -349,10 +349,54 @@ def run_ffmpeg(cmd: list[str], quiet: bool = False) -> None:
         raise RuntimeError(f"ffmpeg failed ({proc.returncode}):\n{proc.stderr[-2500:]}")
 
 
-def build_base_video_filter(layout: str, facecam: list[int] | None, game: list[int] | None) -> str:
+VISUAL_THEMES: dict[str, dict[str, Any]] = {
+    "neon_gold": {
+        "divider_hex": "0xFFE600",
+        "polish": "eq=contrast=1.06:saturation=1.10:brightness=0.01,unsharp=3:3:0.30",
+        "hook_bg": (12, 12, 16, 180),
+        "hook_fill": (255, 255, 255, 255),
+        "punch_fill": (255, 230, 0, 255),
+        "sub_fill": (255, 230, 0, 255),
+    },
+    "vice_cyan": {
+        "divider_hex": "0x00E5FF",
+        "polish": "eq=contrast=1.07:saturation=1.12:brightness=0.01,unsharp=3:3:0.32",
+        "hook_bg": (8, 18, 28, 185),
+        "hook_fill": (255, 255, 255, 255),
+        "punch_fill": (0, 235, 255, 255),
+        "sub_fill": (255, 255, 255, 255),
+    },
+    "leonida_pink": {
+        "divider_hex": "0xFF2D78",
+        "polish": "eq=contrast=1.05:saturation=1.14:brightness=0.01,unsharp=3:3:0.30",
+        "hook_bg": (22, 8, 18, 185),
+        "hook_fill": (255, 238, 120, 255),
+        "punch_fill": (255, 90, 155, 255),
+        "sub_fill": (255, 230, 0, 255),
+    },
+}
+
+
+def pick_visual_theme(spec: dict[str, Any], out_stem: str) -> dict[str, Any]:
+    """Rotate across 3 distinct GTA 6 visual themes so YouTube/IG never flag mass-produced identical templates."""
+    req = str(spec.get("visual_style") or "").strip().lower()
+    if req in VISUAL_THEMES:
+        return VISUAL_THEMES[req]
+    names = list(VISUAL_THEMES.keys())
+    idx = sum(ord(c) for c in (out_stem or "clip")) % len(names)
+    return VISUAL_THEMES[names[idx]]
+
+
+def build_base_video_filter(
+    layout: str,
+    facecam: list[int] | None,
+    game: list[int] | None,
+    theme: dict[str, Any] | None = None,
+) -> str:
     """Build filtergraph converting input [0:v] into 1080x1920 @ 30fps base canvas [basev] with Originality Ladder polish."""
-    # Subtle color/contrast vibrancy boost + crisp accent divider sets transformed edits apart from raw Twitch rips
-    polish = "eq=contrast=1.06:saturation=1.10:brightness=0.01,unsharp=3:3:0.30"
+    th = theme or VISUAL_THEMES["neon_gold"]
+    polish = th["polish"]
+    div_hex = th["divider_hex"]
     if layout == "stack":
         if not facecam or not game:
             raise ValueError("stack layout requires both 'facecam' [x,y,w,h] and 'game' [x,y,w,h]")
@@ -368,7 +412,7 @@ def build_base_video_filter(layout: str, facecam: list[int] | None, game: list[i
             f"crop={OUT_W}:{GAME_H},setsar=1[gbot];"
             f"[ftop][gbot]vstack=inputs=2,{polish},"
             f"drawbox=x=0:y={GAME_Y-5}:w={OUT_W}:h=10:color=black@0.92:t=fill,"
-            f"drawbox=x=0:y={GAME_Y-2}:w={OUT_W}:h=4:color=0xFFE600@0.95:t=fill[basev]"
+            f"drawbox=x=0:y={GAME_Y-2}:w={OUT_W}:h=4:color={div_hex}@0.95:t=fill[basev]"
         )
     elif layout == "full":
         if game:
@@ -515,11 +559,13 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
         src_dur = probe_duration(src)
         keep = [[0.0, src_dur]]
 
+    theme = pick_visual_theme(spec, out_path.stem)
+
     with tempfile.TemporaryDirectory(prefix="clip_render_") as td:
         td_path = Path(td)
         # 1. Pre-render clean stacked/cropped base master so all segments share exact 1080x1920 30fps geometry
         base_mp4 = td_path / "base_1080x1920.mp4"
-        base_vf = build_base_video_filter(layout, facecam, game)
+        base_vf = build_base_video_filter(layout, facecam, game, theme=theme)
         run_ffmpeg([
             "ffmpeg", "-y", "-i", str(src),
             "-filter_complex", base_vf,
@@ -586,9 +632,11 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
                 dur = seg["end"] - seg["start"]
                 spd = seg["speed"]
                 out_dur = dur / spd
+                # Dynamic 1.10x punch-in zoom on the payoff beat breaks static video hashes & boosts retention!
+                zm_w, zm_h = int(OUT_W * 1.10) // 2 * 2, int(OUT_H * 1.10) // 2 * 2
                 run_ffmpeg([
                     "ffmpeg", "-y", "-ss", f"{seg['start']:.4f}", "-t", f"{dur:.4f}", "-i", str(base_mp4),
-                    "-vf", f"setpts=PTS/{spd:.5f},fps={FPS}",
+                    "-vf", f"setpts=PTS/{spd:.5f},scale={zm_w}:{zm_h},crop={OUT_W}:{OUT_H},fps={FPS}",
                     "-af", atempo_chain(spd),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
                     "-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2",
@@ -659,10 +707,10 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
                     y_center=GAME_Y + 185,
                     font_size=70,
                     max_width=920,
-                    fill=(255, 255, 255, 255),
+                    fill=theme["hook_fill"],
                     stroke_width=10,
                     prefer_impact=True,
-                    box_bg=(12, 12, 16, 175),
+                    box_bg=theme["hook_bg"],
                     min_y=GAME_Y + 68,
                 )
                 t_e = max(p.out_start, p.out_end - 0.03)
@@ -676,7 +724,7 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
                     y_center=GAME_Y + 195,
                     font_size=70,
                     max_width=920,
-                    fill=(255, 230, 0, 255),
+                    fill=theme["punch_fill"],
                     stroke_width=10,
                     prefer_impact=True,
                     min_y=GAME_Y + 68,
@@ -696,9 +744,10 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
                 y_center=h_y,
                 font_size=70,
                 max_width=920,
+                fill=theme["hook_fill"],
                 stroke_width=10,
                 prefer_impact=True,
-                box_bg=(12, 12, 16, 175),
+                box_bg=theme["hook_bg"],
                 min_y=h_min_y,
             )
             overlays.append((ov_hook, 0.0, h_dur))
@@ -716,10 +765,10 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
                 y_center=GAME_Y + 185 if layout == "stack" else int(OUT_H * 0.28),
                 font_size=68,
                 max_width=920,
-                fill=(255, 230, 0, 255),
+                fill=theme["punch_fill"],
                 stroke_width=9,
                 prefer_impact=True,
-                box_bg=(12, 12, 16, 155),
+                box_bg=theme["hook_bg"],
                 min_y=GAME_Y + 68 if layout == "stack" else 80,
             )
             for s, e in ranges:
@@ -727,7 +776,7 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
                 punch_ranges.append((s, e))
 
         # Burned-in SRT subtitles mapped onto body timeline
-        # Kinetic style places bold yellow 2-3 word bursts cleanly in the safe mid-gameplay zone
+        # Kinetic style places bold 2-3 word bursts cleanly in the safe mid-gameplay zone
         # (NEVER colliding with Credit at GAME_Y+30, Hook/Punchline at GAME_Y+185, or bottom app UI > 1520).
         def _overlaps(a: tuple[float, float], intervals: list[tuple[float, float]]) -> bool:
             return any(a[1] > b[0] and a[0] < b[1] for b in intervals)
@@ -753,7 +802,7 @@ def render_clip(spec_path: Path, make_qa: bool = True, make_sheet: bool = True) 
                         y_center=sub_y,
                         font_size=64,
                         max_width=920,
-                        fill=(255, 230, 0, 255),
+                        fill=theme["sub_fill"],
                         stroke_width=10,
                         prefer_impact=True,
                         box_bg=None,

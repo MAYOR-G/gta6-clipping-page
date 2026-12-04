@@ -83,7 +83,7 @@ jobs:
           POSTIZ_API_KEY: ${{ secrets.POSTIZ_API_KEY }}
           PUBLISHER_BACKEND: ${{ vars.PUBLISHER_BACKEND || 'queue' }}
           ZERNIO_API_URL: ${{ vars.ZERNIO_API_URL || 'https://zernio.com/api/v1' }}
-          ZERNIO_AUTO_PLATFORMS: ${{ vars.ZERNIO_AUTO_PLATFORMS || 'tiktok,instagram' }}
+          ZERNIO_AUTO_PLATFORMS: ${{ vars.ZERNIO_AUTO_PLATFORMS || 'instagram' }}
           ZERNIO_TIKTOK_ACCOUNT_ID: ${{ vars.ZERNIO_TIKTOK_ACCOUNT_ID }}
           ZERNIO_IG_ACCOUNT_ID: ${{ vars.ZERNIO_IG_ACCOUNT_ID }}
           ZERNIO_YOUTUBE_ACCOUNT_ID: ${{ vars.ZERNIO_YOUTUBE_ACCOUNT_ID }}

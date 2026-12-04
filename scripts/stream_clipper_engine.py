@@ -613,6 +613,39 @@ def _sanitize_ig_first_comment(raw_comment: str, context_hint: str = "") -> str:
     return c
 
 
+def _upgrade_lazy_hook(hook_clean: str, streamer: str, cap_line: str, yt_title: str, vis_summary: str) -> str:
+    """Turn a lazy descriptive hook ('XQC GTA VAN CHAOS') into a punchy 4-7 word irony/curiosity hook."""
+    # First try promoting a crisp non-lazy caption_line or yt_title
+    for cand_raw in (cap_line, yt_title):
+        cand = censor_profanity(_strip_emoji_and_clean(cand_raw))
+        cand = re.sub(r"[^A-Za-z0-9 ':!.,-]+", "", cand).strip().upper()
+        words = cand.split()
+        if 4 <= len(words) <= 8 and not _is_lazy_descriptive_hook(cand, streamer):
+            return " ".join(words[:7])[:52]
+    # Contextual irony/tension templates based on what is literally in the visual summary
+    ctx = f"{vis_summary} {hook_clean}".lower()
+    if any(k in ctx for k in ("cop", "police", "arrest", "busted", "siren", "fib", "wanted")):
+        return "GTA 6 COPS DO NOT PLAY AROUND"
+    if any(k in ctx for k in ("crash", "flip", "car", "truck", "van", "drive", "bridge", "bike", "jet ski", "boat")):
+        return "HE THOUGHT HE COULD MAKE THAT"
+    if any(k in ctx for k in ("fall", "jump", "parachute", "sky", "roof", "water", "climb")):
+        return "GRAVITY DID NOT LET THAT SLIDE"
+    if any(k in ctx for k in ("shoot", "gun", "fight", "kick", "punch", "npc", "rob", "explode", "fire")):
+        return "GTA 6 NPCS HAVE ZERO CHILL"
+    return "HE DID NOT SURVIVE 5 SECONDS"
+
+
+def _make_unique_fallback_caption(streamer: str, vis_summary: str, is_gta6: bool) -> str:
+    """Generate a non-repeating lowercase friend-voice caption line (avoids 7-day duplicate caption blocks)."""
+    s = re.sub(r"[^a-z0-9_]", "", (streamer or "bro").lower()) or "bro"
+    ctx = (vis_summary or "").lower()
+    if any(k in ctx for k in ("cop", "police", "arrest", "busted")):
+        return f"{s} really thought he escaped gta 6 cops 💀" if is_gta6 else f"{s} really thought he escaped 💀"
+    if any(k in ctx for k in ("crash", "flip", "truck", "car", "van", "drive")):
+        return f"never let {s} drive in vice city 💀" if is_gta6 else f"never let {s} drive again 💀"
+    if any(k in ctx for k in ("fall", "jump", "parachute", "water", "jet ski")):
+        return f"{s} folded in 3 seconds flat 💀"
+    return f"{s} was not ready for gta 6 💀" if is_gta6 else f"{s} was not ready for that 💀"
 def _is_robotic_yt_title(title: str) -> bool:
     t = (title or "").lower().strip()
     if not t or len(t) < 18:
@@ -1006,21 +1039,22 @@ def score_moment_for_strangers(
             s_start = max(0.0, min(max(0.0, src_dur - 11.0), s_start))
             p_end = max(s_start + 11.0, min(src_dur - 0.15, p_end))
 
-            hook_raw = censor_profanity(_strip_emoji_and_clean(str(parsed.get("hook") or "")))
-            hook_clean = re.sub(r"[^A-Za-z0-9 ':!.,?-]+", "", hook_raw).strip()[:52].upper() or fallback_hook
-            # Penalize lazy descriptive 'STREAMER GTA 6 MOMENT' hooks so they either get rewritten or filtered out
-            if _is_lazy_descriptive_hook(hook_clean, streamer):
-                viral_s = min(viral_s, 6)
-                reject_reason = reject_reason or f"Lazy descriptive hook rejected ({hook_clean!r})"
-            punch_raw = censor_profanity(_strip_emoji_and_clean(str(parsed.get("punchline") or "")))
-            punch_clean = re.sub(r"[^A-Za-z0-9 ':!.,?-]+", "", punch_raw).strip()[:36].upper() or "INSTANT KARMA"
+            cap_line = censor_profanity(str(parsed.get("caption_line") or "").strip())
+            cap_line = cap_line.replace("—", " ").replace("--", " ").rstrip("?").strip()
+            if (
+                not cap_line
+                or len(cap_line) < 8
+                or "did not let him breathe" in cap_line.lower()
+                or re.search(r"\b(official|leak|early|giveaway|free copy)\b", cap_line, re.I)
+                or PROFANITY_CENSOR_RE.search(cap_line)
+            ):
+                cap_line = _make_unique_fallback_caption(streamer, vis_summary, is_gta6)
 
             yt_title_raw = censor_profanity(str(parsed.get("yt_title") or ""))
             yt_title = _make_clean_yt_title(yt_title_raw, streamer, game_det, is_gta6)
             if _is_robotic_yt_title(yt_title):
-                # Prefer natural sentence-case hook or caption_line over robotic '<Name> reacts to GTA VI moment'
                 alt_yt = _make_clean_yt_title(
-                    f"{str(parsed.get('caption_line') or hook_clean.capitalize())} (GTA 6)" if is_gta6 else hook_clean.capitalize(),
+                    f"{cap_line} (GTA 6)" if is_gta6 else cap_line,
                     streamer,
                     game_det,
                     is_gta6,
@@ -1028,10 +1062,13 @@ def score_moment_for_strangers(
                 if not _is_robotic_yt_title(alt_yt):
                     yt_title = alt_yt
 
-            cap_line = censor_profanity(str(parsed.get("caption_line") or "bro did not survive 3 seconds 💀").strip())
-            cap_line = cap_line.replace("—", " ").replace("--", " ").rstrip("?").strip()
-            if re.search(r"\b(official|leak|early|giveaway|free copy)\b", cap_line, re.I) or PROFANITY_CENSOR_RE.search(cap_line):
-                cap_line = "bro did not survive 3 seconds 💀"
+            hook_raw = censor_profanity(_strip_emoji_and_clean(str(parsed.get("hook") or "")))
+            hook_clean = re.sub(r"[^A-Za-z0-9 ':!.,?-]+", "", hook_raw).strip()[:52].upper() or fallback_hook
+            # Auto-upgrade lazy descriptive hooks instead of throwing away a genuinely funny clip!
+            if _is_lazy_descriptive_hook(hook_clean, streamer):
+                hook_clean = _upgrade_lazy_hook(hook_clean, streamer, cap_line, yt_title, vis_summary)
+            punch_raw = censor_profanity(_strip_emoji_and_clean(str(parsed.get("punchline") or "")))
+            punch_clean = re.sub(r"[^A-Za-z0-9 ':!.,?-]+", "", punch_raw).strip()[:36].upper() or "INSTANT KARMA"
 
             ig_fc = _sanitize_ig_first_comment(str(parsed.get("ig_first_comment") or ""), f"{streamer}:{hook_clean}")
             raw_send = parsed.get("send_test")

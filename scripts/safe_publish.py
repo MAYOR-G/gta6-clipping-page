@@ -320,7 +320,8 @@ def check_ledger_and_spacing(
                         )
                     if prev_dt.astimezone(wat_tz).date() == sched_wat_day:
                         same_day_count += 1
-                    if 0 <= (scheduled_utc - prev_dt).total_seconds() < 24 * 3600:
+                    # Rolling 24h check ONLY for auto-published backends (zernio/postiz) so old manual drafts never deadlock today's drop
+                    if rec.get("backend") in ("zernio", "postiz") and 0 <= (scheduled_utc - prev_dt).total_seconds() < 24 * 3600:
                         rolling_24h_count += 1
                 except Exception:
                     pass
@@ -724,8 +725,8 @@ def main() -> int:
     )
     parser.add_argument(
         "--auto-platforms",
-        default=os.environ.get("ZERNIO_AUTO_PLATFORMS", "tiktok,instagram"),
-        help="Comma-separated platforms auto-scheduled when backend=zernio (default: tiktok,instagram)",
+        default=os.environ.get("ZERNIO_AUTO_PLATFORMS", "instagram"),
+        help="Comma-separated platforms auto-scheduled when backend=zernio (default: instagram; TikTok & YT delivered via Telegram for native upload)",
     )
     parser.add_argument(
         "--fallback-queue",

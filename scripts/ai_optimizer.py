@@ -317,7 +317,7 @@ def _choose_next_experiment_arm(summary: dict[str, Any]) -> str:
 
 
 def _compute_daily_caps(summary: dict[str, Any]) -> dict[str, int]:
-    """Dynamically cap posts/day per platform based on recent 10-post health (prevents spam throttling)."""
+    """Dynamically cap posts/day per platform (minimum 2/day for IG & YT so consistent daily posting never deadlocks)."""
     prh = summary.get("platform_recent_health") or {}
     caps: dict[str, int] = {}
     for p in ("tiktok", "instagram", "youtube"):
@@ -325,14 +325,12 @@ def _compute_daily_caps(summary: dict[str, Any]) -> dict[str, int]:
         tail = int(h.get("consecutive_tail_stuck") or 0)
         stuck = int(h.get("recent_10_stuck_under_20") or 0)
         med = float(h.get("recent_10_median") or 0.0)
-        if tail >= 3 or stuck >= 5:
-            caps[p] = 1  # Recovery crawl: 1 killer clip/day after cooldown
-        elif stuck >= 3 or med < 180:
-            caps[p] = 2  # Controlled quality ramp
+        if p == "tiktok" and (tail >= 3 or stuck >= 5):
+            caps[p] = 1  # TikTok native recovery crawl: 1 killer native post/day
         elif med >= 600 and stuck == 0:
             caps[p] = 3  # Healthy momentum scaling
         else:
-            caps[p] = 2
+            caps[p] = 2  # Consistent 2/day quality cadence (never deadlocks)
     return caps
 
 
