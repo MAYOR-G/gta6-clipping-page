@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T08:03:36.347515+00:00",
+  "updated_at_utc": "2026-12-04T21:00:20.369560+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -8,56 +8,56 @@
     "instagram": 2,
     "youtube": 2
   },
-  "active_experiment_arm": "EXP-R2-GAP",
+  "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
     "xqc",
-    "ohnepixel",
-    "penta",
+    "kaicenat",
     "jynxzi",
+    "penta",
     "darkviperau",
-    "kaicenat"
+    "ohnepixel"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
-    "IG_CEILING_OR_LOW_REACH: 2/10 recent IG Reels <20 views, median=134.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+    "IG_CEILING_OR_LOW_REACH: 3/10 recent IG Reels <20 views, median=130.5, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
     "HE THOUGHT HE MADE THE JUMP",
-    "THE GAME PUNISHED HIS CONFIDENCE",
-    "THAT BRIDGE DOES NOT EXIST",
-    "HE SAW SOMETHING IMPOSSIBLE"
+    "THE GAME JUST BROKE PHYSICS",
+    "NOBODY SURVIVES THIS INTERACTION",
+    "WAIT UNTIL YOU SEE THE NPC"
   ],
   "banned_hook_patterns": [
-    "#MILESTONE",
-    "#MUSIC #GTA6 #GAMING #FUNNYMOMENTS",
-    "HASAN TRUCK JUST FLIPPED",
-    "ZERKAA HULK MISSION CHAOS"
+    "STREAMER NAME + GENERIC ACTION (E.G., 'KAI JUST YEET",
+    "HASHTAG-ONLY MILESTONE TAGS (E.G., '#MILESTONE')",
+    "MUSIC/GENRE TAG STRINGS (E.G., '#MUSIC #GTA6 #GAMING",
+    "PASSIVE OBSERVATION HOOKS (E.G., 'LUCIA IS JUST BUIL"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips dominate with 592.5 median views vs 276 for 23-35s \u2014 fast loops win on all platforms",
-    "Top 3 winners (GTA-001, GTA-002, GTA-004) all use irony/curiosity-gap hooks under 16s featuring xQc/ohnePixel failing or reacting to GTA 6 mechanics",
-    "Manual posting on YouTube yields 378 views (GTA-050) vs 0-3 for zernio on TikTok \u2014 human curation beats automation for seeding"
+    "Ultra-short 12-17s clips deliver 2x median views (561 vs 276) vs medium 23-35s, proving fast-loop retention beats context-heavy edits on all platforms.",
+    "Manual curation on TikTok yields 510x median views (255 vs 0.5) over Zernio auto-clips \u2014 human hook selection is the only path out of the throttle.",
+    "Fresh <24h breakout clips from high-reactivity streamers (xQc, Kai, Jynxzi) drive cross-platform virality; stale >24h Twitch rips get 0-3 views on YT Shorts."
   ],
   "avoid_patterns": [
-    "Zernio automation on TikTok: 15 consecutive posts stuck at 0 views, median 0.5 vs manual 255 \u2014 kill automated pipeline immediately",
-    "Generic milestone/hashtag hooks (LIVE-006: '#milestone', LIVE-005: '#music #gta6...') generate 0-3 views across all platforms",
-    "Stale >24h Twitch clips already clipped by bigger channels (GTA-042, GTA-048) \u2014 1-5 views on YouTube/TikTok/IG"
+    "Posting Zernio auto-clips to TikTok \u2014 15 consecutive <20 views, median 0.0, triggers permanent throttle; enforce 48h cooldown and 1-2/day cap.",
+    "Using generic milestone/music hooks (#milestone, #music #gta6) \u2014 1-3 views across platforms, zero engagement, wastes manual slots.",
+    "Reposting >24h stale Twitch clips already ripped by bigger channels \u2014 8/10 recent YT Shorts stuck <20 views, seed drought confirmed."
   ],
-  "hook_style_guidance": "Lead Frame 1 with ironic outcome or curiosity gap in 4-7 words \u2014 show the fail/twist instantly, never lead with streamer name or generic action",
-  "daily_brief": "TikTok is fully throttled (15 straight 0-view zernio posts) and YouTube Shorts seed is droughted (8/10 recent <20 views). Immediate pivot: 48h TikTok cooldown, cap at 1-2 manual posts/day using fresh <24h xQc/ohnePixel fails at 15s with irony-gap hooks.",
+  "hook_style_guidance": "Lead Frame-1 with an ironic outcome or curiosity gap in 4-7 words \u2014 show the break, not the buildup; cut streamer name from hook, put it in caption.",
+  "daily_brief": "TikTok is in full throttle crisis (15 straight zeros) and YT Shorts face seed drought from stale clips; IG is the only stable platform at 130 median. Pivot immediately: 48h TikTok cooldown, 1-2 manual clips/day from fresh <24h high-reactor streams (xQc/Kai/Jynxzi), 13-17s length, irony-gap hooks only.",
   "scorecard_snapshot": {
-    "total_clips_live": 57,
-    "median_clip_views": 351,
+    "total_clips_live": 58,
+    "median_clip_views": 320.0,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "ultra_short_12_17s_count": 12,
-      "ultra_short_12_17s_median": 592.5,
+      "ultra_short_12_17s_count": 13,
+      "ultra_short_12_17s_median": 561,
       "short_18_22s_count": 16,
       "short_18_22s_median": 468.5,
-      "short_12_22s_count": 28,
-      "short_12_22s_median": 493.5,
+      "short_12_22s_count": 29,
+      "short_12_22s_median": 474,
       "medium_23_35s_count": 28,
       "medium_23_35s_median": 276.0
     },
@@ -97,27 +97,21 @@
           },
           {
             "id": "LIVE-006",
-            "v": 0,
+            "v": 1,
             "m": "manual",
             "hook": "#milestone"
           }
         ]
       },
       "instagram": {
-        "total_measured": 52,
-        "recent_10_median": 134.0,
-        "recent_10_stuck_under_20": 2,
-        "consecutive_tail_stuck": 1,
+        "total_measured": 53,
+        "recent_10_median": 130.5,
+        "recent_10_stuck_under_20": 3,
+        "consecutive_tail_stuck": 2,
         "breakout_500plus_count": 0,
         "manual_median": 129.5,
-        "zernio_median": 131.5,
+        "zernio_median": 130,
         "recent_5_samples": [
-          {
-            "id": "GTA-048",
-            "v": 0,
-            "m": "zernio",
-            "hook": "hasan truck just flipped"
-          },
           {
             "id": "GTA-049",
             "v": 145,
@@ -141,6 +135,12 @@
             "v": 0,
             "m": "zernio",
             "hook": "zerkaa hulk mission chaos"
+          },
+          {
+            "id": "GTA-056",
+            "v": 1,
+            "m": "zernio",
+            "hook": "kai just yeeted him into the water"
           }
         ]
       },
@@ -155,7 +155,7 @@
         "recent_5_samples": [
           {
             "id": "GTA-049",
-            "v": 2,
+            "v": 3,
             "m": "manual",
             "hook": "ohnepixel reacts to GTA 6 character fa"
           },
