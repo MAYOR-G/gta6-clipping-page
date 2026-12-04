@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T06:52:14.094705+00:00",
+  "updated_at_utc": "2026-12-04T08:03:36.347515+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "xqc",
-    "kaicenat",
-    "jynxzi",
+    "ohnepixel",
     "penta",
+    "jynxzi",
     "darkviperau",
-    "ohnepixel"
+    "kaicenat"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CAR",
-    "KAI CENAT PARACHUTE FAIL GOES WRONG",
-    "HELICOPTER EXPLODES SECONDS AFTER TAKEOFF"
+    "HE THOUGHT HE MADE THE JUMP",
+    "THE GAME PUNISHED HIS CONFIDENCE",
+    "THAT BRIDGE DOES NOT EXIST",
+    "HE SAW SOMETHING IMPOSSIBLE"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS",
+    "#MUSIC #GTA6 #GAMING #FUNNYMOMENTS",
     "HASAN TRUCK JUST FLIPPED",
     "ZERKAA HULK MISSION CHAOS"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips deliver 2.1x median views (592.5) vs medium 23-35s (276.0), with top 3 winners all \u226421s",
-    "Fresh <24h breakout clips from high-react streamers (xQc, Kai Cenat, Jynxzi) dominate cross-platform; stale >24h Twitch rips flatline at 0-3 views",
-    "Manual posting beats Zernio automation 510x on TikTok (manual_median: 255 vs zernio_median: 0.5) and 3x on YouTube (manual_median: 3 vs zernio_median: null)"
+    "Ultra-short 12-17s clips dominate with 592.5 median views vs 276 for 23-35s \u2014 fast loops win on all platforms",
+    "Top 3 winners (GTA-001, GTA-002, GTA-004) all use irony/curiosity-gap hooks under 16s featuring xQc/ohnePixel failing or reacting to GTA 6 mechanics",
+    "Manual posting on YouTube yields 378 views (GTA-050) vs 0-3 for zernio on TikTok \u2014 human curation beats automation for seeding"
   ],
   "avoid_patterns": [
-    "Zernio-automated TikTok posts: 15 consecutive <20 views, recent_10_median=0.0 \u2014 hard throttle active",
-    "Generic hashtag-only hooks (#milestone, #music #gta6) with zero streamer credit: 0 views across all platforms",
-    "Stale >24h Twitch clips already clipped by bigger channels: 8/10 recent YT Shorts stuck <20 views"
+    "Zernio automation on TikTok: 15 consecutive posts stuck at 0 views, median 0.5 vs manual 255 \u2014 kill automated pipeline immediately",
+    "Generic milestone/hashtag hooks (LIVE-006: '#milestone', LIVE-005: '#music #gta6...') generate 0-3 views across all platforms",
+    "Stale >24h Twitch clips already clipped by bigger channels (GTA-042, GTA-048) \u2014 1-5 views on YouTube/TikTok/IG"
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific time anchor (e.g., '3 SECONDS', 'SECONDS AFTER') to trigger curiosity-gap before streamer name appears",
-  "daily_brief": "TikTok is hard-throttled (15 straight zeros via Zernio) and YouTube Shorts are seed-droughting on stale clips; Instagram is the only stable channel at 134 median. Immediate fix: pause Zernio, post 1-2 manual TikToks/day using fresh <24h ultra-short (15s) clips from xQc/Kai/Jynxzi with irony-gap hooks.",
+  "hook_style_guidance": "Lead Frame 1 with ironic outcome or curiosity gap in 4-7 words \u2014 show the fail/twist instantly, never lead with streamer name or generic action",
+  "daily_brief": "TikTok is fully throttled (15 straight 0-view zernio posts) and YouTube Shorts seed is droughted (8/10 recent <20 views). Immediate pivot: 48h TikTok cooldown, cap at 1-2 manual posts/day using fresh <24h xQc/ohnePixel fails at 15s with irony-gap hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 57,
     "median_clip_views": 351,
