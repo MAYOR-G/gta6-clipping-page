@@ -386,9 +386,16 @@
             "GTA-059"
           ],
           "note": "Delivered 2 clip(s)"
+        },
+        {
+          "at_utc": "2026-12-05T17:29:05.616832+00:00",
+          "slot_label": "09:37 WAT (Primary)",
+          "status": "completed",
+          "added_posts": [],
+          "note": "Skipped duplicate window (already dropped today)"
         }
       ],
-      "updated_at_utc": "2026-12-05T01:06:59.229963+00:00"
+      "updated_at_utc": "2026-12-05T17:29:05.616825+00:00"
     }
   }
 }
