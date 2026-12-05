@@ -3,9 +3,9 @@
   "reason": null,
   "platforms": {
     "youtube": {
-      "paused": false,
-      "until_utc": null,
-      "reason": null
+      "paused": true,
+      "until_utc": "2026-12-07T08:02:51.692160+00:00",
+      "reason": "2 consecutive stuck posts (youtube:GTA-052:LIVE-005)"
     },
     "instagram": {
       "paused": false,
@@ -41,9 +41,16 @@
       "at_utc": "2026-12-04T06:50:48.674747+00:00",
       "action": "unpause_tiktok",
       "reason": "Decoupled TikTok from Zernio Direct Post API; now native manual via Telegram only"
+    },
+    {
+      "at_utc": "2026-12-05T08:02:51.692160+00:00",
+      "action": "auto_pause_youtube_48h",
+      "pair": "youtube:GTA-052:LIVE-005",
+      "until_utc": "2026-12-07T08:02:51.692160+00:00"
     }
   ],
   "paused_pairs": [
-    "tiktok:GTA-052:LIVE-006"
+    "tiktok:GTA-052:LIVE-006",
+    "youtube:GTA-052:LIVE-005"
   ]
 }
