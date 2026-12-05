@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T08:03:01.716399+00:00",
+  "updated_at_utc": "2026-12-05T20:42:33.739258+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -10,12 +10,12 @@
   },
   "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
+    "ohnepixel",
     "penta",
-    "jynxzi",
-    "kaicenat",
-    "darkviperau",
     "xqc",
-    "caseoh"
+    "jynxzi",
+    "darkviperau",
+    "kaicenat"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,28 +24,28 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CAR",
-    "XQC GETTING WRECKED IN GTA 6",
-    "KAI CENET PARACHUTE MOMENT GONE WRONG"
+    "JASON PLEASE STOP THE CAR FLIPPED",
+    "XQC GETTING WRECKED BY GTA VI PHYSICS",
+    "KAI CENAT PARACHUTE MOMENT GOES WRONG"
   ],
   "banned_hook_patterns": [
     "LUCIA IS JUST BUILT DIFFERENT",
     "HASAN TRUCK JUST FLIPPED",
     "ZERKAA HULK MISSION CHAOS",
-    "KAI JUST YEETED HIM INTO THE WATER"
+    "#MILESTONE"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips (median 355.5) and 18-22s clips (median 468.5) both outperform 23-35s clips (median 276) \u2014 fast loops win across all platforms",
-    "Manual uploads on TikTok hit 255 median views vs Zernio's 0.5 median \u2014 the 15 consecutive Zernio posts stuck at 0 views proves automated reposting is dead on TikTok",
-    "Zero-caption clips (median 309.5) beat captioned clips (median 119) by 2.6x \u2014 raw gameplay audio + visual storytelling drives retention better than text overlays"
+    "Ultra-short 13-17s clips (median 355.5) and 18-22s clips (median 468.5) both outperform 23-35s clips (median 276) \u2014 fast loops win across all platforms.",
+    "Manual posts on YouTube (median 3) and Instagram (median 129.5) consistently beat Zernio automation (YT: null, IG: 129.5, TT: 0.5) \u2014 human curation is non-negotiable for seed velocity.",
+    "Top winners (GTA-001, GTA-035, GTA-004) use irony/curiosity-gap hooks under 7 words with Tier-1 streamers (ohnepixel, xQc, Penta) reacting to chaotic physics \u2014 not gameplay highlights."
   ],
   "avoid_patterns": [
-    "Zernio-automated TikTok posting \u2014 15 consecutive posts at 0-1 views, recent_10_median=0.0, triggers TIKTOK_THROTTLE_CRISIS alert requiring 48h cooldown",
-    "Stale >24h Twitch clips on YouTube Shorts \u2014 8/10 recent YT Shorts stuck <20 views, YT_SEED_DROUGHT alert demands fresh <24h breakout clips only",
-    "Generic milestone/music filler content \u2014 LIVE-005 (0s length, hashtag hook) and LIVE-006 (47s, '#milestone') both dead at 1-3 views across all platforms"
+    "Zernio automation on TikTok: 15 consecutive posts <20 views, recent median 0.0, manual median 255 \u2014 automation is actively throttling reach.",
+    "Stale >24h Twitch clips on YouTube Shorts: 8/10 recent stuck <20 views \u2014 bigger channels rip first, leaving zero seed pool.",
+    "Generic milestone/music posts (LIVE-005, LIVE-006): 1-3 views across platforms \u2014 zero narrative hook, zero streamer credit, algorithm ignores."
   ],
-  "hook_style_guidance": "Lead with the specific failure outcome in 4-7 words \u2014 'HE LASTED THREE SECONDS' beats streamer-name-first hooks by 10x; cut all hashtags, streamer handles, and game titles from Frame 1",
-  "daily_brief": "TikTok is fully throttled (15 straight Zernio posts at 0 views) and YouTube Shorts are starved for fresh clips (8/10 stuck under 20 views). Immediate pivot: 48h TikTok cooldown with 1-2 manual uploads/day from today's streams, YouTube gets exclusive 13-17s fresh clips with curiosity-gap hooks, Instagram holds at 126 median with send-test CTAs.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific physics fail (e.g., 'HE LASTED THREE SECONDS') \u2014 curiosity gap must resolve in 0.5s or scroll continues.",
+  "daily_brief": "TikTok is in full throttle crisis (15 straight <20 views, median 0.0) \u2014 enforce 48h cooldown and cap at 1-2 manual posts/day. YouTube Shorts seed drought (8/10 stuck) demands fresh <24h breakout clips at 13-17s with curiosity-gap titles \u2014 stop posting stale rips.",
   "scorecard_snapshot": {
     "total_clips_live": 59,
     "median_clip_views": 289,
