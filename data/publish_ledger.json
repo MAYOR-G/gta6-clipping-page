@@ -1924,6 +1924,80 @@
       "scheduled_time_utc": "2026-12-05T00:30:00+00:00",
       "created_at_utc": "2026-12-04T06:57:48.236799+00:00",
       "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-058",
+      "platform": "instagram",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "587ab24423d8d8fc882e2e0f2338c08f6af060e31bdc134de32447659e3ce073",
+      "caption_first_line": "he did not survive that drop",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-06T00:30:00+00:00",
+      "created_at_utc": "2026-12-05T01:04:02.737338+00:00",
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b136304ff68a608b2fe959c"
+    },
+    {
+      "post_id": "GTA-058",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "587ab24423d8d8fc882e2e0f2338c08f6af060e31bdc134de32447659e3ce073",
+      "caption_first_line": "he did not survive that drop",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-06T00:30:00+00:00",
+      "created_at_utc": "2026-12-05T01:04:02.737338+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-058",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "587ab24423d8d8fc882e2e0f2338c08f6af060e31bdc134de32447659e3ce073",
+      "caption_first_line": "he did not survive that drop",
+      "youtube_title": "Jason fell from the helicopter instantly",
+      "scheduled_time_utc": "2026-12-06T00:30:00+00:00",
+      "created_at_utc": "2026-12-05T01:04:02.737338+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-059",
+      "platform": "instagram",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "9d041f64d2c6dd2d9d8d130e91e41d0e339bffcdda1946fe7005683aa940ddd1",
+      "caption_first_line": "gta 6 just got wild",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-07T00:30:00+00:00",
+      "created_at_utc": "2026-12-05T01:06:52.183136+00:00",
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b1363ad0ef65fab7e17b8be"
+    },
+    {
+      "post_id": "GTA-059",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "9d041f64d2c6dd2d9d8d130e91e41d0e339bffcdda1946fe7005683aa940ddd1",
+      "caption_first_line": "gta 6 just got wild",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-07T00:30:00+00:00",
+      "created_at_utc": "2026-12-05T01:06:52.183136+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-059",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "9d041f64d2c6dd2d9d8d130e91e41d0e339bffcdda1946fe7005683aa940ddd1",
+      "caption_first_line": "gta 6 just got wild",
+      "youtube_title": "GTA 6 player finds a tiger in the back",
+      "scheduled_time_utc": "2026-12-07T00:30:00+00:00",
+      "created_at_utc": "2026-12-05T01:06:52.183136+00:00",
+      "status": "queued_local"
     }
   ]
 }

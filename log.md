@@ -1010,6 +1010,42 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-058 — @kaicenat (Stream Clipper 17.8s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-06 01:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 17.77s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `JASON JUST FELL FROM HELI`
+- **YouTube Shorts Title:** `Jason fell from the helicopter instantly`
+- **Punchline:** `INSTANT KARMA`
+- **Source URL & Created At:** `https://www.twitch.tv/kaicenat/clip/DistinctPeppyWatercressShazBotstix-lzW0cL0XSPm7taIE` (2026-12-04T06:35:06Z)
+- **Credit:** `@kaicenat (Twitch)`
+- **Proof Frame:** `proofs/GTA-058_proof.png`
+- **Send Test:** Send to your friend who always crashes the getaway vehicle: bro this is literally you
+- **IG First Comment:** `Be honest, would you jump out of the heli too?`
+
+---
+
+
+### GTA-059 — @darkviperau (Stream Clipper 14.7s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-07 01:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 14.73s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `WHY DO YOU HAVE A TIGER`
+- **YouTube Shorts Title:** `GTA 6 player finds a tiger in the back`
+- **Punchline:** `INSTANT CHAOS`
+- **Source URL & Created At:** `https://www.twitch.tv/darkviperau/clip/PrettiestZealousMeatloafVoteYea-aT1kXPKtlx5IsrJS` (2026-12-04T23:55:57Z)
+- **Credit:** `@darkviperau (Twitch)`
+- **Proof Frame:** `proofs/GTA-059_proof.png`
+- **Send Test:** Send to your friend who always brings chaos to GTA: bro this is literally you
+- **IG First Comment:** `Would you keep a tiger in your GTA 6 car?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*
