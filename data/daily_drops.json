@@ -432,9 +432,16 @@
           "status": "failed",
           "added_posts": [],
           "note": "GTA-060 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-041).; GTA-060 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-041)."
+        },
+        {
+          "at_utc": "2026-12-06T19:35:35.174947+00:00",
+          "slot_label": "12:17 WAT (Backup 1)",
+          "status": "failed",
+          "added_posts": [],
+          "note": "GTA-060 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-041).; GTA-060 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-041)."
         }
       ],
-      "updated_at_utc": "2026-12-06T17:38:51.787025+00:00"
+      "updated_at_utc": "2026-12-06T19:35:35.174927+00:00"
     }
   }
 }
