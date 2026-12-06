@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T07:49:17.485169+00:00",
+  "updated_at_utc": "2026-12-06T17:28:51.231728+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -10,12 +10,12 @@
   },
   "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
-    "penta",
-    "shotz",
-    "caseoh",
+    "xqc",
+    "kaicenat",
     "jynxzi",
-    "berleezy",
-    "darkviperau"
+    "penta",
+    "darkviperau",
+    "hasanabi"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,28 +24,28 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CAR",
-    "THAT HELICOPTER JUST EXPLODED INSTANTLY",
-    "LUCIA DID NOT SIGN UP FOR THIS"
+    "LUCIA DID NOT SIGN UP FOR THIS JUMP",
+    "THAT HELICOPTER JUST EXPLODED OUT OF NOWHERE",
+    "JASON PLEASE STOP THE CAR IS FLYING"
   ],
   "banned_hook_patterns": [
     "HE DID NOT SURVIVE THAT DROP",
     "KAI JUST YEETED HIM INTO THE WATER",
-    "#MILESTONE",
-    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS"
+    "HASAN TRUCK JUST FLIPPED",
+    "#MILESTONE #MUSIC #GTA6 #GAMING"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (median 355.5 views) outperform medium 23-35s (median 276) by 29%, proving fast-loop retention beats context-heavy edits on all three platforms.",
-    "Manual curation on TikTok delivers 255x median views vs Zernio auto-clips (255 vs 1.0), with 15 consecutive Zernio posts stuck at 0 views \u2014 human hook selection is the only viable path.",
-    "Streamers with high-expressivity reactions (penta, shotz, caseoh, jynxzi) dominate top winners; their clips hit 700-1700 median views vs kaicenat's 435 despite 11x volume."
+    "Ultra-short 12-17s clips dominate with 355.5 median views vs 276 for 23-35s; top 3 winners (GTA-001, GTA-002, LIVE-001) all \u226418s with irony-gap hooks like 'HE LASTED THREE SECONDS'",
+    "Fresh <24h Twitch breakout clips from high-react streamers (xQc, Kai, Jynxzi) drive cross-platform virality; GTA-001 (ohnePixel, 13.7s) hit 10.2K total views, GTA-004 (xQc, 20s) hit 1.2K TikTok views alone",
+    "Manual posting beats Zernio automation decisively: TikTok manual median 255 vs Zernio 1.0 (15 consecutive Zernio flops <20 views); Instagram manual 129.5 vs Zernio 129 but manual avoids 0-view dead posts"
   ],
   "avoid_patterns": [
-    "Publishing Zernio-auto clips on TikTok: 15 straight posts <20 views, recent median 0.0, 10/10 recent stuck \u2014 triggers TIKTOK_THROTTLE_CRISIS alert requiring 48h cooldown.",
-    "Using EXP-R2-CLAIM / EXP-R2-GAP hooks with captions: 4 recent flops (GTA-056, 058, LIVE-005, 006) all used captions + claim/gap hooks, median 0.5 views vs no-caption median 310.",
-    "Posting stale >24h Twitch clips on YouTube Shorts: 8/10 recent YT posts stuck <20 views (YT_SEED_DROUGHT alert); bigger channels already ripped the content."
+    "Zernio-automated TikTok posting: 15 consecutive posts <20 views, recent median 0.0, 10/10 recent stuck \u2014 enforce 48h cooldown and cap at 1-2 manual posts/day",
+    "EXP-R2-CLAIM/GAP hooks with captions: GTA-058 (0 views), GTA-056 (1 view), GTA-057 (122 IG only) \u2014 claim/gap framing + captions kills TikTok/YouTube distribution",
+    "Stale >24h clips + generic hashtags: LIVE-005 (3 YT views, 0 TT/IG), LIVE-006 (1 TT view) \u2014 no streamer credit, no hook, music-only content fails algorithm seeding"
   ],
-  "hook_style_guidance": "Lead Frame-1 with an ironic outcome or curiosity gap in 4-7 words \u2014 zero streamer names, zero hashtags, zero captions \u2014 to maximize 0.5s scroll-stop and send-rate.",
-  "daily_brief": "TikTok is fully throttled (15 straight 0-view Zernio posts) and YouTube Shorts face a seed drought (8/10 stuck <20 views); Instagram is the only healthy channel at 122 median. Immediately pause all Zernio TikTok posts for 48h, cap TikTok at 1-2 manual clips/day from fresh <24h penta/shotz/caseoh reactions, and shift volume to Instagram Reels with 15s no-caption irony hooks.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific time/physics failure (e.g., '3 SECONDS', 'FLIPPED', 'EXPLODED') \u2014 zero streamer names, zero hashtags, pure curiosity gap to stop scroll in 0.5s and trigger 'send to friend' share impulse",
+  "daily_brief": "TikTok is fully throttled (15 straight Zernio flops, median 0) requiring immediate 48h cooldown and manual-only posting; the #1 bottleneck is automated distribution killing reach \u2014 next drop: 1-2 manual 15s clips from fresh xQc/Kai/Jynxzi reactions with irony-gap hooks, zero captions, posted <12h post-stream.",
   "scorecard_snapshot": {
     "total_clips_live": 60,
     "median_clip_views": 287.5,
