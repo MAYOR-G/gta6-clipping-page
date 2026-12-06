@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T20:42:33.739258+00:00",
+  "updated_at_utc": "2026-12-06T00:10:22.623685+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
     "ohnepixel",
-    "penta",
     "xqc",
+    "kaicenat",
+    "penta",
     "jynxzi",
-    "darkviperau",
-    "kaicenat"
+    "darkviperau"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,28 +24,28 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CAR FLIPPED",
-    "XQC GETTING WRECKED BY GTA VI PHYSICS",
-    "KAI CENAT PARACHUTE MOMENT GOES WRONG"
+    "DARKVIPER LOSES IT OVER TINY DETAIL",
+    "KAI CENET PARACHUTE MOMENT GOES WRONG",
+    "XQC GETTING WRECKED IN GTA 6"
   ],
   "banned_hook_patterns": [
+    "#MILESTONE",
+    "#MUSIC #GTA6 #GAMING #FUNNYMOMENTS",
     "LUCIA IS JUST BUILT DIFFERENT",
-    "HASAN TRUCK JUST FLIPPED",
-    "ZERKAA HULK MISSION CHAOS",
-    "#MILESTONE"
+    "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips (median 355.5) and 18-22s clips (median 468.5) both outperform 23-35s clips (median 276) \u2014 fast loops win across all platforms.",
-    "Manual posts on YouTube (median 3) and Instagram (median 129.5) consistently beat Zernio automation (YT: null, IG: 129.5, TT: 0.5) \u2014 human curation is non-negotiable for seed velocity.",
-    "Top winners (GTA-001, GTA-035, GTA-004) use irony/curiosity-gap hooks under 7 words with Tier-1 streamers (ohnepixel, xQc, Penta) reacting to chaotic physics \u2014 not gameplay highlights."
+    "Ultra-short 13-17s clips (median 355.5) outperform 23-35s (median 276) by 29% \u2014 tight loops win on all platforms",
+    "Manual uploads on TikTok hit 255 median views vs Zernio's 0.5 \u2014 automation is killing reach; human posting required",
+    "Fresh <24h Twitch clips from top reactors (ohnepixel, xQc, Kai) drive 10x median vs stale content \u2014 speed-to-post is the moat"
   ],
   "avoid_patterns": [
-    "Zernio automation on TikTok: 15 consecutive posts <20 views, recent median 0.0, manual median 255 \u2014 automation is actively throttling reach.",
-    "Stale >24h Twitch clips on YouTube Shorts: 8/10 recent stuck <20 views \u2014 bigger channels rip first, leaving zero seed pool.",
-    "Generic milestone/music posts (LIVE-005, LIVE-006): 1-3 views across platforms \u2014 zero narrative hook, zero streamer credit, algorithm ignores."
+    "Zernio-auto TikTok posts: 15 consecutive <20 views, recent median 0.0 \u2014 hard stop on automation for TikTok",
+    "Generic milestone/music hooks (LIVE-005, LIVE-006): 1-3 views across platforms \u2014 zero narrative, zero retention",
+    "Stale >24h clips already ripped by bigger channels: 8/10 recent YT Shorts stuck <20 views \u2014 freshness threshold is 24h max"
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific physics fail (e.g., 'HE LASTED THREE SECONDS') \u2014 curiosity gap must resolve in 0.5s or scroll continues.",
-  "daily_brief": "TikTok is in full throttle crisis (15 straight <20 views, median 0.0) \u2014 enforce 48h cooldown and cap at 1-2 manual posts/day. YouTube Shorts seed drought (8/10 stuck) demands fresh <24h breakout clips at 13-17s with curiosity-gap titles \u2014 stop posting stale rips.",
+  "hook_style_guidance": "Lead with ironic outcome + specific visual in first 0.5s (e.g., 'HE LASTED THREE SECONDS') \u2014 cut streamer name from hook, let caption credit them; curiosity gap must resolve in clip",
+  "daily_brief": "TikTok is fully throttled (15 straight zeros via Zernio) and YouTube Shorts are seeding at 3-view medians \u2014 only Instagram holds at 126 median. Immediate pivot: kill Zernio on TikTok, manual-post 1-2 fresh <24h clips daily at 13-17s with irony-gap hooks, and seed YouTube exclusively with breakout TikTok/IG performers.",
   "scorecard_snapshot": {
     "total_clips_live": 59,
     "median_clip_views": 289,
@@ -138,7 +138,7 @@
           },
           {
             "id": "GTA-057",
-            "v": 119,
+            "v": 122,
             "m": "zernio",
             "hook": "gta 6 physics are wild"
           }

@@ -367,6 +367,29 @@
         "followers": 2,
         "posts": 62
       }
+    },
+    "2026-12-06": {
+      "youtube": {
+        "views": 13314,
+        "likes": 37,
+        "shares": 0,
+        "followers": 1,
+        "posts": 62
+      },
+      "tiktok": {
+        "views": 14782,
+        "likes": 199,
+        "shares": 6,
+        "followers": 0,
+        "posts": 63
+      },
+      "instagram": {
+        "views": 5266,
+        "likes": 38,
+        "shares": 0,
+        "followers": 2,
+        "posts": 62
+      }
     }
   }
 }
