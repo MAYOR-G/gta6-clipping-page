@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T19:23:16.323634+00:00",
+  "updated_at_utc": "2026-12-06T20:43:22.069500+00:00",
   "model_used": "deterministic-analytics",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
@@ -139,7 +139,7 @@
           },
           {
             "id": "GTA-058",
-            "v": 0,
+            "v": 1,
             "m": "zernio",
             "hook": "he did not survive that drop"
           }
