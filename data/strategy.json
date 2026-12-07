@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-07T08:34:34.082278+00:00",
+  "updated_at_utc": "2026-12-07T22:07:45.964743+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 19,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -10,9 +10,9 @@
   },
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
-    "penta",
-    "xqc",
     "ohnepixel",
+    "xqc",
+    "penta",
     "jynxzi",
     "darkviperau",
     "kaicenat"
@@ -24,9 +24,9 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CAR",
-    "XQC GETTING WRECKED IN GTA 6",
-    "LUCIA DID NOT SIGN UP FOR THIS"
+    "LUCIA DID NOT SIGN UP FOR THAT JUMP",
+    "THAT HELICOPTER JUST EXPLODED OUT OF NOWHERE",
+    "JASON PLEASE STOP BEFORE YOU BREAK THE GAME"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
@@ -35,17 +35,17 @@
     "HE DID NOT SURVIVE THAT DROP"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips (median 150) underperform 18-22s clips (median 463) by 3x \u2014 the sweet spot is 18-22s for loop completion and algorithm retention",
-    "Manual uploads dominate: TikTok manual median 255 vs Zernio 1.0; YouTube all-manual recent median 3 but with breakout potential (GTA-050: 379 views); Instagram manual=Zernio median 129.5 but zero shares",
-    "Top winners (GTA-001, GTA-035, GTA-004) share irony/curiosity-gap hooks under 7 words, feature high-expressivity streamers (xQc, Penta, OhnePixel), and are fresh <24h Twitch clips \u2014 not stale reruns"
+    "Ultra-short 13-17s clips dominate with 150 median views vs 276 for 23-35s; top 3 winners (GTA-001, GTA-002, LIVE-001) all \u226418s with irony/curiosity-gap hooks",
+    "Fresh <24h Twitch rips from high-react streamers (ohnepixel, xqc, jynxzi) drive breakouts; GTA-001 (10.3K views) and GTA-004 (1.2K) were same-day clips from top 5 streamers",
+    "Manual posting beats Zernio 255:1 on TikTok; all 3 TikTok breakouts (GTA-001, GTA-002, GTA-004) were manual with streamer credit in caption"
   ],
   "avoid_patterns": [
-    "Zernio automation on TikTok: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck \u2014 hard throttle confirmed; must enforce 48h cooldown and cap at 1-2 manual/day",
-    "Generic milestone/music hooks (LIVE-006: '#milestone' 1 view; LIVE-005: '#music #gta6...' 3 views) \u2014 zero narrative, zero curiosity, zero retention",
-    "EXP-R2-GAP/CLAIM variants with captions: GTA-056 (1 view), GTA-058 (1 view) \u2014 captions correlate with lower median (122 vs 310 no-captions) and kill scroll-stop on fast-paced chaos clips"
+    "Zernio automation on TikTok: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck \u2014 kill auto-post immediately",
+    "Generic milestone/music tags: LIVE-006 (#milestone, 1 view) and LIVE-005 (#music #gta6, 3 views) prove algorithmic suppression",
+    "EXP-R2 variants (GAP/CLAIM) with captions: 4 clips median 68 views vs EXP-R1 289; captions correlate with 310\u2192122 median drop"
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + character name in 5-6 words (e.g. 'XQC FAILS SIMPLE JUMP INSTANTLY') \u2014 zero hashtags, zero streamer handles, pure curiosity gap to trigger 0.5s stop and send-to-friend share",
-  "daily_brief": "TikTok is hard-throttled (15 straight <20 views, median 0) \u2014 pause Zernio, post 1-2 manual clips daily from fresh <24h Twitch breaks. YouTube Shorts seed drought (8/10 stuck <20) needs 18-22s curiosity-gap clips from top-tier reactors (xQc, Penta) uploaded within 6h of live moment.",
+  "hook_style_guidance": "Lead with visceral irony or curiosity gap in first 0.5s \u2014 name the streamer, state the impossible outcome, zero fluff, no hashtags in hook",
+  "daily_brief": "TikTok is fully throttled (15 straight zeros via Zernio) and YouTube Shorts seeding is broken (8/10 stuck <20). Immediate fix: pause all auto-posts, cap TikTok at 1 manual clip/day from fresh ohnepixel/xqc rips \u226415s, shift volume to Instagram Reels where median holds at 122.",
   "scorecard_snapshot": {
     "total_clips_live": 61,
     "median_clip_views": 286,
@@ -138,7 +138,7 @@
           },
           {
             "id": "GTA-059",
-            "v": 147,
+            "v": 149,
             "m": "zernio",
             "hook": "gta 6 just got wild"
           }
