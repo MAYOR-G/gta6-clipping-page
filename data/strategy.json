@@ -1,21 +1,21 @@
 {
-  "updated_at_utc": "2026-12-07T00:18:49.249065+00:00",
+  "updated_at_utc": "2026-12-07T08:34:34.082278+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 15,
+  "recommended_target_sec": 19,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
     "youtube": 2
   },
-  "active_experiment_arm": "EXP-R2-CLAIM",
+  "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
-    "xqc",
-    "kaicenat",
-    "jynxzi",
     "penta",
+    "xqc",
+    "ohnepixel",
+    "jynxzi",
     "darkviperau",
-    "hasanabi"
+    "kaicenat"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -25,8 +25,8 @@
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
     "JASON PLEASE STOP THE CAR",
-    "KAI CENET PARACHUTE CHAOS UNFOLDS",
-    "THAT HELICOPTER JUST EXPLODED INSTANTLY"
+    "XQC GETTING WRECKED IN GTA 6",
+    "LUCIA DID NOT SIGN UP FOR THIS"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
@@ -35,29 +35,29 @@
     "HE DID NOT SURVIVE THAT DROP"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips (median 355.5) outperform medium 23-35s (median 276) by 29%, with top winners GTA-001 (13.7s) and GTA-002 (15.2s) confirming fast-loop dominance",
-    "Manual posting beats Zernio automation decisively: TikTok manual median 255 vs Zernio 1.0 (255x gap), Instagram manual 129.5 vs Zernio 129 (parity but manual control), YouTube manual-only at 3 median",
-    "Fresh <24h Twitch clips from high-react streamers (xQc, Kai Cenat, Jynxzi) drive cross-platform breakouts: GTA-004 (xQc) hit 995 TT/210 IG, LIVE-001 (Jynxzi) 907 TT/147 IG, GTA-045 (Kai) 1500 YT"
+    "Ultra-short 13-17s clips (median 150) underperform 18-22s clips (median 463) by 3x \u2014 the sweet spot is 18-22s for loop completion and algorithm retention",
+    "Manual uploads dominate: TikTok manual median 255 vs Zernio 1.0; YouTube all-manual recent median 3 but with breakout potential (GTA-050: 379 views); Instagram manual=Zernio median 129.5 but zero shares",
+    "Top winners (GTA-001, GTA-035, GTA-004) share irony/curiosity-gap hooks under 7 words, feature high-expressivity streamers (xQc, Penta, OhnePixel), and are fresh <24h Twitch clips \u2014 not stale reruns"
   ],
   "avoid_patterns": [
-    "Zernio-automated TikTok posts: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck \u2014 total algorithmic throttle requiring 48h cooldown",
-    "Generic milestone/hashtag hooks (#milestone, #music #gta6 #gaming): LIVE-006 (1 view), LIVE-005 (3 views) \u2014 zero narrative tension or curiosity gap",
-    "Stale >24h clips already ripped by larger channels: YT Shorts 8/10 recent stuck <20 views, median 3.0 \u2014 seed drought from non-exclusive content"
+    "Zernio automation on TikTok: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck \u2014 hard throttle confirmed; must enforce 48h cooldown and cap at 1-2 manual/day",
+    "Generic milestone/music hooks (LIVE-006: '#milestone' 1 view; LIVE-005: '#music #gta6...' 3 views) \u2014 zero narrative, zero curiosity, zero retention",
+    "EXP-R2-GAP/CLAIM variants with captions: GTA-056 (1 view), GTA-058 (1 view) \u2014 captions correlate with lower median (122 vs 310 no-captions) and kill scroll-stop on fast-paced chaos clips"
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific time/space anchor (e.g., '3 SECONDS ON THAT BRIDGE') \u2014 zero streamer names, zero hashtags, pure curiosity gap to stop scroll at 0.5s",
-  "daily_brief": "TikTok is fully throttled (15 straight zeros via Zernio) and YouTube Shorts starved of fresh seeds (8/10 stuck at 3 views). Immediate fix: enforce 48h TikTok cooldown, cap at 1 manual post/day from exclusive <24h xQc/Kai/Jynxzi clips at 13-17s with irony-gap hooks.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + character name in 5-6 words (e.g. 'XQC FAILS SIMPLE JUMP INSTANTLY') \u2014 zero hashtags, zero streamer handles, pure curiosity gap to trigger 0.5s stop and send-to-friend share",
+  "daily_brief": "TikTok is hard-throttled (15 straight <20 views, median 0) \u2014 pause Zernio, post 1-2 manual clips daily from fresh <24h Twitch breaks. YouTube Shorts seed drought (8/10 stuck <20) needs 18-22s curiosity-gap clips from top-tier reactors (xQc, Penta) uploaded within 6h of live moment.",
   "scorecard_snapshot": {
-    "total_clips_live": 60,
-    "median_clip_views": 287.5,
+    "total_clips_live": 61,
+    "median_clip_views": 286,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "ultra_short_12_17s_count": 14,
-      "ultra_short_12_17s_median": 355.5,
+      "ultra_short_12_17s_count": 15,
+      "ultra_short_12_17s_median": 150,
       "short_18_22s_count": 17,
       "short_18_22s_median": 463,
-      "short_12_22s_count": 31,
-      "short_12_22s_median": 463,
+      "short_12_22s_count": 32,
+      "short_12_22s_median": 449.0,
       "medium_23_35s_count": 28,
       "medium_23_35s_median": 276.0
     },
@@ -104,20 +104,14 @@
         ]
       },
       "instagram": {
-        "total_measured": 55,
+        "total_measured": 56,
         "recent_10_median": 122.5,
         "recent_10_stuck_under_20": 4,
-        "consecutive_tail_stuck": 1,
+        "consecutive_tail_stuck": 0,
         "breakout_500plus_count": 0,
         "manual_median": 129.5,
-        "zernio_median": 129,
+        "zernio_median": 129.5,
         "recent_5_samples": [
-          {
-            "id": "GTA-051",
-            "v": 201,
-            "m": "zernio",
-            "hook": "hasan losing it over gta vi"
-          },
           {
             "id": "GTA-052",
             "v": 0,
@@ -141,6 +135,12 @@
             "v": 1,
             "m": "zernio",
             "hook": "he did not survive that drop"
+          },
+          {
+            "id": "GTA-059",
+            "v": 147,
+            "m": "zernio",
+            "hook": "gta 6 just got wild"
           }
         ]
       },
