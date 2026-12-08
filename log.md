@@ -1046,6 +1046,24 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-060 — @fanum (Stream Clipper 17.2s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-08 22:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 17.23s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `GTA 6 CHAOS HIT INSTANTLY`
+- **YouTube Shorts Title:** `@fanum couldn't survive 5 seconds in GTA 6`
+- **Punchline:** `ZERO CHILL ON STREAM`
+- **Source URL & Created At:** `https://www.twitch.tv/fanum/clip/SassyAttractivePassionfruitTheRinger-yUUwNTkVHovvqe_f` (2026-12-08T14:57:39Z)
+- **Credit:** `@fanum (Twitch)`
+- **Proof Frame:** `proofs/GTA-060_proof.png`
+- **Send Test:** Send to your gaming friend: 'bro watch his face at the end'
+- **IG First Comment:** `Be honest, how would you have reacted right there?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*

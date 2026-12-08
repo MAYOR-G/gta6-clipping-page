@@ -1,62 +1,33 @@
 {
-  "generated_at_utc": "2026-12-05T01:06:59.229632+00:00",
-  "slot_label": "19:19 WAT (Backup 3)",
+  "generated_at_utc": "2026-12-08T20:59:42.917563+00:00",
+  "slot_label": "09:37 WAT (Primary)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-058",
-      "file": "GTA-058.mp4",
-      "streamer": "kaicenat",
+      "post_id": "GTA-060",
+      "file": "GTA-060.mp4",
+      "streamer": "fanum",
       "source_platform": "Twitch",
-      "duration_sec": 17.77,
-      "timestamp": "0.0s-15.0s",
+      "duration_sec": 17.23,
+      "timestamp": "5.5s-20.0s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
       ],
-      "stranger_score": 8,
-      "virality_score": 8,
+      "stranger_score": 7,
+      "virality_score": 7,
       "has_captions": true,
       "whisper_backend": "groq",
-      "hook": "JASON JUST FELL FROM HELI",
-      "yt_title": "Jason fell from the helicopter instantly",
+      "hook": "GTA 6 CHAOS HIT INSTANTLY",
+      "yt_title": "@fanum couldn't survive 5 seconds in GTA 6",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-06 01:30 WAT",
-      "telegram_delivered": true,
-      "zernio_platforms": [
-        "instagram"
-      ]
-    },
-    {
-      "post_id": "GTA-059",
-      "file": "GTA-059.mp4",
-      "streamer": "darkviperau",
-      "source_platform": "Twitch",
-      "duration_sec": 14.73,
-      "timestamp": "38.5s-50.5s",
-      "signals": [
-        "twitch_clip_views",
-        "audio_peak"
-      ],
-      "stranger_score": 8,
-      "virality_score": 8,
-      "has_captions": true,
-      "whisper_backend": "groq",
-      "hook": "WHY DO YOU HAVE A TIGER",
-      "yt_title": "GTA 6 player finds a tiger in the back",
-      "campaign_check": {
-        "passed": true,
-        "campaign_id": null,
-        "checks": [],
-        "auto_fixes": []
-      },
-      "slot": "2026-12-07 01:30 WAT",
+      "slot": "2026-12-08 22:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
         "instagram"
