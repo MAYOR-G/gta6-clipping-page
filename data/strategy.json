@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-07T22:07:45.964743+00:00",
+  "updated_at_utc": "2026-12-08T00:37:10.113318+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 15,
+  "recommended_target_sec": 19,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -10,12 +10,12 @@
   },
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
-    "ohnepixel",
-    "xqc",
     "penta",
-    "jynxzi",
     "darkviperau",
-    "kaicenat"
+    "jynxzi",
+    "kaicenat",
+    "lacy",
+    "caseoh"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,9 +24,9 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "LUCIA DID NOT SIGN UP FOR THAT JUMP",
-    "THAT HELICOPTER JUST EXPLODED OUT OF NOWHERE",
-    "JASON PLEASE STOP BEFORE YOU BREAK THE GAME"
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "XQC GETTING WRECKED BY GTA 6 PHYSICS",
+    "LUCIA DID NOT SIGN UP FOR THIS"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
@@ -35,17 +35,17 @@
     "HE DID NOT SURVIVE THAT DROP"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips dominate with 150 median views vs 276 for 23-35s; top 3 winners (GTA-001, GTA-002, LIVE-001) all \u226418s with irony/curiosity-gap hooks",
-    "Fresh <24h Twitch rips from high-react streamers (ohnepixel, xqc, jynxzi) drive breakouts; GTA-001 (10.3K views) and GTA-004 (1.2K) were same-day clips from top 5 streamers",
-    "Manual posting beats Zernio 255:1 on TikTok; all 3 TikTok breakouts (GTA-001, GTA-002, GTA-004) were manual with streamer credit in caption"
+    "Ultra-short 13-17s clips (median 150) underperform 18-22s clips (median 463) \u2014 the 18-22s window is the current sweet spot for loop completion and algorithm push.",
+    "Manual uploads on YouTube (median 3) and TikTok (median 255) vastly outperform Zernio automation (TikTok median 1.0, IG median 129.5) \u2014 human curation of fresh <24h Twitch clips is non-negotiable.",
+    "Top winners (GTA-001, GTA-002, GTA-004, GTA-035) all use irony/curiosity-gap hooks under 7 words with NO streamer name in Frame 1 \u2014 'he lasted three seconds on that bridge' (10.3k views) beats 'kai just yeeted him into the water' (1 view)."
   ],
   "avoid_patterns": [
-    "Zernio automation on TikTok: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck \u2014 kill auto-post immediately",
-    "Generic milestone/music tags: LIVE-006 (#milestone, 1 view) and LIVE-005 (#music #gta6, 3 views) prove algorithmic suppression",
-    "EXP-R2 variants (GAP/CLAIM) with captions: 4 clips median 68 views vs EXP-R1 289; captions correlate with 310\u2192122 median drop"
+    "Zernio automation on TikTok: 15 consecutive posts stuck under 20 views (recent median 0.0) \u2014 immediate 48h cooldown required.",
+    "LIVE-SYNC clips over 30s with generic hooks (#milestone, #music hashtags): LIVE-006 (47s, 1 view), LIVE-005 (0s length, 3 views) \u2014 kill all non-gameplay LIVE-SYNC.",
+    "EXP-R2-GAP/CLAIM variants with captions: GTA-056 (15s, 1 view), GTA-058 (17s, 1 view) \u2014 captions + claim/gap hooks = algorithm suppression on IG/TikTok."
   ],
-  "hook_style_guidance": "Lead with visceral irony or curiosity gap in first 0.5s \u2014 name the streamer, state the impossible outcome, zero fluff, no hashtags in hook",
-  "daily_brief": "TikTok is fully throttled (15 straight zeros via Zernio) and YouTube Shorts seeding is broken (8/10 stuck <20). Immediate fix: pause all auto-posts, cap TikTok at 1 manual clip/day from fresh ohnepixel/xqc rips \u226415s, shift volume to Instagram Reels where median holds at 122.",
+  "hook_style_guidance": "Lead Frame 1 with ironic outcome + curiosity gap in 5-6 words (e.g. 'HE LASTED THREE SECONDS ON THAT BRIDGE') \u2014 zero streamer names, zero hashtags, zero captions on Frame 1.",
+  "daily_brief": "TikTok is in full throttle crisis (15 straight sub-20s, median 0) and YouTube Shorts seed drought (8/10 recent stuck). Immediate fix: pause Zernio entirely, cap TikTok at 1 manual upload/day from fresh <24h Twitch clips cut to 18-19s with irony-gap hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 61,
     "median_clip_views": 286,
