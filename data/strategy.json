@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-08T00:37:10.113318+00:00",
+  "updated_at_utc": "2026-12-08T02:19:17.812019+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 19,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "darkviperau",
+    "shotz",
+    "caseoh",
     "jynxzi",
-    "kaicenat",
-    "lacy",
-    "caseoh"
+    "berleezy",
+    "darkviperau"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -25,8 +25,8 @@
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
     "JASON PLEASE STOP THE CHAOS NOW",
-    "XQC GETTING WRECKED BY GTA 6 PHYSICS",
-    "LUCIA DID NOT SIGN UP FOR THIS"
+    "KAI CENET PARACHUTE MOMENT GOES WRONG",
+    "THAT HELICOPTER JUST EXPLODED INSTANTLY"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
@@ -35,17 +35,17 @@
     "HE DID NOT SURVIVE THAT DROP"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips (median 150) underperform 18-22s clips (median 463) \u2014 the 18-22s window is the current sweet spot for loop completion and algorithm push.",
-    "Manual uploads on YouTube (median 3) and TikTok (median 255) vastly outperform Zernio automation (TikTok median 1.0, IG median 129.5) \u2014 human curation of fresh <24h Twitch clips is non-negotiable.",
-    "Top winners (GTA-001, GTA-002, GTA-004, GTA-035) all use irony/curiosity-gap hooks under 7 words with NO streamer name in Frame 1 \u2014 'he lasted three seconds on that bridge' (10.3k views) beats 'kai just yeeted him into the water' (1 view)."
+    "Ultra-short 12-17s clips (median 150) and 18-22s clips (median 463) dominate; 13-17s sweet spot yields highest viral ceiling per GTA-001 (13.7s, 10.3k views) and GTA-002 (15.2s, 947 views).",
+    "Manual uploads on TikTok (median 255) crush Zernio (median 1); YouTube manual median is 3 but breakout GTA-050 hit 379 views with fresh <24h DarkViperAU clip.",
+    "Top streamers (penta, shotz, caseoh, jynxzi) deliver expressive, high-stakes reaction moments \u2014 not generic gameplay \u2014 driving 700-1700 median views."
   ],
   "avoid_patterns": [
-    "Zernio automation on TikTok: 15 consecutive posts stuck under 20 views (recent median 0.0) \u2014 immediate 48h cooldown required.",
-    "LIVE-SYNC clips over 30s with generic hooks (#milestone, #music hashtags): LIVE-006 (47s, 1 view), LIVE-005 (0s length, 3 views) \u2014 kill all non-gameplay LIVE-SYNC.",
-    "EXP-R2-GAP/CLAIM variants with captions: GTA-056 (15s, 1 view), GTA-058 (17s, 1 view) \u2014 captions + claim/gap hooks = algorithm suppression on IG/TikTok."
+    "Zernio-automated TikTok posts: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck \u2014 hard throttle active.",
+    "Long-form clips >35s: LIVE-006 (47.3s) got 1 view; medium 23-35s median only 276 vs 449 for 12-22s.",
+    "Generic hashtag/music hooks (#milestone, #music #gta6): LIVE-005/006 combined 4 views; zero curiosity gap, zero retention."
   ],
-  "hook_style_guidance": "Lead Frame 1 with ironic outcome + curiosity gap in 5-6 words (e.g. 'HE LASTED THREE SECONDS ON THAT BRIDGE') \u2014 zero streamer names, zero hashtags, zero captions on Frame 1.",
-  "daily_brief": "TikTok is in full throttle crisis (15 straight sub-20s, median 0) and YouTube Shorts seed drought (8/10 recent stuck). Immediate fix: pause Zernio entirely, cap TikTok at 1 manual upload/day from fresh <24h Twitch clips cut to 18-19s with irony-gap hooks.",
+  "hook_style_guidance": "Lead with visceral outcome + specific stake in first 0.5s (e.g., '3 SECONDS ON BRIDGE' not 'bridge moment'); cut all filler words, use present-tense irony to trigger share impulse.",
+  "daily_brief": "TikTok is hard-throttled (15 straight <20 views, median 0) and YouTube Shorts seed is droughted (8/10 recent <20). Pivot immediately to 1-2 manual TikTok posts/day using fresh <24h clips from penta/shotz at 13-17s with irony-gap hooks; pause all Zernio automation.",
   "scorecard_snapshot": {
     "total_clips_live": 61,
     "median_clip_views": 286,
