@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T06:09:32.142160+00:00",
+  "updated_at_utc": "2026-12-08T18:46:50.724756+00:00",
   "model_used": "deterministic-analytics",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
@@ -147,7 +147,7 @@
       },
       "youtube": {
         "total_measured": 53,
-        "recent_10_median": 3.0,
+        "recent_10_median": 3.5,
         "recent_10_stuck_under_20": 8,
         "consecutive_tail_stuck": 2,
         "breakout_500plus_count": 3,
@@ -174,7 +174,7 @@
           },
           {
             "id": "GTA-051",
-            "v": 3,
+            "v": 4,
             "m": "manual",
             "hook": "Hasan reacts to GTA VI truck moment"
           },
