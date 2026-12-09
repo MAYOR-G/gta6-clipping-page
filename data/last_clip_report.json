@@ -1,33 +1,33 @@
 {
-  "generated_at_utc": "2026-12-08T20:59:42.917563+00:00",
-  "slot_label": "09:37 WAT (Primary)",
+  "generated_at_utc": "2026-12-09T01:07:05.546865+00:00",
+  "slot_label": "15:43 WAT (Backup 2)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-060",
-      "file": "GTA-060.mp4",
-      "streamer": "fanum",
+      "post_id": "GTA-061",
+      "file": "GTA-061.mp4",
+      "streamer": "shroud",
       "source_platform": "Twitch",
-      "duration_sec": 17.23,
-      "timestamp": "5.5s-20.0s",
+      "duration_sec": 13.73,
+      "timestamp": "13.0s-24.0s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
       ],
       "stranger_score": 7,
-      "virality_score": 7,
+      "virality_score": 8,
       "has_captions": true,
       "whisper_backend": "groq",
-      "hook": "GTA 6 CHAOS HIT INSTANTLY",
-      "yt_title": "@fanum couldn't survive 5 seconds in GTA 6",
+      "hook": "THIS NPC IS FD",
+      "yt_title": "GTA 6 NPC meets instant karma",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-08 22:30 WAT",
+      "slot": "2026-12-09 10:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
         "instagram"

@@ -524,6 +524,28 @@
         }
       ],
       "updated_at_utc": "2026-12-08T22:40:16.285204+00:00"
+    },
+    "2026-12-09": {
+      "date_wat": "2026-12-09",
+      "status": "partial",
+      "clips_delivered": 1,
+      "target_clips": 2,
+      "post_ids": [
+        "GTA-061"
+      ],
+      "slot_used": "15:43 WAT (Backup 2)",
+      "attempts": [
+        {
+          "at_utc": "2026-12-09T01:07:05.547534+00:00",
+          "slot_label": "15:43 WAT (Backup 2)",
+          "status": "partial",
+          "added_posts": [
+            "GTA-061"
+          ],
+          "note": "Delivered 1 clip(s)"
+        }
+      ],
+      "updated_at_utc": "2026-12-09T01:07:05.547528+00:00"
     }
   }
 }

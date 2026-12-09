@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-08T22:29:10.682586+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-09T00:59:34.497490+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 19,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,42 +11,41 @@
   "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
+    "darkviperau",
     "jynxzi",
-    "berleezy",
-    "darkviperau"
+    "kaicenat",
+    "xqc",
+    "hasanabi"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
-    "IG_CEILING_OR_LOW_REACH: 4/10 recent IG Reels <20 views, median=122.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+    "IG_CEILING_OR_LOW_REACH: 4/10 recent IG Reels <20 views, median=127.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE THOUGHT HE MADE THE JUMP",
+    "THE GAME DID NOT LET HIM LIVE",
+    "WHY DID THE PHYSICS DO THAT",
+    "HE LOST IT OVER THIS DETAIL"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "#MILESTONE CELEBRATION CLIPS",
+    "#MUSIC #GTA6 HASHTAG DUMPS",
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (149.5 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "18-22s clips median 463 views vs 276 for 23-35s \u2014 tight fast-loop pacing wins across all platforms",
+    "EXP-R1+EXP-R3 (curiosity-gap + reaction) hit 947 median; EXP-R3 alone 708 \u2014 layered hooks outperform single-angle",
+    "Fresh <24h Twitch rips (GTA-035, GTA-045) beat stale clips; YouTube Shorts need exclusive first-dibs content to escape seed drought"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "TikTok Zernio auto-clips: 15 consecutive <20 views, median 1.0 \u2014 kill automated pipeline immediately",
+    "47s+ milestone/music filler (LIVE-006, LIVE-005): 1-3 views \u2014 no narrative hook, wrong duration for Shorts",
+    "EXP-R2-GAP/CLAIM with captions on IG: 1 view median \u2014 forced curiosity gaps + captions kill organic reach"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + curiosity gap in 5 words max; zero hashtags, zero streamer names, present-tense stakes.",
+  "daily_brief": "TikTok is fully throttled (15 straight zeros) and YouTube Shorts starved for fresh seeds; Instagram flatlines at 127 median with zero shares. Next drop: pause TikTok 48h, post 1-2 daily max; ship 18-19s EXP-R1+R3 clips from Penta/DarkViper fresh <24h Twitch rips to YouTube/IG only.",
   "scorecard_snapshot": {
     "total_clips_live": 62,
     "median_clip_views": 285.0,
@@ -106,12 +105,12 @@
       },
       "instagram": {
         "total_measured": 57,
-        "recent_10_median": 122.0,
+        "recent_10_median": 127.0,
         "recent_10_stuck_under_20": 4,
         "consecutive_tail_stuck": 0,
         "breakout_500plus_count": 0,
         "manual_median": 129.5,
-        "zernio_median": 129,
+        "zernio_median": 130,
         "recent_5_samples": [
           {
             "id": "GTA-056",
@@ -139,7 +138,7 @@
           },
           {
             "id": "GTA-060",
-            "v": 121,
+            "v": 131,
             "m": "zernio",
             "hook": "gta 6 did not let him breathe"
           }

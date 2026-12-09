@@ -1064,6 +1064,24 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-061 — @shroud (Stream Clipper 13.7s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-09 10:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 13.73s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `THIS NPC IS FD`
+- **YouTube Shorts Title:** `GTA 6 NPC meets instant karma`
+- **Punchline:** `INSTANT KARMA`
+- **Source URL & Created At:** `https://www.twitch.tv/shroud/clip/TalentedTubularCakeNinjaGrumpy-EtTQ2QgEyiW2KtSN` (2026-12-08T03:23:20Z)
+- **Credit:** `@shroud (Twitch)`
+- **Proof Frame:** `proofs/GTA-061_proof.png`
+- **Send Test:** Send to your friend who always gets wrecked by NPCs: bro this is literally you
+- **IG First Comment:** `What would you do if an NPC ruined your GTA 6 run?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*
