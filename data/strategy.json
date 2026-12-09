@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T11:42:03.642102+00:00",
+  "updated_at_utc": "2026-12-09T23:42:21.565168+00:00",
   "model_used": "deterministic-analytics",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
@@ -19,7 +19,7 @@
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
-    "IG_CEILING_OR_LOW_REACH: 3/10 recent IG Reels <20 views, median=133.5, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+    "IG_CEILING_OR_LOW_REACH: 3/10 recent IG Reels <20 views, median=134.5, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
@@ -106,12 +106,12 @@
       },
       "instagram": {
         "total_measured": 58,
-        "recent_10_median": 133.5,
+        "recent_10_median": 134.5,
         "recent_10_stuck_under_20": 3,
         "consecutive_tail_stuck": 0,
         "breakout_500plus_count": 0,
         "manual_median": 129.5,
-        "zernio_median": 131.0,
+        "zernio_median": 131.5,
         "recent_5_samples": [
           {
             "id": "GTA-057",
@@ -133,13 +133,13 @@
           },
           {
             "id": "GTA-060",
-            "v": 132,
+            "v": 134,
             "m": "zernio",
             "hook": "gta 6 did not let him breathe"
           },
           {
             "id": "GTA-061",
-            "v": 141,
+            "v": 142,
             "m": "zernio",
             "hook": "this physics is wild"
           }
