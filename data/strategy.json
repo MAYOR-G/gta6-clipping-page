@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-09T03:48:35.995003+00:00",
-  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "updated_at_utc": "2026-12-09T11:42:03.642102+00:00",
+  "model_used": "deterministic-analytics",
   "min_virality_score": 8,
-  "recommended_target_sec": 18,
+  "recommended_target_sec": 17,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
     "youtube": 2
   },
-  "active_experiment_arm": "EXP-R2-CLAIM",
+  "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
     "shotz",
@@ -19,45 +19,46 @@
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
-    "IG_CEILING_OR_LOW_REACH: 4/10 recent IG Reels <20 views, median=127.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+    "IG_CEILING_OR_LOW_REACH: 3/10 recent IG Reels <20 views, median=133.5, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CAR",
-    "KAI CENET PARACHUTE MOMENT GOES WRONG",
-    "XQC GETTING WRECKED IN GTA 6"
+    "HE PROMISED CHAT NO MORE CRASHING",
+    "LASTED 3 SECONDS ON THAT BRIDGE",
+    "GTA 6 COPS DID NOT LET THAT SLIDE",
+    "BRO THOUGHT HE ESCAPED THE COPS"
   ],
   "banned_hook_patterns": [
-    "#MILESTONE",
-    "#MUSIC #GTA6 #GAMING #FUNNYMOMENTS",
-    "KAI JUST YEETED HIM INTO THE WATER",
-    "HE DID NOT SURVIVE THAT DROP"
+    "STREAMER GTA 6 MOMENT",
+    "STREAMER TRUCK FLIPS OVER",
+    "STREAMER CHARACTER FALLS",
+    "XQC VAN CHAOS",
+    "PROFANITY IN OVERLAYS OR CAPTIONS"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (median 149.5) and 18-22s clips (median 463) dominate; 23-35s clips drop to 276 median \u2014 keep loops under 22s for algorithm velocity.",
-    "Manual curation beats automation: TikTok manual median 255 vs Zernio 1.0; YouTube manual median 3 vs no Zernio data \u2014 human selection is the only path to distribution.",
-    "Freshness is non-negotiable: top winners (GTA-001, GTA-035, GTA-045) are <24h from stream; recent flops (GTA-042, GTA-048) are stale >24h clips already clipped by bigger channels."
+    "Ultra-short 12-17s clips (149 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
+    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
+    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
   ],
   "avoid_patterns": [
-    "Zernio-automated TikTok posting: 15 consecutive <20-view posts, recent median 0.0, 10/10 recent stuck \u2014 enforce 48h cooldown, cap at 1-2 manual posts/day.",
-    "Generic hashtag/milestone hooks: LIVE-006 (#milestone, 47s, 1 view) and LIVE-005 (hashtag soup, 0s length, 3 views) \u2014 zero narrative, zero retention.",
-    "Stale >24h Twitch clips on YouTube Shorts: 8/10 recent YT Shorts stuck <20 views \u2014 algorithm suppresses re-uploaded content; only fresh <24h breakout clips with curiosity-gap titles."
+    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
+    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
+    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
   ],
-  "hook_style_guidance": "Lead with visceral outcome + character name in first 0.5s (e.g., 'XQC GETTING WRECKED' not 'xqc reacts to...'); cut all filler words \u2014 every syllable must raise stakes or curiosity.",
-  "daily_brief": "TikTok is in full throttle crisis (15 straight zeros) and YouTube Shorts are starved of fresh seeds; the #1 bottleneck is automated Zernio posting and stale clip recycling. Next drop: 1-2 manual TikToks, 3 fresh <24h YouTube Shorts at 18s with curiosity-gap hooks, zero hashtags.",
+  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
+  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
   "scorecard_snapshot": {
-    "total_clips_live": 62,
-    "median_clip_views": 285.0,
+    "total_clips_live": 63,
+    "median_clip_views": 284,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "ultra_short_12_17s_count": 16,
-      "ultra_short_12_17s_median": 149.5,
+      "ultra_short_12_17s_count": 17,
+      "ultra_short_12_17s_median": 149,
       "short_18_22s_count": 17,
       "short_18_22s_median": 463,
-      "short_12_22s_count": 33,
-      "short_12_22s_median": 435,
+      "short_12_22s_count": 34,
+      "short_12_22s_median": 418.0,
       "medium_23_35s_count": 28,
       "medium_23_35s_median": 276.0
     },
@@ -91,33 +92,27 @@
           },
           {
             "id": "GTA-052",
-            "v": 0,
+            "v": 1,
             "m": "zernio",
             "hook": "zerkaa hulk mission chaos"
           },
           {
             "id": "LIVE-006",
-            "v": 1,
+            "v": 2,
             "m": "manual",
             "hook": "#milestone"
           }
         ]
       },
       "instagram": {
-        "total_measured": 57,
-        "recent_10_median": 127.0,
-        "recent_10_stuck_under_20": 4,
+        "total_measured": 58,
+        "recent_10_median": 133.5,
+        "recent_10_stuck_under_20": 3,
         "consecutive_tail_stuck": 0,
         "breakout_500plus_count": 0,
         "manual_median": 129.5,
-        "zernio_median": 130,
+        "zernio_median": 131.0,
         "recent_5_samples": [
-          {
-            "id": "GTA-056",
-            "v": 1,
-            "m": "zernio",
-            "hook": "kai just yeeted him into the water"
-          },
           {
             "id": "GTA-057",
             "v": 123,
@@ -138,9 +133,15 @@
           },
           {
             "id": "GTA-060",
-            "v": 131,
+            "v": 132,
             "m": "zernio",
             "hook": "gta 6 did not let him breathe"
+          },
+          {
+            "id": "GTA-061",
+            "v": 141,
+            "m": "zernio",
+            "hook": "this physics is wild"
           }
         ]
       },
