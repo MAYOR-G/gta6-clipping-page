@@ -543,9 +543,16 @@
             "GTA-061"
           ],
           "note": "Delivered 1 clip(s)"
+        },
+        {
+          "at_utc": "2026-12-09T03:59:53.158909+00:00",
+          "slot_label": "19:19 WAT (Backup 3)",
+          "status": "partial",
+          "added_posts": [],
+          "note": "GTA-062 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-060).; GTA-062 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-060)."
         }
       ],
-      "updated_at_utc": "2026-12-09T01:07:05.547528+00:00"
+      "updated_at_utc": "2026-12-09T03:59:53.158897+00:00"
     }
   }
 }
