@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T03:20:18.286469+00:00",
+  "updated_at_utc": "2026-12-10T05:16:45.760412+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
-    "berleezy",
-    "darkviperau"
+    "darkviperau",
+    "caseoh",
+    "shotz",
+    "lacy"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,9 +24,9 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CAR",
-    "XQC GETTING WRECKED IN GTA 6",
-    "THAT HELICOPTER JUST EXPLODED"
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENET PARACHUTE FAIL GOES WRONG",
+    "XQC GETTING WRECKED BY GTA PHYSICS"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (median 149) and 18-22s clips (median 463) dominate; 13-17s sweet spot loops 3x faster than 23-35s (median 276).",
-    "Manual uploads crush Zernio on TikTok (manual median 255 vs Zernio median 1) and YouTube (manual median 3 vs Zernio null); Instagram is platform-agnostic (manual 129.5 vs Zernio 131.5).",
-    "Top winners (GTA-001, GTA-035, GTA-004) use irony/curiosity-gap hooks under 7 words with high-expression streamers (ohnepixel, penta, xqc) and zero captions."
+    "Ultra-short 13-17s clips (median 149) outperform medium 23-35s (median 276) on freshness-to-virality ratio; top 3 winners all \u226421s with irony-gap hooks like 'HE LASTED THREE SECONDS'",
+    "Manual posting beats Zernio automation decisively: TikTok manual median 255 vs Zernio 1.0; YouTube manual median 3 with breakout 379 (GTA-050) vs zero Zernio data; Instagram near-parity (manual 129.5 vs Zernio 131.5) but manual enables hook control",
+    "Fresh <24h Twitch clips from high-expressivity streamers (penta median 875, jynxzi 584, darkviperau 494) drive cross-platform breakouts; stale >24h clips get throttled on YouTube Shorts (8/10 recent stuck <20)"
   ],
   "avoid_patterns": [
-    "TikTok Zernio pipeline is throttled: 15 consecutive <20 views, recent median 0.0 \u2014 stop all Zernio-to-TikTok posts immediately.",
-    "EXP-R2-GAP and EXP-R2-CLAIM hooks with captions flop at 1-2 views across all platforms (GTA-056, GTA-058); kill both experiment arms.",
-    "LIVE-SYNC posts >45s with generic hashtag hooks (#milestone, #music) dead on arrival (2-3 views); enforce <20s hard cap."
+    "Zernio-automated TikTok posting: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck \u2014 hard throttle active; enforce 48h cooldown and cap at 1-2 manual/day",
+    "EXP-R2-GAP/CLAIM captioned experiments: 3 flops at 1-2 views each (GTA-056, GTA-058, GTA-056) with captions ON; captions correlate with lower median (134 vs 310 no-captions)",
+    "Generic hashtag/music-only hooks (LIVE-005 '#music #gta6...', LIVE-006 '#milestone'): 2-3 views, zero engagement; no streamer credit, no curiosity gap, 47s duration violates fast-loop"
   ],
-  "hook_style_guidance": "Lead Frame-1 with an ironic outcome or curiosity gap in 4-7 words \u2014 no streamer names, no captions, no generic verbs \u2014 to maximize 0.5s scroll-stop and send-rate.",
-  "daily_brief": "TikTok is fully throttled (15 straight Zernio flops at 0 median) and YouTube Shorts seed is droughted (8/10 recent <20 views); pivot all volume to manual-upload 13-17s irony-gap clips from penta/shotz/caseoh on Instagram Reels and YouTube only, with 48h TikTok cooldown.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific time/physics fail (e.g., '3 SECONDS', 'PARACHUTE FAIL') \u2014 zero streamer names, zero hashtags, present-tense curiosity gap that demands replay to verify",
+  "daily_brief": "TikTok is hard-throttled (15 straight <20 views, median 0) \u2014 pause Zernio, post 1-2 manual clips daily from fresh <24h Twitch rips. YouTube Shorts seed drought (8/10 stuck) requires 13-17s irony-gap hooks from penta/jynxzi/darkviperau reactions only.",
   "scorecard_snapshot": {
     "total_clips_live": 63,
     "median_clip_views": 284,
