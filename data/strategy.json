@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-10T01:35:31.683871+00:00",
+  "updated_at_utc": "2026-12-10T03:20:18.286469+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 18,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -24,9 +24,9 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CHAOS NOW",
+    "JASON PLEASE STOP THE CAR",
     "XQC GETTING WRECKED IN GTA 6",
-    "KAI CENET PARACHUTE MOMENT GOES WRONG"
+    "THAT HELICOPTER JUST EXPLODED"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "13-17s ultra-short clips (median 149) and 18-22s clips (median 463) dominate; 23-35s drops to 276 median \u2014 keep loops tight under 22s",
-    "Manual uploads on TikTok (median 255) crush Zernio (median 1); Instagram shows parity (manual 129.5 vs Zernio 131.5) \u2014 prioritize manual for TT, either for IG",
-    "Top winners (GTA-001, GTA-035, GTA-004) use irony/curiosity-gap hooks with specific streamer names and concrete outcomes \u2014 no generic 'moment' language"
+    "Ultra-short 12-17s clips (median 149) and 18-22s clips (median 463) dominate; 13-17s sweet spot loops 3x faster than 23-35s (median 276).",
+    "Manual uploads crush Zernio on TikTok (manual median 255 vs Zernio median 1) and YouTube (manual median 3 vs Zernio null); Instagram is platform-agnostic (manual 129.5 vs Zernio 131.5).",
+    "Top winners (GTA-001, GTA-035, GTA-004) use irony/curiosity-gap hooks under 7 words with high-expression streamers (ohnepixel, penta, xqc) and zero captions."
   ],
   "avoid_patterns": [
-    "TikTok throttle crisis: 15 consecutive <20-view posts, recent median 0.0 \u2014 enforce 48h cooldown, cap at 1-2 manual uploads/day",
-    "EXP-R2-GAP/CLAIM arms failing hard (median 123/142) with captions on \u2014 recent flops GTA-056/058 got 1 view each across all platforms",
-    "YouTube seed drought: 8/10 recent Shorts stuck <20 views \u2014 stop posting stale >24h Twitch clips already ripped by bigger channels"
+    "TikTok Zernio pipeline is throttled: 15 consecutive <20 views, recent median 0.0 \u2014 stop all Zernio-to-TikTok posts immediately.",
+    "EXP-R2-GAP and EXP-R2-CLAIM hooks with captions flop at 1-2 views across all platforms (GTA-056, GTA-058); kill both experiment arms.",
+    "LIVE-SYNC posts >45s with generic hashtag hooks (#milestone, #music) dead on arrival (2-3 views); enforce <20s hard cap."
   ],
-  "hook_style_guidance": "Lead with ironic outcome + specific streamer name in first 0.5s; pose implicit question ('why did he fail?') to trigger sends/shares \u2014 zero generic hype words",
-  "daily_brief": "TikTok is fully throttled (15 straight flops, median 0) and YouTube has seed drought (8/10 stuck); Instagram is only healthy channel at 134 median. Next drop: 1-2 manual TikTok uploads max after 48h cooldown, 18s irony hooks from penta/shotz fresh <24h clips, zero Zernio on TikTok.",
+  "hook_style_guidance": "Lead Frame-1 with an ironic outcome or curiosity gap in 4-7 words \u2014 no streamer names, no captions, no generic verbs \u2014 to maximize 0.5s scroll-stop and send-rate.",
+  "daily_brief": "TikTok is fully throttled (15 straight Zernio flops at 0 median) and YouTube Shorts seed is droughted (8/10 recent <20 views); pivot all volume to manual-upload 13-17s irony-gap clips from penta/shotz/caseoh on Instagram Reels and YouTube only, with 48h TikTok cooldown.",
   "scorecard_snapshot": {
     "total_clips_live": 63,
     "median_clip_views": 284,
