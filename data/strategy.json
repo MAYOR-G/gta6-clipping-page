@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-09T23:42:21.565168+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-10T01:35:31.683871+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 18,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -23,30 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "XQC GETTING WRECKED IN GTA 6",
+    "KAI CENET PARACHUTE MOMENT GOES WRONG"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP",
+    "LUCIA IS JUST BUILT DIFFERENT",
+    "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (149 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "13-17s ultra-short clips (median 149) and 18-22s clips (median 463) dominate; 23-35s drops to 276 median \u2014 keep loops tight under 22s",
+    "Manual uploads on TikTok (median 255) crush Zernio (median 1); Instagram shows parity (manual 129.5 vs Zernio 131.5) \u2014 prioritize manual for TT, either for IG",
+    "Top winners (GTA-001, GTA-035, GTA-004) use irony/curiosity-gap hooks with specific streamer names and concrete outcomes \u2014 no generic 'moment' language"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "TikTok throttle crisis: 15 consecutive <20-view posts, recent median 0.0 \u2014 enforce 48h cooldown, cap at 1-2 manual uploads/day",
+    "EXP-R2-GAP/CLAIM arms failing hard (median 123/142) with captions on \u2014 recent flops GTA-056/058 got 1 view each across all platforms",
+    "YouTube seed drought: 8/10 recent Shorts stuck <20 views \u2014 stop posting stale >24h Twitch clips already ripped by bigger channels"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Lead with ironic outcome + specific streamer name in first 0.5s; pose implicit question ('why did he fail?') to trigger sends/shares \u2014 zero generic hype words",
+  "daily_brief": "TikTok is fully throttled (15 straight flops, median 0) and YouTube has seed drought (8/10 stuck); Instagram is only healthy channel at 134 median. Next drop: 1-2 manual TikTok uploads max after 48h cooldown, 18s irony hooks from penta/shotz fresh <24h clips, zero Zernio on TikTok.",
   "scorecard_snapshot": {
     "total_clips_live": 63,
     "median_clip_views": 284,
