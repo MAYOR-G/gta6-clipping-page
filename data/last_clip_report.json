@@ -1,33 +1,34 @@
 {
-  "generated_at_utc": "2026-12-09T01:07:05.546865+00:00",
-  "slot_label": "15:43 WAT (Backup 2)",
+  "generated_at_utc": "2026-12-11T02:06:50.351520+00:00",
+  "slot_label": "09:37 WAT (Primary)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-061",
-      "file": "GTA-061.mp4",
-      "streamer": "shroud",
+      "post_id": "GTA-062",
+      "file": "GTA-062.mp4",
+      "streamer": "typicalgamer",
       "source_platform": "Twitch",
       "duration_sec": 13.73,
-      "timestamp": "13.0s-24.0s",
+      "timestamp": "10.7s-21.7s",
       "signals": [
         "twitch_clip_views",
+        "views:595",
         "audio_peak"
       ],
       "stranger_score": 7,
       "virality_score": 8,
       "has_captions": true,
       "whisper_backend": "groq",
-      "hook": "THIS NPC IS FD",
-      "yt_title": "GTA 6 NPC meets instant karma",
+      "hook": "HE CALLED HIMSELF THE SUPLEX GOD",
+      "yt_title": "TypicalGamer gets suplexed in GTA 6",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-09 10:30 WAT",
+      "slot": "2026-12-11 10:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
         "instagram"

@@ -1082,6 +1082,24 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-062 — @typicalgamer (Stream Clipper 13.7s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-11 10:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 13.73s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, views:595, audio_peak
+- **Hook (Frame 1):** `HE CALLED HIMSELF THE SUPLEX GOD`
+- **YouTube Shorts Title:** `TypicalGamer gets suplexed in GTA 6`
+- **Punchline:** `SUPLEX GOD`
+- **Source URL & Created At:** `https://www.twitch.tv/typicalgamer/clip/DeadHomelyCattleHumbleLife-kLn2jUvxmV1jxQQl` (2026-12-10T08:26:57Z)
+- **Credit:** `@typicalgamer (Twitch)`
+- **Proof Frame:** `proofs/GTA-062_proof.png`
+- **Send Test:** Send to your friend who thinks they are a wrestling pro: bro this is literally you
+- **IG First Comment:** `Have you ever tried to suplex someone in a video game?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*
