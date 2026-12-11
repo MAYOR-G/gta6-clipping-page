@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T01:59:29.800328+00:00",
+  "updated_at_utc": "2026-12-11T04:30:33.246658+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -11,9 +11,9 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "xqc",
-    "penta",
-    "jynxzi",
     "kaicenat",
+    "jynxzi",
+    "penta",
     "darkviperau",
     "ohnepixel"
   ],
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "XQC RAGES OVER GTA 6 PHYSICS",
-    "PENTA BEGS JASON TO STOP",
-    "KAI CENAT PARACHUTE FAIL INSTANT REGRET",
-    "OHNEPIXEL LASTS THREE SECONDS ON BRIDGE"
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "LUCIA DID NOT SIGN UP FOR THAT JUMP",
+    "THAT HELICOPTER JUST EXPLODED INSTANTLY",
+    "KAI CENET PARACHUTE MOMENT GOES WRONG"
   ],
   "banned_hook_patterns": [
-    "HE DID NOT SURVIVE THAT DROP",
     "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP",
     "LUCIA IS JUST BUILT DIFFERENT",
-    "#MILESTONE"
+    "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips dominate with 149 median views vs 276 for 23-35s; top winners GTA-001 (13.7s) and GTA-002 (15.2s) confirm sub-17s loops win",
-    "Streamer-name + specific failure hooks drive breakouts: 'xqc getting wrecked' (996 TT), 'penta jason please stop' (505 TT), 'ohnepixel lasted three seconds' (853 TT) \u2014 irony beats hype",
-    "Fresh <24h Twitch rips from expressive reactors (xQc, Kai, Penta) outperform stale clips; GTA-050 manual YT hit 379 views vs Zernio's 0-2 view flatline"
+    "Ultra-short 13-17s clips median 149 views vs 276 for 23-35s; top winner GTA-001 (10.2K views) was 13.7s with irony hook 'he lasted three seconds on that bridge'",
+    "Manual posting beats Zernio on TikTok: manual median 255 vs Zernio median 1.0; recent 5 TikTok Zernio clips all 0-2 views while manual LIVE-006 got 2 views",
+    "Fresh <24h Twitch clips from top reactors (xQc, Kai, Jynxzi) drive cross-platform breakouts; GTA-004 (xQc) hit 996 TT views, GTA-045 (Kai) 1.5K YT views"
   ],
   "avoid_patterns": [
-    "Zernio-auto clips on TikTok: 15 consecutive <20 views, recent median 0.0, manual median 255 vs Zernio 1.0 \u2014 kill automation on TT immediately",
-    "Generic physics/drop hooks without streamer context: GTA-058 'he did not survive that drop' (1 view), GTA-056 'kai just yeeted him' (1 view) \u2014 zero curiosity gap",
-    "Hashtag-only / milestone posts: LIVE-006 '#milestone' 2 views, LIVE-005 '#music #gta6' 3 views \u2014 algorithm treats as spam, zero retention"
+    "Zernio automation on TikTok: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck - hard throttle active",
+    "EXP-R2-GAP/CLAIM with captions: 3 flops at 1-2 views each (GTA-056, GTA-058, GTA-042), captions_known=true but zero distribution",
+    "Stale >24h clips on YouTube Shorts: 8/10 recent <20 views, median 3.5; YT_SEED_DROUGHT alert confirms bigger channels already ripped them"
   ],
-  "hook_style_guidance": "Lead Frame-1 with streamer name + specific ironic failure (\"XQC RAGES OVER GTA 6 PHYSICS\") \u2014 cut all generic physics/drop descriptions, zero hashtags in hook",
-  "daily_brief": "TikTok is fully throttled (15 straight <20 views, median 0) \u2014 enforce 48h cooldown and cap at 1-2 manual posts/day. Instagram median 134 but zero shares means send-rate is the bottleneck \u2014 add real question first-comments and Originality Ladder edits to every Reel.",
+  "hook_style_guidance": "Lead with ironic outcome + specific time/physics fail in first 0.5s; use 'DID NOT' or 'LASTED X SECONDS' framing to create curiosity gap that demands replay",
+  "daily_brief": "TikTok is hard-throttled (15 straight <20 views, median 0) and YouTube Shorts starved of fresh seeds (8/10 recent <20 views). Pause Zernio on TikTok, cap at 1-2 manual posts/day from <24h xQc/Kai/Jynxzi clips at 13-17s with irony hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 63,
     "median_clip_views": 284,

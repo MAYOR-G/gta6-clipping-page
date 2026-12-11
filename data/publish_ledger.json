@@ -2109,6 +2109,43 @@
       "scheduled_time_utc": "2026-12-11T09:30:00+00:00",
       "created_at_utc": "2026-12-11T02:04:27.694102+00:00",
       "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-063",
+      "platform": "instagram",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "361f57c54567a818c68c5a5e96d920ec332a083d576f3ca0f23cf1d788ac7b96",
+      "caption_first_line": "gta 6 chaos just hit different",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-12T00:30:00+00:00",
+      "created_at_utc": "2026-12-11T04:33:11.496622+00:00",
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b1b7d0929d4c44b55e08204"
+    },
+    {
+      "post_id": "GTA-063",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "361f57c54567a818c68c5a5e96d920ec332a083d576f3ca0f23cf1d788ac7b96",
+      "caption_first_line": "gta 6 chaos just hit different",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-12T00:30:00+00:00",
+      "created_at_utc": "2026-12-11T04:33:11.496622+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-063",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "361f57c54567a818c68c5a5e96d920ec332a083d576f3ca0f23cf1d788ac7b96",
+      "caption_first_line": "gta 6 chaos just hit different",
+      "youtube_title": "Lucia did not survive that jump",
+      "scheduled_time_utc": "2026-12-12T00:30:00+00:00",
+      "created_at_utc": "2026-12-11T04:33:11.496622+00:00",
+      "status": "queued_local"
     }
   ]
 }

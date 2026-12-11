@@ -1100,6 +1100,24 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-063 — @typicalgamer (Stream Clipper 13.7s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-12 01:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 13.73s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `LUCIA DID NOT SURVIVE THAT`
+- **YouTube Shorts Title:** `Lucia did not survive that jump`
+- **Punchline:** `INSTANT KARMA`
+- **Source URL & Created At:** `https://www.twitch.tv/typicalgamer/clip/AffluentSavorySoymilkThunBeast-_lF5HUa09DCZSvQa` (2026-12-10T10:10:25Z)
+- **Credit:** `@typicalgamer (Twitch)`
+- **Proof Frame:** `proofs/GTA-063_proof.png`
+- **Send Test:** Send to your friend who always dies first in GTA: bro this is literally you
+- **IG First Comment:** `Be honest, how fast are you rage-quitting after that?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*
