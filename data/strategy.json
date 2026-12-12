@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-11T15:24:03.276672+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-12T01:53:47.002637+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 19,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,54 +11,53 @@
   "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
+    "darkviperau",
     "jynxzi",
-    "berleezy",
-    "darkviperau"
+    "kaicenat",
+    "caseoh",
+    "shotz"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
-    "IG_CEILING_OR_LOW_REACH: 4/10 recent IG Reels <20 views, median=128.5, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+    "IG_CEILING_OR_LOW_REACH: 5/10 recent IG Reels <20 views, median=62.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENAT PARACHUTE MOMENT GOES WRONG",
+    "XQC GETTING WRECKED IN GTA 6"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "GTA 6 CHAOS JUST HIT DIFFERENT",
+    "HE CALLED HIMSELF THE SUPLEX GOD",
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (148.5 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "18-22s clips median 463 views vs 12-17s at 148; sweet spot is 18-22s for narrative payoff",
+    "Manual posts on TikTok (median 255) crush Zernio (median 1); human curation beats auto-clip 255x",
+    "Top 6 winners all EXP-R1 or EXP-R1+R3 with zero captions; raw gameplay + irony hook wins"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "EXP-R2-GAP arm: 5 clips, median 1 view, all captioned, all flopped \u2014 kill this test immediately",
+    "TikTok Zernio pipeline: 15 consecutive <20 views, recent median 0.0 \u2014 hard throttle active",
+    "Stale >24h Twitch clips on YouTube: 8/10 recent Shorts stuck <20 views, seed drought confirmed"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Lead with ironic outcome + specific character name in first 0.5s; cut all generic 'GTA 6' prefixes \u2014 curiosity gap must be visual, not verbal",
+  "daily_brief": "TikTok is hard-throttled (15 straight zeros via Zernio) and YouTube starves on stale clips; Instagram is only platform with pulse (median 62). Next drop: 1-2 manual TikToks max, 18-19s fresh <24h DarkViperAU/Penta clips with irony hooks, zero captions, cap YouTube at 3/day using breakout-only sourcing.",
   "scorecard_snapshot": {
-    "total_clips_live": 64,
-    "median_clip_views": 280.5,
+    "total_clips_live": 65,
+    "median_clip_views": 277,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "ultra_short_12_17s_count": 18,
-      "ultra_short_12_17s_median": 148.5,
+      "ultra_short_12_17s_count": 19,
+      "ultra_short_12_17s_median": 148,
       "short_18_22s_count": 17,
       "short_18_22s_median": 463,
-      "short_12_22s_count": 35,
-      "short_12_22s_median": 401,
+      "short_12_22s_count": 36,
+      "short_12_22s_median": 384.5,
       "medium_23_35s_count": 28,
       "medium_23_35s_median": 276.0
     },
@@ -105,20 +104,14 @@
         ]
       },
       "instagram": {
-        "total_measured": 59,
-        "recent_10_median": 128.5,
-        "recent_10_stuck_under_20": 4,
-        "consecutive_tail_stuck": 1,
+        "total_measured": 60,
+        "recent_10_median": 62.0,
+        "recent_10_stuck_under_20": 5,
+        "consecutive_tail_stuck": 2,
         "breakout_500plus_count": 0,
         "manual_median": 129.5,
-        "zernio_median": 130,
+        "zernio_median": 129.5,
         "recent_5_samples": [
-          {
-            "id": "GTA-058",
-            "v": 1,
-            "m": "zernio",
-            "hook": "he did not survive that drop"
-          },
           {
             "id": "GTA-059",
             "v": 149,
@@ -142,6 +135,12 @@
             "v": 1,
             "m": "zernio",
             "hook": "he called himself the suplex god"
+          },
+          {
+            "id": "GTA-063",
+            "v": 0,
+            "m": "zernio",
+            "hook": "gta 6 chaos just hit different"
           }
         ]
       },
