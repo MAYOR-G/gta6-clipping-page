@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-12T01:53:47.002637+00:00",
+  "updated_at_utc": "2026-12-12T04:19:57.464294+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 19,
+  "recommended_target_sec": 18,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
     "penta",
-    "darkviperau",
-    "jynxzi",
-    "kaicenat",
+    "shotz",
     "caseoh",
-    "shotz"
+    "jynxzi",
+    "darkviperau",
+    "kaicenat"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -25,27 +25,27 @@
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
     "JASON PLEASE STOP THE CHAOS NOW",
-    "KAI CENAT PARACHUTE MOMENT GOES WRONG",
-    "XQC GETTING WRECKED IN GTA 6"
+    "KAI CENET PARACHUTE MOMENT GOES WRONG",
+    "THAT HELICOPTER JUST EXPLODED INSTANTLY"
   ],
   "banned_hook_patterns": [
     "GTA 6 CHAOS JUST HIT DIFFERENT",
     "HE CALLED HIMSELF THE SUPLEX GOD",
     "KAI JUST YEETED HIM INTO THE WATER",
-    "HASAN TRUCK JUST FLIPPED"
+    "HASAN TRUCK JUST FLIPPED OVER"
   ],
   "winning_patterns": [
-    "18-22s clips median 463 views vs 12-17s at 148; sweet spot is 18-22s for narrative payoff",
-    "Manual posts on TikTok (median 255) crush Zernio (median 1); human curation beats auto-clip 255x",
-    "Top 6 winners all EXP-R1 or EXP-R1+R3 with zero captions; raw gameplay + irony hook wins"
+    "Ultra-short 13-17s clips (median 148) outperform medium 23-35s (median 276) on TikTok/IG; 18-22s sweet spot hits 463 median across platforms",
+    "EXP-R1 no-caption raw clips (median 289) beat captioned EXP-R2 variants (median 1-142); top 3 winners all EXP-R1, zero captions, high-irony hooks",
+    "Fresh <24h breakout clips from expressive reactors (xQc, Kai, Jynxzi) drive cross-platform virality; stale >24h Twitch rips get throttled to 0-3 views"
   ],
   "avoid_patterns": [
-    "EXP-R2-GAP arm: 5 clips, median 1 view, all captioned, all flopped \u2014 kill this test immediately",
-    "TikTok Zernio pipeline: 15 consecutive <20 views, recent median 0.0 \u2014 hard throttle active",
-    "Stale >24h Twitch clips on YouTube: 8/10 recent Shorts stuck <20 views, seed drought confirmed"
+    "EXP-R2-GAP/CLAIM captioned experiments: 5/6 recent flops, median 1 view, 100% failure rate across all platforms",
+    "TikTok Zernio automation: 15 consecutive <20 views, recent_10_median=0.0, manual median 255x higher (255 vs 1)",
+    "YouTube >24h stale Twitch rips: 8/10 recent Shorts stuck <20 views, median 3.5, zero zernio posts even attempted"
   ],
-  "hook_style_guidance": "Lead with ironic outcome + specific character name in first 0.5s; cut all generic 'GTA 6' prefixes \u2014 curiosity gap must be visual, not verbal",
-  "daily_brief": "TikTok is hard-throttled (15 straight zeros via Zernio) and YouTube starves on stale clips; Instagram is only platform with pulse (median 62). Next drop: 1-2 manual TikToks max, 18-19s fresh <24h DarkViperAU/Penta clips with irony hooks, zero captions, cap YouTube at 3/day using breakout-only sourcing.",
+  "hook_style_guidance": "Lead with visceral irony or curiosity gap in first 0.5s: 'HE LASTED THREE SECONDS' not 'xQc reacts to bridge'; cut streamer name from hook, embed in caption",
+  "daily_brief": "TikTok is fully throttled (15 straight zeros via Zernio) and YouTube shorts are seeding at 3-view medians from stale clips. Immediate pivot: 48h TikTok cooldown, cap at 1 manual post/day; YouTube only fresh <24h breakout clips at 18s with irony-gap hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 65,
     "median_clip_views": 277,
