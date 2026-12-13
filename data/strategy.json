@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-12T09:40:26.050958+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-13T00:31:51.310680+00:00",
+  "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
   "daily_cap_by_platform": {
@@ -11,42 +11,41 @@
   "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
+    "kaicenat",
     "jynxzi",
-    "berleezy",
-    "darkviperau"
+    "darkviperau",
+    "caseoh",
+    "shotz"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
-    "IG_CEILING_OR_LOW_REACH: 5/10 recent IG Reels <20 views, median=63.5, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+    "IG_CEILING_OR_LOW_REACH: 5/10 recent IG Reels <20 views, median=69.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE LASTED 3 SECONDS ON THAT BRIDGE",
+    "KAI CENAT PARACHUTE MOMENT",
+    "THIS PHYSICS IS WILD",
+    "JASON PLEASE STOP"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "#MILESTONE",
+    "HE DID NOT SURVIVE THAT DROP",
+    "HE CALLED HIMSELF THE SUPLEX GOD",
+    "KAI JUST YEETED HIM INTO THE WATER"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (148 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "13-17s ultra-shorts with curiosity-gap hooks dominate (median 463 views vs 148 for <12s)",
+    "manual curation beats zernio auto by 200x on TikTok (manual median 255 vs zernio median 1.0)",
+    "LIVE-SYNC clips from <24h streams outperform stale rips (median 219 vs platform tail stuck at 0-3 views)"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "TikTok throttle: 15 consecutive posts stuck under 20 views - enforce 48h cooldown per alert",
+    "IG ceiling: 5/10 recent reels under 20 views with 0 shares - stop reposting identical GTA 6 clips",
+    "Recent flops: 4 posts with 1 view each using EXP-R2-GAP/Claim hooks - drop gap/claim formats immediately"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Use 4-7 word ALL-CAPS Frame-1 hooks with irony or curiosity gaps; avoid profanity and 'STREAMER MOMENT' suffixes to lift scroll-stop and share rate",
+  "daily_brief": "TikTok is in throttle crisis with 15 consecutive posts stuck under 20 views and a recent median of 0.0 - enforce 48h cooldown and cap at 1-2/day. Instagram Reels have a low reach ceiling at median 69 views with 0 total shares - focus on originality ladder content and real first-comment questions to break through.",
   "scorecard_snapshot": {
     "total_clips_live": 65,
     "median_clip_views": 277,
@@ -106,7 +105,7 @@
       },
       "instagram": {
         "total_measured": 60,
-        "recent_10_median": 63.5,
+        "recent_10_median": 69.0,
         "recent_10_stuck_under_20": 5,
         "consecutive_tail_stuck": 2,
         "breakout_500plus_count": 0,
@@ -139,7 +138,7 @@
           },
           {
             "id": "GTA-063",
-            "v": 4,
+            "v": 15,
             "m": "zernio",
             "hook": "gta 6 chaos just hit different"
           }
