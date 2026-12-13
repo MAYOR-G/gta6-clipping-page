@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T07:36:40.295224+00:00",
+  "updated_at_utc": "2026-12-13T21:56:44.159098+00:00",
   "model_used": "deterministic-analytics",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
@@ -36,7 +36,7 @@
     "PROFANITY IN OVERLAYS OR CAPTIONS"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (148 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
+    "Ultra-short 12-17s clips (146.5 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
     "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
     "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
   ],
@@ -48,17 +48,17 @@
   "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
   "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
   "scorecard_snapshot": {
-    "total_clips_live": 65,
-    "median_clip_views": 277,
+    "total_clips_live": 66,
+    "median_clip_views": 276.0,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "ultra_short_12_17s_count": 19,
-      "ultra_short_12_17s_median": 148,
+      "ultra_short_12_17s_count": 20,
+      "ultra_short_12_17s_median": 146.5,
       "short_18_22s_count": 17,
       "short_18_22s_median": 463,
-      "short_12_22s_count": 36,
-      "short_12_22s_median": 384.5,
+      "short_12_22s_count": 37,
+      "short_12_22s_median": 368,
       "medium_23_35s_count": 28,
       "medium_23_35s_median": 276.0
     },
@@ -105,20 +105,14 @@
         ]
       },
       "instagram": {
-        "total_measured": 60,
+        "total_measured": 61,
         "recent_10_median": 69.0,
         "recent_10_stuck_under_20": 5,
-        "consecutive_tail_stuck": 2,
+        "consecutive_tail_stuck": 0,
         "breakout_500plus_count": 0,
         "manual_median": 129.5,
-        "zernio_median": 129.5,
+        "zernio_median": 130,
         "recent_5_samples": [
-          {
-            "id": "GTA-059",
-            "v": 149,
-            "m": "zernio",
-            "hook": "gta 6 just got wild"
-          },
           {
             "id": "GTA-060",
             "v": 134,
@@ -142,6 +136,12 @@
             "v": 15,
             "m": "zernio",
             "hook": "gta 6 chaos just hit different"
+          },
+          {
+            "id": "GTA-064",
+            "v": 145,
+            "m": "zernio",
+            "hook": "gta 6 just pulled a fast one"
           }
         ]
       },
