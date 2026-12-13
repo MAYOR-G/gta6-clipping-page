@@ -1,7 +1,7 @@
 # Stream Clipper Report
 
-Generated: 2026-12-11T04:33:22.536605+00:00
+Generated: 2026-12-13T03:17:52.962823+00:00
 
 | Clip | Length | Timestamp / Source | Signals | Stranger Score | Captions | Hook Title | YouTube Title | Campaign Rules |
 | :--- | :---: | :--- | :--- | :---: | :---: | :--- | :--- | :---: |
-| `GTA-063` | 13.7s | `26.6s-37.6s` | twitch_clip_views, audio_peak | 7/10 | Yes | LUCIA DID NOT SURVIVE THAT | Lucia did not survive that jump | PASS |
+| `GTA-064` | 12.0s | `42.4s-53.4s` | twitch_clip_views, audio_peak | 7/10 | Yes | THAT SCARED THE HELL OUT | GTA 6 Easter egg twist caught streamer off guard | PASS |

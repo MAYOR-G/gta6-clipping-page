@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-11T04:33:22.536313+00:00",
+  "generated_at_utc": "2026-12-13T03:17:52.962505+00:00",
   "slot_label": "12:17 WAT (Backup 1)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-063",
-      "file": "GTA-063.mp4",
-      "streamer": "typicalgamer",
+      "post_id": "GTA-064",
+      "file": "GTA-064.mp4",
+      "streamer": "darkviperau",
       "source_platform": "Twitch",
-      "duration_sec": 13.73,
-      "timestamp": "26.6s-37.6s",
+      "duration_sec": 12.0,
+      "timestamp": "42.4s-53.4s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
@@ -19,15 +19,15 @@
       "virality_score": 8,
       "has_captions": true,
       "whisper_backend": "groq",
-      "hook": "LUCIA DID NOT SURVIVE THAT",
-      "yt_title": "Lucia did not survive that jump",
+      "hook": "THAT SCARED THE HELL OUT",
+      "yt_title": "GTA 6 Easter egg twist caught streamer off guard",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-12 01:30 WAT",
+      "slot": "2026-12-13 10:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
         "instagram"

@@ -2146,6 +2146,43 @@
       "scheduled_time_utc": "2026-12-12T00:30:00+00:00",
       "created_at_utc": "2026-12-11T04:33:11.496622+00:00",
       "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-064",
+      "platform": "instagram",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "7bfde36324ae5d708adb4f117f125f28acea30835716a8049df3de92f1e36d63",
+      "caption_first_line": "gta 6 just pulled a fast one",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-13T09:30:00+00:00",
+      "created_at_utc": "2026-12-13T03:06:35.603500+00:00",
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b1e0bbd182a6e24c789ce03"
+    },
+    {
+      "post_id": "GTA-064",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "7bfde36324ae5d708adb4f117f125f28acea30835716a8049df3de92f1e36d63",
+      "caption_first_line": "gta 6 just pulled a fast one",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-13T09:30:00+00:00",
+      "created_at_utc": "2026-12-13T03:06:35.603500+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-064",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "7bfde36324ae5d708adb4f117f125f28acea30835716a8049df3de92f1e36d63",
+      "caption_first_line": "gta 6 just pulled a fast one",
+      "youtube_title": "GTA 6 Easter egg twist caught streamer off guard",
+      "scheduled_time_utc": "2026-12-13T09:30:00+00:00",
+      "created_at_utc": "2026-12-13T03:06:35.603500+00:00",
+      "status": "queued_local"
     }
   ]
 }

@@ -1118,6 +1118,24 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-064 — @darkviperau (Stream Clipper 12.0s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-13 10:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 12.00s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `THAT SCARED THE HELL OUT`
+- **YouTube Shorts Title:** `GTA 6 Easter egg twist caught streamer off guard`
+- **Punchline:** `WHAT A TWIST`
+- **Source URL & Created At:** `https://www.twitch.tv/darkviperau/clip/SullenCrypticWoodcockAsianGlow-lM8zIw5sHcErDRmq` (2026-12-12T06:16:16Z)
+- **Credit:** `@darkviperau (Twitch)`
+- **Proof Frame:** `proofs/GTA-064_proof.png`
+- **Send Test:** Send to your friend who loves GTA 6 secrets: bro this twist is insane
+- **IG First Comment:** `Be honest, did you see that twist coming?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*
