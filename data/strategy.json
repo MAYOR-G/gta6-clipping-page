@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-13T21:56:44.159098+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-14T00:08:50.380954+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
-    "berleezy",
-    "darkviperau"
+    "xqc",
+    "darkviperau",
+    "kaicenat",
+    "caseoh"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,30 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "JASON PLEASE STOP THE CHAOS",
+    "XQC GETTING WRECKED BY PHYSICS",
+    "HELICOPTER JUST EXPLODED OUT OF NOWHERE"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP",
+    "HE CALLED HIMSELF THE SUPLEX GOD",
+    "LUCIA IS JUST BUILT DIFFERENT"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (146.5 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "Ultra-short 13-17s clips (median 146.5) outperform medium 23-35s (median 276) on efficiency; top 3 winners GTA-001 (13.7s), GTA-002 (15.2s), LIVE-001 (18s) all under 19s",
+    "Irony/curiosity-gap hooks with specific micro-moments win: 'he lasted three seconds on that bridge' (10.2k), 'jason please stop' (1.7k), 'xqc getting wrecked in gta 6' (1.2k) \u2014 zero generic 'reacts' or 'moment' language",
+    "Fresh <24h Twitch rips from high-expression streamers (penta, jynxzi, xqc) dominate; stale clips already ripped by bigger channels flatline (YT alert: 8/10 recent <20 views)"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "EXP-R2-GAP/CLAIM experiment arms are catastrophic: 9 clips, median 15-143 views, 6 recent flops at 1-2 views \u2014 kill immediately",
+    "TikTok throttle crisis: 15 consecutive <20 views, recent median 0.0, zernio median 1.0 vs manual 255 \u2014 enforce 48h cooldown, cap 1-2/day, manual-only",
+    "YouTube seed drought: 8/10 recent Shorts stuck <20 views, manual median only 3 \u2014 stop posting >24h stale Twitch clips, use fresh breakout clips 13-17s with curiosity-gap titles"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Lead Frame-1 with ironic micro-outcome + character name in 4-7 words; zero setup, zero 'reacts/moment', force curiosity gap that demands replay to resolve",
+  "daily_brief": "TikTok is fully throttled (15 straight flops, median 0) and YouTube shorts are seeding dead (8/10 <20 views) \u2014 only Instagram shows baseline pulse (median 69). Immediate pivot: 48h TikTok cooldown, cap 1-2 manual posts/day; YT only fresh <24h breakout clips at 13-17s with irony hooks; kill EXP-R2 arms entirely.",
   "scorecard_snapshot": {
     "total_clips_live": 66,
     "median_clip_views": 276.0,
