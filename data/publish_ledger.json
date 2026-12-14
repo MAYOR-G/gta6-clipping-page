@@ -2183,6 +2183,43 @@
       "scheduled_time_utc": "2026-12-13T09:30:00+00:00",
       "created_at_utc": "2026-12-13T03:06:35.603500+00:00",
       "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-065",
+      "platform": "instagram",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "b1402b6ff9fc5dfabc85d945812f8737bcef04d8994afa59088b02d28db33213",
+      "caption_first_line": "he did not survive that drop",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-14T09:30:00+00:00",
+      "created_at_utc": "2026-12-14T02:36:39.924410+00:00",
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b1f5639b4b3be0085483041"
+    },
+    {
+      "post_id": "GTA-065",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "b1402b6ff9fc5dfabc85d945812f8737bcef04d8994afa59088b02d28db33213",
+      "caption_first_line": "he did not survive that drop",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-14T09:30:00+00:00",
+      "created_at_utc": "2026-12-14T02:36:39.924410+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-065",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "b1402b6ff9fc5dfabc85d945812f8737bcef04d8994afa59088b02d28db33213",
+      "caption_first_line": "he did not survive that drop",
+      "youtube_title": "Darkviper falls off GTA 6 rooftop instantly",
+      "scheduled_time_utc": "2026-12-14T09:30:00+00:00",
+      "created_at_utc": "2026-12-14T02:36:39.924410+00:00",
+      "status": "queued_local"
     }
   ]
 }

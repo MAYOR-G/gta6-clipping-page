@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T00:08:50.380954+00:00",
+  "updated_at_utc": "2026-12-14T02:34:05.520670+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -12,10 +12,10 @@
   "priority_streamers": [
     "penta",
     "jynxzi",
-    "xqc",
     "darkviperau",
     "kaicenat",
-    "caseoh"
+    "xqc",
+    "hasanabi"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,9 +24,9 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CHAOS",
-    "XQC GETTING WRECKED BY PHYSICS",
-    "HELICOPTER JUST EXPLODED OUT OF NOWHERE"
+    "JASON PLEASE STOP WHAT ARE YOU DOING",
+    "XQC GETTING WRECKED IN GTA 6 LIVE",
+    "THAT HELICOPTER JUST EXPLODED OUT OF NOWHERE"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "LUCIA IS JUST BUILT DIFFERENT"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips (median 146.5) outperform medium 23-35s (median 276) on efficiency; top 3 winners GTA-001 (13.7s), GTA-002 (15.2s), LIVE-001 (18s) all under 19s",
-    "Irony/curiosity-gap hooks with specific micro-moments win: 'he lasted three seconds on that bridge' (10.2k), 'jason please stop' (1.7k), 'xqc getting wrecked in gta 6' (1.2k) \u2014 zero generic 'reacts' or 'moment' language",
-    "Fresh <24h Twitch rips from high-expression streamers (penta, jynxzi, xqc) dominate; stale clips already ripped by bigger channels flatline (YT alert: 8/10 recent <20 views)"
+    "Ultra-short 13-17s clips (median 146.5) outperform medium 23-35s (median 276) on efficiency; top 3 winners GTA-001 (13.7s), GTA-002 (15.2s), LIVE-001 (18s) all sub-19s",
+    "Irony/curiosity-gap hooks with specific streamer names drive cross-platform breakouts: GTA-001 'he lasted three seconds on that bridge' (10.2k views), GTA-004 'xqc getting wrecked in gta 6' (1.2k TT/IG), GTA-035 'jason please stop' (1.7k)",
+    "Fresh <24h Twitch clips from high-react streamers (penta, jynxzi, darkviperau) beat stale rips; EXP-R1 arm (49 clips, median 289) consistently outperforms EXP-R2 variants (median 15-143)"
   ],
   "avoid_patterns": [
-    "EXP-R2-GAP/CLAIM experiment arms are catastrophic: 9 clips, median 15-143 views, 6 recent flops at 1-2 views \u2014 kill immediately",
-    "TikTok throttle crisis: 15 consecutive <20 views, recent median 0.0, zernio median 1.0 vs manual 255 \u2014 enforce 48h cooldown, cap 1-2/day, manual-only",
-    "YouTube seed drought: 8/10 recent Shorts stuck <20 views, manual median only 3 \u2014 stop posting >24h stale Twitch clips, use fresh breakout clips 13-17s with curiosity-gap titles"
+    "TikTok throttle crisis: 15 consecutive <20-view posts, recent median 0.0, zernio median 1.0 vs manual 255 \u2014 enforce 48h cooldown, cap at 1-2/day, pause zernio entirely",
+    "EXP-R2-GAP/CLAIM experiments failing: 5 flops at 1-2 views each (GTA-056, 058, 062) with captions enabled; captions correlate with lower median (128.5 vs 310 no-captions)",
+    "YouTube seed drought: 8/10 recent Shorts stuck <20 views, median 3.5; avoid >24h Twitch clips already ripped by bigger channels (GTA-049, 051 at 3-4 views)"
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic micro-outcome + character name in 4-7 words; zero setup, zero 'reacts/moment', force curiosity gap that demands replay to resolve",
-  "daily_brief": "TikTok is fully throttled (15 straight flops, median 0) and YouTube shorts are seeding dead (8/10 <20 views) \u2014 only Instagram shows baseline pulse (median 69). Immediate pivot: 48h TikTok cooldown, cap 1-2 manual posts/day; YT only fresh <24h breakout clips at 13-17s with irony hooks; kill EXP-R2 arms entirely.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific streamer name in 5-7 words; zero filler, zero profanity, curiosity gap must resolve visually within 1.5s",
+  "daily_brief": "TikTok is fully throttled (15 straight zeros, zernio dead) and YouTube Shorts are seeding at 3-view medians; Instagram is the only viable platform at 69 median but shares are zero. Next drop: pause TikTok 48h, post 1 fresh <24h penta/jynxzi clip at 15s to Instagram Reels and YouTube Shorts only with irony-gap hook, no captions.",
   "scorecard_snapshot": {
     "total_clips_live": 66,
     "median_clip_views": 276.0,

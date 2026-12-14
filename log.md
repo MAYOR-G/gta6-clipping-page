@@ -1136,6 +1136,24 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-065 — @darkviperau (Stream Clipper 13.3s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-14 10:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 13.27s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `DARKVIPER FALLS OFF ROOFTOP`
+- **YouTube Shorts Title:** `Darkviper falls off GTA 6 rooftop instantly`
+- **Punchline:** `INSTANT WASTED`
+- **Source URL & Created At:** `https://www.twitch.tv/darkviperau/clip/SpineyDifferentNewtBrainSlug-OiulXZSrSZ3fG7oa` (2026-12-14T00:02:46Z)
+- **Credit:** `@darkviperau (Twitch)`
+- **Proof Frame:** `proofs/GTA-065_proof.png`
+- **Send Test:** Send to your friend who always falls off buildings: bro this is literally you
+- **IG First Comment:** `Be honest, how many times have you fallen off a building in GTA 6?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*

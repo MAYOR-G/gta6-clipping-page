@@ -723,11 +723,13 @@
     },
     "2026-12-14": {
       "date_wat": "2026-12-14",
-      "status": "failed",
-      "clips_delivered": 0,
+      "status": "partial",
+      "clips_delivered": 1,
       "target_clips": 2,
-      "post_ids": [],
-      "slot_used": null,
+      "post_ids": [
+        "GTA-065"
+      ],
+      "slot_used": "12:17 WAT (Backup 1)",
       "attempts": [
         {
           "at_utc": "2026-12-14T00:12:42.096545+00:00",
@@ -735,9 +737,18 @@
           "status": "failed",
           "added_posts": [],
           "note": "Delivered 0 clip(s)"
+        },
+        {
+          "at_utc": "2026-12-14T02:45:09.518587+00:00",
+          "slot_label": "12:17 WAT (Backup 1)",
+          "status": "partial",
+          "added_posts": [
+            "GTA-065"
+          ],
+          "note": "GTA-066 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-060).; GTA-066 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-060)."
         }
       ],
-      "updated_at_utc": "2026-12-14T00:12:42.096528+00:00"
+      "updated_at_utc": "2026-12-14T02:45:09.518582+00:00"
     }
   }
 }

@@ -1,33 +1,33 @@
 {
-  "generated_at_utc": "2026-12-13T03:17:52.962505+00:00",
+  "generated_at_utc": "2026-12-14T02:45:09.518186+00:00",
   "slot_label": "12:17 WAT (Backup 1)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-064",
-      "file": "GTA-064.mp4",
+      "post_id": "GTA-065",
+      "file": "GTA-065.mp4",
       "streamer": "darkviperau",
       "source_platform": "Twitch",
-      "duration_sec": 12.0,
-      "timestamp": "42.4s-53.4s",
+      "duration_sec": 13.27,
+      "timestamp": "40.7s-52.7s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
       ],
       "stranger_score": 7,
-      "virality_score": 8,
+      "virality_score": 7,
       "has_captions": true,
       "whisper_backend": "groq",
-      "hook": "THAT SCARED THE HELL OUT",
-      "yt_title": "GTA 6 Easter egg twist caught streamer off guard",
+      "hook": "DARKVIPER FALLS OFF ROOFTOP",
+      "yt_title": "Darkviper falls off GTA 6 rooftop instantly",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-13 10:30 WAT",
+      "slot": "2026-12-14 10:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
         "instagram"
