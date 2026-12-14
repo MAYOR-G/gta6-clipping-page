@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T05:20:40.847894+00:00",
+  "updated_at_utc": "2026-12-14T08:00:16.946338+00:00",
   "model_used": "deterministic-analytics",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
@@ -15,11 +15,11 @@
     "caseoh",
     "jynxzi",
     "berleezy",
-    "xqc"
+    "darkviperau"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
-    "IG_CEILING_OR_LOW_REACH: 6/10 recent IG Reels <20 views, median=8.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
+    "IG_CEILING_OR_LOW_REACH: 5/10 recent IG Reels <20 views, median=69.0, total shares=0. Focus on Send-Test shareability, real question first-comments, and Originality Ladder.",
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
@@ -36,7 +36,7 @@
     "PROFANITY IN OVERLAYS OR CAPTIONS"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (112.0 median) beat 23-35s builds (156.5 median) by driving higher completion & looping.",
+    "Ultra-short 12-17s clips (146.5 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
     "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
     "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
   ],
@@ -49,18 +49,18 @@
   "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
   "scorecard_snapshot": {
     "total_clips_live": 66,
-    "median_clip_views": 156.5,
+    "median_clip_views": 276.0,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
       "ultra_short_12_17s_count": 20,
-      "ultra_short_12_17s_median": 112.0,
+      "ultra_short_12_17s_median": 146.5,
       "short_18_22s_count": 17,
-      "short_18_22s_median": 435,
+      "short_18_22s_median": 463,
       "short_12_22s_count": 37,
-      "short_12_22s_median": 169,
+      "short_12_22s_median": 368,
       "medium_23_35s_count": 28,
-      "medium_23_35s_median": 156.5
+      "medium_23_35s_median": 276.0
     },
     "platform_recent_health": {
       "tiktok": {
@@ -106,28 +106,28 @@
       },
       "instagram": {
         "total_measured": 61,
-        "recent_10_median": 8.0,
-        "recent_10_stuck_under_20": 6,
+        "recent_10_median": 69.0,
+        "recent_10_stuck_under_20": 5,
         "consecutive_tail_stuck": 0,
         "breakout_500plus_count": 0,
-        "manual_median": 1.0,
-        "zernio_median": 15,
+        "manual_median": 129.5,
+        "zernio_median": 130,
         "recent_5_samples": [
           {
             "id": "GTA-060",
-            "v": 106,
+            "v": 134,
             "m": "zernio",
             "hook": "gta 6 did not let him breathe"
           },
           {
             "id": "GTA-061",
-            "v": 0,
+            "v": 142,
             "m": "zernio",
             "hook": "this physics is wild"
           },
           {
             "id": "GTA-062",
-            "v": 0,
+            "v": 1,
             "m": "zernio",
             "hook": "he called himself the suplex god"
           },
