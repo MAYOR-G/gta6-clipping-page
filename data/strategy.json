@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-16T03:56:41.166719+00:00",
+  "updated_at_utc": "2026-12-16T05:06:06.497046+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 15,
+  "recommended_target_sec": 18,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -10,12 +10,12 @@
   },
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
-    "ohnepixel",
-    "xqc",
-    "kaicenat",
-    "jynxzi",
     "penta",
-    "caseoh"
+    "shotz",
+    "caseoh",
+    "jynxzi",
+    "berleezy",
+    "lacy"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,28 +24,28 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "XQC GETTING WRECKED IN GTA 6",
-    "KAI CENET PARACHUTE MOMENT GOES WRONG",
-    "THAT HELICOPTER JUST EXPLODED ON HIM"
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENAT PARACHUTE MOMENT GOES WRONG",
+    "THAT HELICOPTER JUST EXPLODED INSTANTLY"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
     "HE DID NOT SURVIVE THAT DROP",
     "HE CALLED HIMSELF THE SUPLEX GOD",
-    "HASAN TRUCK JUST FLIPPED"
+    "LUCIA IS JUST BUILT DIFFERENT"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips (median 145 views) outperform medium 23-35s (median 276) on efficiency; top winners GTA-001 (13.7s) and GTA-002 (15.2s) prove sub-17s loops maximize retention and algorithmic push.",
-    "Fresh <24h Twitch rips from top-tier reactors (ohnepixel, xQc, Kai Cenat) dominate breakouts; GTA-001 (9,261 YT views) and GTA-004 (996 TT views) used exclusive first-reaction footage before bigger channels clipped it.",
-    "Irony-gap hooks framing streamer failure ('lasted three seconds', 'getting wrecked') drive 10x median views vs generic hype; zero-profanity curiosity gaps in top 6 winners correlate with cross-platform share velocity."
+    "Ultra-short 12-17s clips (median 145) and 18-22s clips (median 463) both outperform medium 23-35s (median 276); the 18-22s sweet spot delivers 3.2x the median of ultra-short.",
+    "EXP-R1 arm (49 clips, median 289) consistently beats experimental gap/claim arms (EXP-R2-GAP median 15, EXP-R2-CLAIM median 142); stick to proven reaction-first format.",
+    "Fresh <24h Twitch clips from top-tier reactors (ohnepixel, xQc, Kai Cenat) drive breakouts: GTA-001 (10.2k views, 13.7s), GTA-004 (1.2k, 20s), GTA-045 (1.6k, 23s) all used same-day source."
   ],
   "avoid_patterns": [
-    "EXP-R2-GAP/CLAIM experiment arms (median 15/142 views) with captioned, derivative Kai Cenat/TypicalGamer clips are throttling TikTok (15 consecutive <20 views, recent median 0.0) and killing IG reach (4/10 recent <20).",
-    "Stale >24h Twitch clips already ripped by major channels (Hasan, Penta flops at 1-2 views) trigger YT Shorts seed drought (8/10 recent <20 views); algorithm suppresses non-original reuploads.",
-    "Long-form milestone/music posts (LIVE-006: 47s, 2 views) violate platform-native length norms; TikTok/Reels/Shorts algorithms bury >30s content without established retention history."
+    "TikTok throttle crisis: 15 consecutive posts <20 views, recent median 0.0, zernio_median 1.0 vs manual_median 255 \u2014 halt all Zernio auto-posts to TikTok, enforce 48h cooldown, cap at 1-2 manual posts/day.",
+    "EXP-R2-GAP and EXP-R2-CLAIM arms produce consistent flops: 5 recent flops (GTA-056, 058, 062, 042, 048) all from these arms, median views 1-2 across platforms; kill both experiment arms immediately.",
+    "YouTube Shorts seed drought: 8/10 recent <20 views, zernio_median null, manual_median 3; avoid stale >24h Twitch clips already clipped by bigger channels \u2014 only post fresh <24h breakout moments at 13-17s."
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific time/physics failure (e.g., '3-second bridge fail', 'parachute deploys upside-down') \u2014 zero hype adjectives, zero streamer name in first 3 words \u2014 to trigger curiosity-gap share impulse before scroll.",
-  "daily_brief": "TikTok is in full throttle crisis (15 straight sub-20 posts, median 0) and YouTube Shorts faces seed drought (80% recent flops); immediately pause all Zernio/EXP-R2 posts, enforce 48h TikTok cooldown, and drop 2 fresh <24h ohnepixel/xQc 15s irony-gap clips daily.",
+  "hook_style_guidance": "Lead Frame-1 with visceral outcome irony (\"LASTED 3 SECONDS\") or urgent character plea (\"JASON PLEASE STOP\") \u2014 zero setup, zero streamer name, pure curiosity gap that demands a rewatch to resolve.",
+  "daily_brief": "TikTok is fully throttled (15 straight <20 views, median 0) and YouTube Shorts are seeding at 3 median \u2014 only Instagram Reels show stable reach (median 128). The #1 bottleneck is TikTok/YouTube distribution collapse from stale auto-clips and dead experiment arms. Next drop: post 1 fresh <24h 18s manual clip to Instagram + YouTube only, zero TikTok, using EXP-R1 reaction format from penta/shotz/caseoh tier.",
   "scorecard_snapshot": {
     "total_clips_live": 67,
     "median_clip_views": 275,

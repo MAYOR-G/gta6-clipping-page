@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-14T02:45:09.518186+00:00",
+  "generated_at_utc": "2026-12-16T05:16:56.429239+00:00",
   "slot_label": "12:17 WAT (Backup 1)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-065",
-      "file": "GTA-065.mp4",
-      "streamer": "darkviperau",
+      "post_id": "GTA-066",
+      "file": "GTA-066.mp4",
+      "streamer": "kaicenat",
       "source_platform": "Twitch",
-      "duration_sec": 13.27,
-      "timestamp": "40.7s-52.7s",
+      "duration_sec": 18.23,
+      "timestamp": "4.5s-20.0s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
@@ -19,15 +19,15 @@
       "virality_score": 7,
       "has_captions": true,
       "whisper_backend": "groq",
-      "hook": "DARKVIPER FALLS OFF ROOFTOP",
-      "yt_title": "Darkviper falls off GTA 6 rooftop instantly",
+      "hook": "GTA 6 CHAOS HIT INSTANTLY",
+      "yt_title": "@kaicenat couldn't survive 5 seconds in GTA 6",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-14 10:30 WAT",
+      "slot": "2026-12-16 10:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
         "instagram"

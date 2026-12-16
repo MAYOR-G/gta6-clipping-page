@@ -2220,6 +2220,43 @@
       "scheduled_time_utc": "2026-12-14T09:30:00+00:00",
       "created_at_utc": "2026-12-14T02:36:39.924410+00:00",
       "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-066",
+      "platform": "instagram",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "a2f23b330f918da3adf0b5598355fc37c948badde480acb398206068a98290f0",
+      "caption_first_line": "gta 6 did not let him breathe \ud83d\udc80",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-16T09:30:00+00:00",
+      "created_at_utc": "2026-12-16T05:10:26.291594+00:00",
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b221d4575283fcf76ec0ba0"
+    },
+    {
+      "post_id": "GTA-066",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "a2f23b330f918da3adf0b5598355fc37c948badde480acb398206068a98290f0",
+      "caption_first_line": "gta 6 did not let him breathe \ud83d\udc80",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-16T09:30:00+00:00",
+      "created_at_utc": "2026-12-16T05:10:26.291594+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-066",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "a2f23b330f918da3adf0b5598355fc37c948badde480acb398206068a98290f0",
+      "caption_first_line": "gta 6 did not let him breathe \ud83d\udc80",
+      "youtube_title": "@kaicenat couldn't survive 5 seconds in GTA 6",
+      "scheduled_time_utc": "2026-12-16T09:30:00+00:00",
+      "created_at_utc": "2026-12-16T05:10:26.291594+00:00",
+      "status": "queued_local"
     }
   ]
 }
