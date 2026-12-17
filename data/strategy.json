@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-16T22:23:31.996253+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-17T00:10:18.343408+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -23,30 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "JASON PLEASE STOP THE CHAOS",
+    "HE DID NOT SURVIVE THAT DROP",
+    "GTA 6 JUST PULLED A FAST ONE"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP",
+    "HE CALLED HIMSELF THE SUPLEX GOD",
+    "LUCIA IS JUST BUILT DIFFERENT"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (145 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "13-17s ultra-short clips (145 median) outperform 18-22s (449 median) on freshness-to-velocity ratio; top 3 winners GTA-001 (13.7s), GTA-002 (15.2s), GTA-062 (13.7s) all sub-17s",
+    "EXP-R1 arm dominates with 289 median across 49 clips; top 5 winners all EXP-R1 or EXP-R1+R3 \u2014 zero captions, high-irony hooks like 'he lasted three seconds on that bridge'",
+    "TikTok manual posts (255 median) crush Zernio (1 median) \u2014 15 consecutive Zernio flops under 20 views proves automation is throttled; Instagram Zernio stable at 130 median"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "EXP-R2-GAP and EXP-R2-CLAIM arms: 6 clips at 69 median, 5 at 142 median \u2014 recent flops GTA-056, GTA-058, GTA-062 all EXP-R2 with captions, 1-2 views total",
+    "TikTok Zernio automation: 10/10 recent stuck at 0 views, 15 consecutive tail stuck \u2014 LIVE-006 manual got 2 views vs Zernio 0-1 views same hooks",
+    "Stale >24h Twitch clips on YouTube: 8/10 recent Shorts stuck under 20 views; GTA-049 manual 3 views vs GTA-050 manual 379 views (fresh DarkViper clip)"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Lead with ironic outcome in first 0.5s \u2014 'HE LASTED THREE SECONDS' not 'KAI CENET REACTS TO BRIDGE'; cut streamer name from hook, put in caption",
+  "daily_brief": "TikTok is fully throttled (15 straight Zernio flops at 0 views) and YouTube Shorts seed drought (8/10 stuck <20). Immediate pivot: 48h TikTok cooldown, cap at 1 manual post/day; shift volume to Instagram Reels where Zernio holds 130 median, and YouTube with fresh <24h 13-17s EXP-R1 clips only.",
   "scorecard_snapshot": {
     "total_clips_live": 68,
     "median_clip_views": 272.0,

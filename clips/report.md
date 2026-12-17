@@ -1,7 +1,8 @@
 # Stream Clipper Report
 
-Generated: 2026-12-16T05:16:56.429946+00:00
+Generated: 2026-12-17T00:15:21.465319+00:00
 
 | Clip | Length | Timestamp / Source | Signals | Stranger Score | Captions | Hook Title | YouTube Title | Campaign Rules |
 | :--- | :---: | :--- | :--- | :---: | :---: | :--- | :--- | :---: |
-| `GTA-066` | 18.2s | `4.5s-20.0s` | twitch_clip_views, audio_peak | 7/10 | Yes | GTA 6 CHAOS HIT INSTANTLY | @kaicenat couldn't survive 5 seconds in GTA 6 | PASS |
+| `GTA-067` | 15.2s | `2.5s-15.0s` | twitch_clip_views, audio_peak | 8/10 | No | AVERAGE JASON MOMENT IN GTA 6 | GTA 6 Jason just caused instant chaos | PASS |
+| `GTA-068` | 15.2s | `2.5s-15.0s` | twitch_clip_views, audio_peak | 8/10 | No | HE DID NOT SURVIVE THAT DROP | GTA 6 physics just ended him instantly | PASS |

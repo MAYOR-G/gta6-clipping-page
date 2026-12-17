@@ -2257,6 +2257,80 @@
       "scheduled_time_utc": "2026-12-16T09:30:00+00:00",
       "created_at_utc": "2026-12-16T05:10:26.291594+00:00",
       "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-067",
+      "platform": "instagram",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "ab5865650d3ccab07c19b0ccc96a8b155692867da187c354d9f9d02d9a7089cf",
+      "caption_first_line": "average jason moment in gta 6 \ud83d\udc80",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-17T09:30:00+00:00",
+      "created_at_utc": "2026-12-17T00:13:40.040804+00:00",
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b2329350a0f30b11c7e801b"
+    },
+    {
+      "post_id": "GTA-067",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "ab5865650d3ccab07c19b0ccc96a8b155692867da187c354d9f9d02d9a7089cf",
+      "caption_first_line": "average jason moment in gta 6 \ud83d\udc80",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-17T09:30:00+00:00",
+      "created_at_utc": "2026-12-17T00:13:40.040804+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-067",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "ab5865650d3ccab07c19b0ccc96a8b155692867da187c354d9f9d02d9a7089cf",
+      "caption_first_line": "average jason moment in gta 6 \ud83d\udc80",
+      "youtube_title": "GTA 6 Jason just caused instant chaos",
+      "scheduled_time_utc": "2026-12-17T09:30:00+00:00",
+      "created_at_utc": "2026-12-17T00:13:40.040804+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-068",
+      "platform": "instagram",
+      "account_id": "6b0d706d139fdf0aaeb08b3e",
+      "backend": "zernio",
+      "video_sha256": "a764fa59d9d9d4775f3b912a785d413b2d0ebeff50d163581cfca9b9541cd2be",
+      "caption_first_line": "gta 6 physics are actually insane",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-18T00:30:00+00:00",
+      "created_at_utc": "2026-12-17T00:15:13.226970+00:00",
+      "status": "scheduled_zernio",
+      "zernio_post_id": "6b232993b6087a36f4b98ea4"
+    },
+    {
+      "post_id": "GTA-068",
+      "platform": "tiktok",
+      "account_id": "clip-tiktok-unconfigured",
+      "backend": "queue",
+      "video_sha256": "a764fa59d9d9d4775f3b912a785d413b2d0ebeff50d163581cfca9b9541cd2be",
+      "caption_first_line": "gta 6 physics are actually insane",
+      "youtube_title": null,
+      "scheduled_time_utc": "2026-12-18T00:30:00+00:00",
+      "created_at_utc": "2026-12-17T00:15:13.226970+00:00",
+      "status": "queued_local"
+    },
+    {
+      "post_id": "GTA-068",
+      "platform": "youtube",
+      "account_id": "clip-youtube-unconfigured",
+      "backend": "queue",
+      "video_sha256": "a764fa59d9d9d4775f3b912a785d413b2d0ebeff50d163581cfca9b9541cd2be",
+      "caption_first_line": "gta 6 physics are actually insane",
+      "youtube_title": "GTA 6 physics just ended him instantly",
+      "scheduled_time_utc": "2026-12-18T00:30:00+00:00",
+      "created_at_utc": "2026-12-17T00:15:13.226970+00:00",
+      "status": "queued_local"
     }
   ]
 }

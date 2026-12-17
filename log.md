@@ -1172,6 +1172,42 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-067 — @darkviperau (Stream Clipper 15.2s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-17 10:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 15.23s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `AVERAGE JASON MOMENT IN GTA 6`
+- **YouTube Shorts Title:** `GTA 6 Jason just caused instant chaos`
+- **Punchline:** `INSTANT KARMA`
+- **Source URL & Created At:** `https://www.twitch.tv/darkviperau/clip/ArbitraryKnottyNostrilCoolStoryBro-MRe7ToqGxOzjRm1J` (2026-12-16T02:06:21Z)
+- **Credit:** `@darkviperau (Twitch)`
+- **Proof Frame:** `proofs/GTA-067_proof.png`
+- **Send Test:** Send to your friend who always causes chaos in GTA: bro this is literally you
+- **IG First Comment:** `Be honest, how many times have you dragged an NPC like this?`
+
+---
+
+
+### GTA-068 — @typicalgamer (Stream Clipper 15.2s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-18 01:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 15.23s (1080x1920, 30 fps) | **Captions:** hook+punchline
+- **Stranger Score:** 8/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `HE DID NOT SURVIVE THAT DROP`
+- **YouTube Shorts Title:** `GTA 6 physics just ended him instantly`
+- **Punchline:** `INSTANT KARMA`
+- **Source URL & Created At:** `https://www.twitch.tv/typicalgamer/clip/MistyDaintyLorisArgieB8-IANgAIVO0KJg1sbF` (2026-12-16T04:45:04Z)
+- **Credit:** `@typicalgamer (Twitch)`
+- **Proof Frame:** `proofs/GTA-068_proof.png`
+- **Send Test:** Send to your friend who always wrecks the squad car: bro this is literally you
+- **IG First Comment:** `Be honest, how fast are you rage-quitting after that?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*

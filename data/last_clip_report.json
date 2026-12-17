@@ -1,33 +1,62 @@
 {
-  "generated_at_utc": "2026-12-16T05:16:56.429239+00:00",
-  "slot_label": "12:17 WAT (Backup 1)",
+  "generated_at_utc": "2026-12-17T00:15:21.464970+00:00",
+  "slot_label": "19:19 WAT (Backup 3)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-066",
-      "file": "GTA-066.mp4",
-      "streamer": "kaicenat",
+      "post_id": "GTA-067",
+      "file": "GTA-067.mp4",
+      "streamer": "darkviperau",
       "source_platform": "Twitch",
-      "duration_sec": 18.23,
-      "timestamp": "4.5s-20.0s",
+      "duration_sec": 15.23,
+      "timestamp": "2.5s-15.0s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
       ],
-      "stranger_score": 7,
-      "virality_score": 7,
-      "has_captions": true,
-      "whisper_backend": "groq",
-      "hook": "GTA 6 CHAOS HIT INSTANTLY",
-      "yt_title": "@kaicenat couldn't survive 5 seconds in GTA 6",
+      "stranger_score": 8,
+      "virality_score": 8,
+      "has_captions": false,
+      "whisper_backend": "none",
+      "hook": "AVERAGE JASON MOMENT IN GTA 6",
+      "yt_title": "GTA 6 Jason just caused instant chaos",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-16 10:30 WAT",
+      "slot": "2026-12-17 10:30 WAT",
+      "telegram_delivered": true,
+      "zernio_platforms": [
+        "instagram"
+      ]
+    },
+    {
+      "post_id": "GTA-068",
+      "file": "GTA-068.mp4",
+      "streamer": "typicalgamer",
+      "source_platform": "Twitch",
+      "duration_sec": 15.23,
+      "timestamp": "2.5s-15.0s",
+      "signals": [
+        "twitch_clip_views",
+        "audio_peak"
+      ],
+      "stranger_score": 8,
+      "virality_score": 9,
+      "has_captions": false,
+      "whisper_backend": "none",
+      "hook": "HE DID NOT SURVIVE THAT DROP",
+      "yt_title": "GTA 6 physics just ended him instantly",
+      "campaign_check": {
+        "passed": true,
+        "campaign_id": null,
+        "checks": [],
+        "auto_fixes": []
+      },
+      "slot": "2026-12-18 01:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
         "instagram"
