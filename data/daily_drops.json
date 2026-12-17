@@ -887,9 +887,16 @@
             "GTA-068"
           ],
           "note": "Delivered 2 clip(s)"
+        },
+        {
+          "at_utc": "2026-12-17T15:21:16.103774+00:00",
+          "slot_label": "09:37 WAT (Primary)",
+          "status": "completed",
+          "added_posts": [],
+          "note": "Skipped duplicate window (already dropped today)"
         }
       ],
-      "updated_at_utc": "2026-12-17T00:15:21.465716+00:00"
+      "updated_at_utc": "2026-12-17T15:21:16.103763+00:00"
     }
   }
 }
