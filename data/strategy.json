@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T00:10:18.343408+00:00",
+  "updated_at_utc": "2026-12-17T06:07:18.088116+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -10,12 +10,12 @@
   },
   "active_experiment_arm": "EXP-R2-CLAIM",
   "priority_streamers": [
+    "ohnepixel",
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
-    "berleezy",
-    "lacy"
+    "xqc",
+    "kaicenat",
+    "caseoh"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,9 +24,9 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CHAOS",
-    "HE DID NOT SURVIVE THAT DROP",
-    "GTA 6 JUST PULLED A FAST ONE"
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENET PARACHUTE MOMENT GOES WRONG",
+    "THAT HELICOPTER JUST EXPLODED INSTANTLY"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "LUCIA IS JUST BUILT DIFFERENT"
   ],
   "winning_patterns": [
-    "13-17s ultra-short clips (145 median) outperform 18-22s (449 median) on freshness-to-velocity ratio; top 3 winners GTA-001 (13.7s), GTA-002 (15.2s), GTA-062 (13.7s) all sub-17s",
-    "EXP-R1 arm dominates with 289 median across 49 clips; top 5 winners all EXP-R1 or EXP-R1+R3 \u2014 zero captions, high-irony hooks like 'he lasted three seconds on that bridge'",
-    "TikTok manual posts (255 median) crush Zernio (1 median) \u2014 15 consecutive Zernio flops under 20 views proves automation is throttled; Instagram Zernio stable at 130 median"
+    "13-17s clips dominate: ultra-short (12-17s) median 145 views vs medium (23-35s) median 276, but top winners GTA-001 (13.7s, 10.3K) and GTA-002 (15.2s, 948) prove sub-17s loops win when hook lands in frame 1",
+    "Manual curation beats automation: TikTok manual median 255 vs zernio median 1.0 (15 consecutive zernio flops <20 views); Instagram zernio median 130 with recent 5 samples all 126-145 views shows platform-native editing works",
+    "Fresh <24h breakout clips from top reactors: GTA-001 (ohnepixel, 10.3K) and GTA-035 (penta, 1.7K) posted same-day as stream; stale >24h Twitch rips (GTA-042, GTA-048 at 2 views) get buried by bigger channels"
   ],
   "avoid_patterns": [
-    "EXP-R2-GAP and EXP-R2-CLAIM arms: 6 clips at 69 median, 5 at 142 median \u2014 recent flops GTA-056, GTA-058, GTA-062 all EXP-R2 with captions, 1-2 views total",
-    "TikTok Zernio automation: 10/10 recent stuck at 0 views, 15 consecutive tail stuck \u2014 LIVE-006 manual got 2 views vs Zernio 0-1 views same hooks",
-    "Stale >24h Twitch clips on YouTube: 8/10 recent Shorts stuck under 20 views; GTA-049 manual 3 views vs GTA-050 manual 379 views (fresh DarkViper clip)"
+    "Zernio automation on TikTok: 15 consecutive posts stuck <20 views, recent_10_median=0.0, 10/10 recent stuck \u2014 hard stop required per TIKTOK_THROTTLE_CRISIS alert",
+    "EXP-R2-GAP/CLAIM captioned formats: 4/6 recent flops use these (GTA-056, GTA-058, GTA-062 at 1 view each); captions_known=true correlates with 130 median vs no-captions 310 median",
+    "Stale >24h clips from mid-tier streamers: GTA-042 (penta, 2 views), GTA-048 (hasanabi, 2 views), GTA-056 (kaicenat, 1 view) all posted 24h+ after stream with generic hooks"
   ],
-  "hook_style_guidance": "Lead with ironic outcome in first 0.5s \u2014 'HE LASTED THREE SECONDS' not 'KAI CENET REACTS TO BRIDGE'; cut streamer name from hook, put in caption",
-  "daily_brief": "TikTok is fully throttled (15 straight Zernio flops at 0 views) and YouTube Shorts seed drought (8/10 stuck <20). Immediate pivot: 48h TikTok cooldown, cap at 1 manual post/day; shift volume to Instagram Reels where Zernio holds 130 median, and YouTube with fresh <24h 13-17s EXP-R1 clips only.",
+  "hook_style_guidance": "Lead with ironic outcome + specific visual stakes in first 0.5s (e.g. '3 SECONDS ON BRIDGE' not 'bridge fail'); cut streamer name from hook \u2014 let credit tag carry attribution; frame as 'watch what happens when' curiosity gap",
+  "daily_brief": "TikTok is throttled (15 straight zernio flops, median 0) and YouTube Shorts seed drought (8/10 stuck <20); Instagram is only healthy channel (zernio median 130). Next drop: pause TikTok 48h, post 1-2 manual 15s clips daily to IG/YouTube from heute's top 3 streamer reactions with frame-1 irony hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 68,
     "median_clip_views": 272.0,
