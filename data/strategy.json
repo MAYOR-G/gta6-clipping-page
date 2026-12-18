@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T22:16:05.414875+00:00",
+  "updated_at_utc": "2026-12-18T05:38:12.676336+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 19,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "jynxzi",
-    "xqc",
     "shotz",
     "caseoh",
-    "berleezy"
+    "jynxzi",
+    "berleezy",
+    "lacy"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,40 +24,40 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CHAOS",
-    "HE DID NOT SURVIVE THAT DROP",
-    "LUCIA DID NOT SIGN UP FOR THIS"
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENET PARACHUTE FAIL GOES WRONG",
+    "XQC GETTING WRECKED BY GTA PHYSICS"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
     "HE DID NOT SURVIVE THAT DROP",
     "HE CALLED HIMSELF THE SUPLEX GOD",
-    "LUCIA IS JUST BUILT DIFFERENT"
+    "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "18-22s clips deliver 3.1x median views (449 vs 143) over ultra-short 12-17s, proving the algorithm rewards completed fast-loops over instant loops",
-    "Manual curation beats Zernio automation 255:1 on TikTok and 3:null on YouTube \u2014 human-timed cuts from fresh <24h streams drive all breakouts",
-    "EXP-R1 (curiosity-gap hooks, no captions, top-tier streamers) averages 289 median views vs EXP-R2 variants at 69-140 \u2014 irony/curiosity gaps outperform claim/gap formats 4:1"
+    "18-22s clips deliver 3.2x median views (449) vs 12-17s (142) \u2014 the extra 4-5s enables narrative payoff that triggers shares",
+    "Manual posting on YouTube yields 379-view breakouts (GTA-050) while Zernio TikTok posts hit 0 median \u2014 human curation beats automation for seed quality",
+    "Top 3 winners (GTA-001, 035, 045) all use EXP-R1 with streamer-name + specific failure hooks under 22s \u2014 irony + identity + brevity = algorithm lift"
   ],
   "avoid_patterns": [
-    "TikTok throttle crisis: 15 consecutive sub-20 posts (median 0.0) \u2014 Zernio auto-clips from stale >24h VODs are shadowbanned; enforce 48h cooldown and 1-2 manual posts/day",
-    "EXP-R2-GAP/CLAIM with captions: 6 flops at 1-2 views each \u2014 captioned 'gap/claim' hooks on mid-tier streamers (kaicenat, typicalgamer) kill distribution on all platforms",
-    "YouTube seed drought: 8/10 recent Shorts stuck <20 views \u2014 re-uploading clips already ripped by bigger channels (xqc, hasan) yields near-zero reach; only fresh <24h exclusives work"
+    "EXP-R2-GAP/CLAIM arms: 6 clips median 69-140 views, recent flops GTA-056/058/062 all 1 view \u2014 curiosity-gap templates are dead on arrival",
+    "Zernio TikTok pipeline: 15 consecutive <20 views, recent_10_median=0.0 \u2014 automated clipping without human hook selection triggers throttle",
+    "LIVE-SYNC non-gameplay posts: LIVE-005 (0s, hashtag spam) and LIVE-006 (47s, '#milestone') both <3 views \u2014 off-format content kills distribution"
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + character name (e.g. 'JASON PLEASE STOP') \u2014 zero setup, zero caps-lock spam, curiosity gap closes at 0.8s",
-  "daily_brief": "TikTok is shadowbanned (15 straight zeros) and YouTube ignores re-uploads; only Instagram delivers consistent 130+ median. Next drop: 1-2 manual TikToks from fresh <24h penta/jynxzi streams at 19s with irony hooks, zero captions, 48h TikTok cooldown enforced.",
+  "hook_style_guidance": "Lead Frame-1 with streamer name + visceral failure verb + specific absurd outcome in 5 words max \u2014 e.g. 'XQC RAGDOLLS THROUGH BRIDGE RAILING' \u2014 to trigger instant recognition + curiosity gap before 0.5s scroll",
+  "daily_brief": "TikTok is in full throttle crisis (15 straight <20 views) and YouTube Shorts seed drought (8/10 stuck) \u2014 the #1 bottleneck is Zernio automation poisoning TikTok and stale >24h clips on YouTube. Immediately pause Zernio TikTok for 48h, cap at 1-2 manual posts/day using fresh <24h breakout clips at 19s with irony hooks.",
   "scorecard_snapshot": {
-    "total_clips_live": 69,
-    "median_clip_views": 269,
+    "total_clips_live": 70,
+    "median_clip_views": 264.0,
     "top_post_id": "GTA-001",
     "top_post_views": 10272,
     "short_vs_medium": {
-      "ultra_short_12_17s_count": 22,
-      "ultra_short_12_17s_median": 143.5,
+      "ultra_short_12_17s_count": 23,
+      "ultra_short_12_17s_median": 142,
       "short_18_22s_count": 18,
       "short_18_22s_median": 449.0,
-      "short_12_22s_count": 40,
-      "short_12_22s_median": 153.5,
+      "short_12_22s_count": 41,
+      "short_12_22s_median": 150,
       "medium_23_35s_count": 28,
       "medium_23_35s_median": 276.0
     },
@@ -104,20 +104,14 @@
         ]
       },
       "instagram": {
-        "total_measured": 64,
+        "total_measured": 65,
         "recent_10_median": 135.5,
         "recent_10_stuck_under_20": 3,
-        "consecutive_tail_stuck": 0,
+        "consecutive_tail_stuck": 1,
         "breakout_500plus_count": 0,
         "manual_median": 129.5,
-        "zernio_median": 131.5,
+        "zernio_median": 130,
         "recent_5_samples": [
-          {
-            "id": "GTA-063",
-            "v": 15,
-            "m": "zernio",
-            "hook": "gta 6 chaos just hit different"
-          },
           {
             "id": "GTA-064",
             "v": 145,
@@ -138,9 +132,15 @@
           },
           {
             "id": "GTA-067",
-            "v": 138,
+            "v": 140,
             "m": "zernio",
             "hook": "average jason moment in gta 6"
+          },
+          {
+            "id": "GTA-068",
+            "v": 4,
+            "m": "zernio",
+            "hook": "gta 6 physics are actually insane"
           }
         ]
       },
