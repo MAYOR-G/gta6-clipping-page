@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T05:38:12.676336+00:00",
+  "updated_at_utc": "2026-12-18T13:01:25.722863+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 19,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
-    "berleezy",
-    "lacy"
+    "xqc",
+    "kaicenat",
+    "ohnepixel",
+    "caseoh"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,10 +23,10 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CHAOS NOW",
-    "KAI CENET PARACHUTE FAIL GOES WRONG",
-    "XQC GETTING WRECKED BY GTA PHYSICS"
+    "HE THOUGHT HE MADE THE JUMP",
+    "THE GAME PUNISHED HIS CONFIDENCE",
+    "NOBODY EXPECTED THE PHYSICS HERE",
+    "THAT ESCALATED FASTER THAN CHAT PREDICTED"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "18-22s clips deliver 3.2x median views (449) vs 12-17s (142) \u2014 the extra 4-5s enables narrative payoff that triggers shares",
-    "Manual posting on YouTube yields 379-view breakouts (GTA-050) while Zernio TikTok posts hit 0 median \u2014 human curation beats automation for seed quality",
-    "Top 3 winners (GTA-001, 035, 045) all use EXP-R1 with streamer-name + specific failure hooks under 22s \u2014 irony + identity + brevity = algorithm lift"
+    "18-22s clips deliver 3.2x median views (449) vs 12-17s (142) \u2014 the sweet spot for narrative payoff before algorithm cutoff",
+    "EXP-R1 (manual curation) yields 289 median views vs Zernio's 1 on TikTok \u2014 human-selected hooks + fresh <24h Twitch rips beat automated reposts",
+    "Top 3 winners (GTA-001, GTA-035, GTA-045) all use irony-gap hooks under 22s with Tier-1 streamers (ohnepixel, penta, kaicenat) \u2014 expressive reactions + curiosity gap = breakout"
   ],
   "avoid_patterns": [
-    "EXP-R2-GAP/CLAIM arms: 6 clips median 69-140 views, recent flops GTA-056/058/062 all 1 view \u2014 curiosity-gap templates are dead on arrival",
-    "Zernio TikTok pipeline: 15 consecutive <20 views, recent_10_median=0.0 \u2014 automated clipping without human hook selection triggers throttle",
-    "LIVE-SYNC non-gameplay posts: LIVE-005 (0s, hashtag spam) and LIVE-006 (47s, '#milestone') both <3 views \u2014 off-format content kills distribution"
+    "Zernio automation on TikTok: 15 consecutive <20 views, median 0.0 \u2014 kills reach instantly; enforce 48h cooldown + 1-2/day cap",
+    "EXP-R2-GAP/CLAIM hooks with captions: 4/6 recent flops (1 view median) \u2014 'kai just yeeted him', 'he did not survive' = generic, zero curiosity gap",
+    "LIVE-SYNC milestone/music posts: 47s & 0s length, 2-3 views \u2014 non-gameplay filler tanks algorithm trust; purge non-clips from pipeline"
   ],
-  "hook_style_guidance": "Lead Frame-1 with streamer name + visceral failure verb + specific absurd outcome in 5 words max \u2014 e.g. 'XQC RAGDOLLS THROUGH BRIDGE RAILING' \u2014 to trigger instant recognition + curiosity gap before 0.5s scroll",
-  "daily_brief": "TikTok is in full throttle crisis (15 straight <20 views) and YouTube Shorts seed drought (8/10 stuck) \u2014 the #1 bottleneck is Zernio automation poisoning TikTok and stale >24h clips on YouTube. Immediately pause Zernio TikTok for 48h, cap at 1-2 manual posts/day using fresh <24h breakout clips at 19s with irony hooks.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome vs. streamer expectation in 5 words max \u2014 e.g. 'HE THOUGHT HE MADE THE JUMP' \u2014 to trigger instant curiosity gap and share impulse before 0.5s scroll",
+  "daily_brief": "TikTok is throttled (15 straight <20 views, median 0) and YouTube Shorts seed is droughted (8/10 stuck <20); Instagram is stable but shareless. Immediate fix: pause Zernio, cap TikTok at 1 manual EXP-R1 clip/day from fresh <24h Tier-1 streams at 19s, kill all LIVE-SYNC/EXP-R2 posts.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
@@ -138,7 +138,7 @@
           },
           {
             "id": "GTA-068",
-            "v": 4,
+            "v": 5,
             "m": "zernio",
             "hook": "gta 6 physics are actually insane"
           }
