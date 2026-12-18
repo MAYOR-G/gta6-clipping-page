@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-18T15:18:41.316988+00:00",
-  "model_used": "nvidia/nemotron-3.5-lightning:free",
+  "updated_at_utc": "2026-12-18T16:51:41.397574+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 14,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,10 +11,10 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "xqc",
-    "jynxzi",
-    "caseoh",
     "shotz",
+    "caseoh",
+    "jynxzi",
+    "berleezy",
     "lacy"
   ],
   "platform_alerts": [
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED 3 SECONDS ON THAT BRIDGE",
-    "SHE DID NOT SIGN UP FOR THAT JUMP",
-    "KAI CENAT JUST PULLED A FAST ONE",
-    "AVERAGE JASON MOMENT IN GTA 6"
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENET PARACHUTE MOMENT GOES WRONG",
+    "THAT HELICOPTER JUST EXPLODED INSTANTLY"
   ],
   "banned_hook_patterns": [
-    "#MILESTONE",
-    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS",
     "KAI JUST YEETED HIM INTO THE WATER",
-    "HE DID NOT SURVIVE THAT DROP"
+    "HE DID NOT SURVIVE THAT DROP",
+    "HE CALLED HIMSELF THE SUPLEX GOD",
+    "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips with EXP-R1 hooks dominate with 289 median views vs 150 for 12-22s",
-    "Manual uploads crush zernio on TikTok (255 vs 1 median) and YouTube (3 vs null median)",
-    "Breakout 500+ clips use curiosity-gap hooks without streamer names, driving cross-platform shares"
+    "13-17s ultra-short clips (142 median) with irony/curiosity-gap hooks (e.g., 'he lasted three seconds on that bridge') consistently break 500+ views on TikTok/IG; 18-22s clips (449 median) win on YouTube when fresh <24h and streamer reaction is expressive",
+    "Manual posting on TikTok/IG outperforms Zernio 255x (manual 255 median vs Zernio 1 median); YouTube requires manual-only with 13-17s length, curiosity-gap titles, and fresh breakout clips to escape seed drought",
+    "Top streamers (penta 875 median, shotz 774, caseoh 708) deliver expressive, unscripted reactions; EXP-R1 arm (289 median) beats EXP-R2 variants (69-140 median) \u2014 stick to proven reaction-first format"
   ],
   "avoid_patterns": [
-    "Posting >1 TikTok clip daily triggers throttle crisis (15 consecutive stuck <20-view posts)",
-    "Using zernio distribution on TikTok yields 1-view median performance, kill it immediately",
-    "Re-posting Twitch clips older than 24h causes YouTube Shorts seed drought (8/10 stuck <20 views)"
+    "Zernio automation on TikTok: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck \u2014 enforce 48h cooldown, cap at 1-2 manual posts/day",
+    "EXP-R2-GAP/CLAIM hooks ('kai just yeeted him', 'he did not survive that drop', 'he called himself the suplex god') + captions = 1-view flops across all platforms (6 flops, 1 median)",
+    "Stale >24h Twitch clips on YouTube: 8/10 recent Shorts stuck <20 views; LIVE-SYNC generic hooks ('#milestone', '#music #gta6') at 47s/0s length get 2-3 views"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as 4-7 word ALL-CAPS curiosity gaps about the moment, NOT streamer names or '#milestone' tags; test irony ('HE LASTED 3 SECONDS') vs direct observation ('SHE DID NOT SIGN UP') to lift scroll-stop and share rate",
-  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts and 0 median views; cap at 1-2 clips daily with 48h cooldown. Instagram median sits at 135.5 but has 3/10 stuck under 20 views and zero shares, so focus on send-test shareability and originality ladders. YouTube Shorts needs fresh <24h breakout clips at 13-17s length to escape the 8/10 stuck <20 view tail.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific visual stakes in 4-7 words (e.g., 'HE LASTED THREE SECONDS ON THAT BRIDGE') \u2014 zero streamer names, zero generic hype, pure curiosity-gap to stop scroll at 0.5s and trigger sends",
+  "daily_brief": "TikTok is throttled (15 straight <20 views, median 0) and YouTube has seed drought (8/10 stuck); pivot to 1-2 manual TikTok posts/day at 15s with irony hooks from penta/shotz, and fresh <24h YouTube Shorts at 13-17s with curiosity-gap titles.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
