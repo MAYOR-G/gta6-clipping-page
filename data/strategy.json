@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-19T15:58:14.703264+00:00",
-  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "updated_at_utc": "2026-12-19T18:50:16.429185+00:00",
+  "model_used": "deterministic-analytics",
   "min_virality_score": 8,
-  "recommended_target_sec": 19,
+  "recommended_target_sec": 17,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
+    "shotz",
+    "caseoh",
     "jynxzi",
-    "xqc",
-    "kaicenat",
-    "hasanabi",
-    "shotz"
+    "berleezy",
+    "lacy"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,29 +23,30 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE THOUGHT THE BRIDGE WOULD HOLD",
-    "THE GAME PUNISHED HIS CONFIDENCE",
-    "NOBODY SURVIVES THAT FIRST NIGHT",
-    "PHYSICS ENGINE JUST BROKE REALITY"
+    "HE PROMISED CHAT NO MORE CRASHING",
+    "LASTED 3 SECONDS ON THAT BRIDGE",
+    "GTA 6 COPS DID NOT LET THAT SLIDE",
+    "BRO THOUGHT HE ESCAPED THE COPS"
   ],
   "banned_hook_patterns": [
-    "STREAMER_NAME JUST VERBED HIM",
-    "HE DID NOT SURVIVE THAT",
-    "STREAMER_NAME GTA 6 MOMENT",
-    "#MILESTONE #MUSIC #GAMING TAGS"
+    "STREAMER GTA 6 MOMENT",
+    "STREAMER TRUCK FLIPS OVER",
+    "STREAMER CHARACTER FALLS",
+    "XQC VAN CHAOS",
+    "PROFANITY IN OVERLAYS OR CAPTIONS"
   ],
   "winning_patterns": [
-    "18-22s clips dominate with 449 median views vs 142 for 12-17s \u2014 the extra 4-5s enables narrative payoff that triggers shares",
-    "EXP-R1 (manual curation) delivers 289 median vs Zernio's 1 on TikTok \u2014 human-selected first-3-second hooks beat auto-clipping 289x",
-    "Fresh <24h Twitch clips from top 5 streamers (xQc, Kai, Jynxzi, Penta, Hasan) drive 92% of breakout 500+ views across all platforms"
+    "Ultra-short 12-17s clips (142 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
+    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
+    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
   ],
   "avoid_patterns": [
-    "Zernio auto-clips on TikTok: 15 consecutive <20 views, recent median 0.0 \u2014 algorithm flags duplicate/low-effort content instantly",
-    "EXP-R2-GAP/CLAIM hooks ('kai just yeeted him', 'he did not survive'): 6 flops at 1 view each \u2014 vague pronouns + past-tense kill curiosity gap",
-    "Stale >24h clips on YouTube Shorts: 8/10 recent stuck <20 views \u2014 bigger channels already ripped the viral moments"
+    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
+    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
+    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
   ],
-  "hook_style_guidance": "Lead Frame-1 with IRONIC OUTCOME + SPECIFIC MECHANIC (e.g. 'BRIDGE COLLAPSED UNDER 3 SECONDS') \u2014 no pronouns, no past-tense, force viewer to predict the fail",
-  "daily_brief": "TikTok is fully throttled (15 straight zeros) and YouTube Shorts starved of fresh clips; Instagram is the only healthy channel at 135 median. Immediately pause Zernio, cap TikTok to 1 manual post/day from <12h Twitch VODs, and shift 80% volume to 18-22s EXP-R1 clips on IG Reels + YT Shorts.",
+  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
+  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
