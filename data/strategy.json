@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-19T12:31:57.196432+00:00",
+  "updated_at_utc": "2026-12-19T14:37:32.473824+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 18,
+  "recommended_target_sec": 19,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
-    "berleezy",
-    "xqc"
+    "xqc",
+    "kaicenat",
+    "shotz",
+    "caseoh"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,10 +23,10 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE DID NOT SURVIVE THAT DROP",
-    "JASON PLEASE STOP LAUGHING",
-    "THAT HELICOPTER JUST EXPLODED",
-    "LUCIA DID NOT SIGN UP"
+    "HE THOUGHT THE BRIDGE WOULD HOLD",
+    "THE GAME JUST BROKE ITS OWN RULES",
+    "NOBODY EXPECTED THE TRUCK TO FLIP BACKWARDS",
+    "THAT PARACHUTE DEPLOYED THREE SECONDS TOO LATE"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "18-22s clips deliver 3x median views (449 vs 142) over ultra-shorts, proving the algorithm rewards complete watch loops on reaction-driven chaos",
-    "Manual curation beats Zernio 255:1 on TikTok and 3:null on YouTube \u2014 human-timed cuts from fresh <24h streams prevent stale-content throttling",
-    "Top 6 winners all use EXP-R1 (raw reaction, no captions, 13-21s) with streamer-name + specific-beat hooks (\"xqc getting wrecked\", \"he lasted three seconds\")"
+    "18-22s clips deliver 3x median views (449) vs 12-17s (142) \u2014 the sweet spot for narrative payoff before loop fatigue",
+    "EXP-R1 arm (49 clips, 289 median) consistently outperforms experimental variants; stick to proven streamer-react format with clear emotional beats",
+    "Fresh <24h Twitch rips from top-tier reactors (xQc, Kai, Jynxzi) dominate cross-platform; stale clips get throttled on YT/TikTok"
   ],
   "avoid_patterns": [
-    "EXP-R2-GAP/CLAIM with captions: 6 flops at 1-2 views median \u2014 overlay text kills organic reach on all three platforms simultaneously",
-    "Zernio auto-clips on TikTok: 15 consecutive <20 views, median 0.0 \u2014 algorithm flags duplicate/low-effort edits from same-source VODs",
-    "LIVE-SYNC milestone/music posts: 47s generic content at 2-3 views \u2014 no streamer, no hook, no retention signal"
+    "Zernio-automated TikTok posts: 15 consecutive <20 views, recent median 0.0 \u2014 kill automation, enforce 48h cooldown, cap at 1-2 manual posts/day",
+    "EXP-R2-GAP/CLAIM hooks (\"yeeted\", \"survive that drop\", \"suplex god\"): 6 flops at 1 view each \u2014 vague action hooks without curiosity gap die instantly",
+    "Hashtag-only / milestone / music filler posts (LIVE-005/006): 2-3 views \u2014 zero narrative, zero retention, algorithm poison"
   ],
-  "hook_style_guidance": "Lead Frame-1 with streamer-name + visceral-outcome in 5 words max \u2014 curiosity gap must resolve by 0.8s or algorithm kills distribution",
-  "daily_brief": "TikTok is fully throttled (15 straight zeros) and YouTube shorts are seed-droughting (8/10 stuck); Instagram is the only healthy channel at 135 median. Immediate pivot: pause TikTok 48h, cap at 1/day manual-only, flood Instagram with 18s EXP-R1 cuts from penta/shotz/caseoh fresh streams.",
+  "hook_style_guidance": "Lead Frame-1 with an ironic outcome that contradicts the visual setup \u2014 e.g., 'He built a ramp to escape... the ramp launched him into the helicopter' \u2014 to force 0.5s scroll-stop and trigger 'send to friend' share impulse.",
+  "daily_brief": "TikTok is in full throttle crisis (15 straight zeros) and YouTube Shorts seed pool is droughted (8/10 stuck <20). Immediate fix: pause all Zernio posts, cap TikTok at 1 manual daily, and only clip fresh <24h xQc/Kai/Jynxzi reactions at 18-19s with irony-gap hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
