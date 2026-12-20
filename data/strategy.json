@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-19T21:24:45.713326+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-20T05:17:43.252674+00:00",
+  "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
   "daily_cap_by_platform": {
@@ -11,9 +11,9 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
+    "xqc",
+    "caseoh",
     "berleezy",
     "lacy"
   ],
@@ -23,30 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE LASTED THREE SECONDS",
+    "KAI CENAT PARACHUTE",
+    "OHNEPXEL BRIDGE FAIL",
+    "ZERKAA HULK CHAOS"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "#MILESTONE",
+    "#MUSIC #GTA6 #GTA",
+    "HE DID NOT SURVIVE",
+    "KAI JUST YEETED"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (142 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "13-17s ultra-shorts with curiosity-gap hooks dominate (median 289 views vs 154 for no-captions)",
+    "EXP-R1+EXP-R3 hybrid clips break 900 views by combining streamer reaction with mission chaos",
+    "TikTok breakouts use 4-7 word ALL-CAPS hooks without 'STREAMER MOMENT' phrasing"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "Posting >1 TikTok clip daily triggers throttle (15 consecutive <20-view posts currently active)",
+    "IG Reels without shareable 'Send-Test' hooks stagnate (median 135 views, 0 total shares across 65 clips)",
+    "YouTube Shorts using stale >24h Twitch rips underperform (8/10 recent stuck <20 views)"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Write 4-7 word ALL-CAPS Frame-1 hooks using irony or curiosity gaps; avoid 'STREAMER MOMENT' and profanity to maximize scroll-stop and share rate",
+  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts; cap at 1-2 clips daily and enforce 48h cooldown. Instagram median sits at 135 views with zero shares, so focus on send-test shareability and originality hooks for the next drop.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
