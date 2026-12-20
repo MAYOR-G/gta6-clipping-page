@@ -996,6 +996,24 @@
         }
       ],
       "updated_at_utc": "2026-12-19T21:34:37.962548+00:00"
+    },
+    "2026-12-20": {
+      "date_wat": "2026-12-20",
+      "status": "failed",
+      "clips_delivered": 0,
+      "target_clips": 2,
+      "post_ids": [],
+      "slot_used": null,
+      "attempts": [
+        {
+          "at_utc": "2026-12-20T14:55:20.688426+00:00",
+          "slot_label": "09:37 WAT (Primary)",
+          "status": "failed",
+          "added_posts": [],
+          "note": "Delivered 0 clip(s)"
+        }
+      ],
+      "updated_at_utc": "2026-12-20T14:55:20.688415+00:00"
     }
   }
 }

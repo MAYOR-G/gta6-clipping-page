@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T12:37:44.436384+00:00",
+  "updated_at_utc": "2026-12-20T14:48:23.387929+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
@@ -24,28 +24,28 @@
   ],
   "winning_hook_examples": [
     "HE LOST IT OVER THIS",
-    "SHE DID NOT SIGN UP FOR THIS",
-    "THE REACTION YOU DID NOT SEE",
-    "WHAT HAPPENS NEXT WILL SHOCK YOU"
+    "THEY CANT BELIEVE THIS",
+    "WATCH HIM FAIL",
+    "GTA 6 PHYSICS BROKE"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "JUST YEETED HIM",
-    "SURVIVED THE DROP",
-    "GTA 6 PHYSICS"
+    "#MUSIC #GTA6 #GTA #GAMING #FUNNY",
+    "KAI JUST YEETED HIM",
+    "HE DID NOT SURVIVE"
   ],
   "winning_patterns": [
-    "13-17s ultra-shorts with curiosity-gap hooks dominate (median 289 views vs 154 for no-caption, 142 median for 12-17s)",
-    "manual curation beats zernio automation on TikTok (manual median 255 vs zernio 1.0) and Instagram (manual 129.5 vs zernio 130 near tie but manual has higher share potential)",
-    "LIVE-SYNC clips under 20s with high-reaction hooks outperform stale rips (LIVE-SYNC median 219 vs YT Shorts stuck median 3.5)"
+    "Ultra-short 12-17s clips with manual edits achieve 289 median views vs 154 for captionless",
+    "Hooks featuring 'loses it', 'cannot handle', or 'reacts to' drive breakout performance across TikTok and YouTube",
+    "Fresh <24h clips from top streamers outperform stale rips; 13-17s length with curiosity-gap titles seeds virality"
   ],
   "avoid_patterns": [
-    "TikTok throttle: 15 consecutive <20-view posts forces 48h cooldown - stop dumping low-hook zernio clips",
-    "IG ceiling: 3/10 recent Reels <20 views with 0 total shares - stop posting non-original physics clips without share hooks",
-    "YT seed drought: 8/10 recent Shorts stuck <20 views - avoid >24h old Twitch rips, use fresh <24h breakout clips only"
+    "Posting >1 TikTok clip per day triggers throttle; 48h cooldown required after 15 consecutive <20-view posts",
+    "Using zernio automation on TikTok yields 1-view median; manual curation is mandatory for any reach",
+    "Reposting Twitch clips older than 24h results in <20 views on YouTube Shorts due to platform seed drought"
   ],
-  "hook_style_guidance": "Lead with irony or a 'what happens next' curiosity gap in Frame 1 - avoid flat statements, use punchiness that forces the 3-second watch completion",
-  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts forcing a 48h cooldown; Instagram has low reach with 3/10 Reels under 20 views and zero shares; the #1 bottleneck is TikTok's algorithm suppressing zernio-automated clips, so the next drop must be a manual 13-17s ultra-short with a curiosity-gap hook to break the tail.",
+  "hook_style_guidance": "Write 4-7 word ALL-CAPS Frame-1 hooks using irony or curiosity gaps; avoid 'STREAMER MOMENT' and profanity to maximize scroll-stop and share rate",
+  "daily_brief": "TikTok is in a throttle crisis with 15 consecutive <20-view posts and a 0.0 recent median; enforce 48h cooldown and cap at 1-2 clips daily. Instagram median sits at 135.5 but has 3/10 recent stuck under 20 views and zero shares, so focus on send-test shareability and originality. The #1 bottleneck is TikTok's algorithmic suppression; pause volume and prioritize manual, high-hook-quality clips to recover reach.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
