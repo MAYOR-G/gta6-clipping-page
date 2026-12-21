@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-21T20:18:17.582683+00:00",
-  "model_used": "nvidia/nemotron-3.5-lightning:free",
+  "updated_at_utc": "2026-12-21T22:15:14.843757+00:00",
+  "model_used": "deterministic-analytics",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
   "daily_cap_by_platform": {
@@ -11,10 +11,10 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "xqc",
-    "jynxzi",
-    "caseoh",
     "shotz",
+    "caseoh",
+    "jynxzi",
+    "berleezy",
     "lacy"
   ],
   "platform_alerts": [
@@ -23,29 +23,30 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED THREE SECONDS",
-    "KAI CENAT PARACHUTE",
-    "OHNEPIXEL BRIDGE FAIL",
-    "JASON PLEASE STOP"
+    "HE PROMISED CHAT NO MORE CRASHING",
+    "LASTED 3 SECONDS ON THAT BRIDGE",
+    "GTA 6 COPS DID NOT LET THAT SLIDE",
+    "BRO THOUGHT HE ESCAPED THE COPS"
   ],
   "banned_hook_patterns": [
-    "#MILESTONE",
-    "#MUSIC #GTA6 #GTA",
-    "HE DID NOT SURVIVE",
-    "KAI JUST YEETED"
+    "STREAMER GTA 6 MOMENT",
+    "STREAMER TRUCK FLIPS OVER",
+    "STREAMER CHARACTER FALLS",
+    "XQC VAN CHAOS",
+    "PROFANITY IN OVERLAYS OR CAPTIONS"
   ],
   "winning_patterns": [
-    "13-17s ultra-shorts with curiosity-gap hooks dominate (median 142 views vs 449 for 18-22s, but 23 ultra-shorts vs 18 shorts proves platform preference for rapid loops)",
-    "manual curation beats zernio automation on TikTok (manual median 255 vs zernio median 1.0) and Instagram (manual 129.5 vs zernio 130, but 3 IG reels stuck under 20 vs 0 for manual)",
-    "LIVE-SYNC clips under 20s with explosive hooks outperform standard rips (LIVE-001: 18.03s, 1360 views; LIVE-SYNC median 219 vs EXP-R1 median 289, but LIVE-SYNC has 0% tail-stuck rate)"
+    "Ultra-short 12-17s clips (142 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
+    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
+    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
   ],
   "avoid_patterns": [
-    "Posting >1 TikTok clip per day triggers throttle crisis (15 consecutive <20-view posts; enforce 48h cooldown and cap at 1-2/day)",
-    "Using zernio auto-generation on TikTok floods feed with 0-view duds (recent 5 samples all zernio, all 0 views; manual sample had 2 views)",
-    "Ripping Twitch clips older than 24h for YouTube Shorts fails (8/10 recent YT Shorts stuck <20 views; algorithm prefers fresh breakout content)"
+    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
+    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
+    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as ALL-CAPS 4-7 word irony/curiosity-gap statements (e.g., 'HE LASTED THREE SECONDS'); avoid 'STREAMER MOMENT' and profanity; prioritize visceral action descriptors over generic tags",
-  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts and a 0.0 recent median; cap at 1-2 clips daily with 48h cooldown. Instagram median is healthy at 135.5 but has 3/10 recent stuck under 20 views and zero shares, requiring originality ladder hooks. The #1 bottleneck is TikTok's algorithmic tail-stuck state; adjust next drop to Instagram or YouTube fresh breakout clips under 17s.",
+  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
+  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
