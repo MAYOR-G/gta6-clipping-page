@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-21T15:46:49.683622+00:00",
+  "updated_at_utc": "2026-12-21T18:11:07.835742+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 16,
+  "recommended_target_sec": 14,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,8 +11,8 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "jynxzi",
     "xqc",
+    "jynxzi",
     "caseoh",
     "shotz",
     "lacy"
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "WITHOUT WARNING HE PANICS",
-    "HE DID NOT EXPECT THIS",
-    "THE JUMP THAT BROKE HIM",
-    "REACTION TO IMPOSSIBLE PHYSICS"
+    "HE DID NOT SEE IT COMING",
+    "THE REACTION YOU DID NOT EXPECT",
+    "GTA 6 JUST BROKE THE INTERNET",
+    "WHY DID HE STAND THERE?"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "JUST SAW THIS IN GTA 6",
-    "CANNOT HANDLE THIS MOVEMENT",
-    "LOSING IT OVER GTA VI"
+    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS #SHORTS",
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips with manual edits achieve 289 median views vs 150 for auto-rips, proving the algorithm favors fresh, trimmed content",
-    "Hooks featuring 'loses it', 'cannot handle', or 'did not survive' generate breakout performance, with EXP-R1+EXP-R3 hybrids reaching 948 median views",
-    "Instagram zernio clips maintain 130 median views with consistent originality, outperforming the platform's current tail-stuck state where 3/10 recent posts fail to reach 20 views"
+    "EXP-R1 manual clips 13-23s with zero captions dominate (median 289 views, 49 clips)",
+    "Ultra-short 12-17s clips achieve 142 median views with extreme shareability",
+    "TikTok breakout clips 9/52 reach 500+ despite platform throttle crisis"
   ],
   "avoid_patterns": [
-    "Posting more than 2 TikTok clips daily triggers the throttle crisis; 15 consecutive sub-20-view posts require a 48h cooldown to reset reach",
-    "Ripping Twitch clips older than 24h for YouTube Shorts guarantees stagnation; 8/10 recent posts are stuck under 20 views due to stale content",
-    "Using generic hooks like 'gta 6 moment' or 'funny clip' results in flops; recent failures show 1-3 total views when captions are present but hooks are vague"
+    "Posting >1 TikTok clip daily triggers 48h cooldown and zero reach",
+    "IG Reels without originality ladder hooks get stuck <20 views (3/10 recent)",
+    "YouTube Shorts using stale >24h Twitch rips underperforms median 3 views"
   ],
-  "hook_style_guidance": "Lead with irony or a curiosity-gap in Frame-1; avoid 'streamer moment' phrasing and prioritize physical stakes (flips, falls, explosions) to maximize 0.5s scroll-stop and share rate",
-  "daily_brief": "TikTok is in a throttle crisis with 15 consecutive sub-20-view posts and a 0.0 median; cap posting to 1-2 clips daily with 48h cooldowns. Instagram maintains steady 135 median views but has 3/10 recent posts stuck under 20 with zero shares, requiring originality ladder adjustments. The #1 bottleneck is TikTok's algorithmic suppression; adjust strategy by pausing new TikTok uploads for 48 hours and redirecting resources to Instagram's zernio-performed clips and YouTube fresh <24h breakouts.",
+  "hook_style_guidance": "Write Frame-1 hooks as 4-7 word ALL-CAPS curiosity gaps; avoid 'STREAMER MOMENT' suffix; prioritize irony and 'why did he' framing to lift scroll-stop and share rate",
+  "daily_brief": "TikTok is under active throttle crisis with 15 consecutive stuck-under-20 posts and median 0.0 views; cap posting to 1-2 clips daily and enforce 48h cooldown. Instagram median sits at 135.5 but 3/10 recent clips fail the 20-view threshold due to zero shares and low originality. Prioritize fresh under-24h GTA 6 clips at exactly 14 seconds with curiosity-gap hooks to break the tail.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
