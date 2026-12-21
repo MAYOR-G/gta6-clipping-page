@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-21T05:53:53.869516+00:00",
+  "updated_at_utc": "2026-12-21T15:46:49.683622+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 16,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED THREE SECONDS",
-    "SHE DID NOT SEE IT COMING",
-    "THE PHYSICS ARE INSANE",
-    "HE LOST IT OVER THIS"
+    "WITHOUT WARNING HE PANICS",
+    "HE DID NOT EXPECT THIS",
+    "THE JUMP THAT BROKE HIM",
+    "REACTION TO IMPOSSIBLE PHYSICS"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "HE DID NOT SURVIVE",
-    "KAI JUST YEETED",
-    "HE CALLED HIMSELF"
+    "JUST SAW THIS IN GTA 6",
+    "CANNOT HANDLE THIS MOVEMENT",
+    "LOSING IT OVER GTA VI"
   ],
   "winning_patterns": [
-    "EXP-R1 clips 13-23s with zero captions and raw reaction hooks dominate (median 289 views vs 69 for EXP-R2-GAP)",
-    "TikTok breakouts use curiosity-gap hooks under 1s that bypass platform throttle (9 of 52 recent posts hit 500+ views)",
-    "Instagram zernio clips 127-145 views prove native, unpolished format still outperforms manual edits (median 130 vs 129.5)"
+    "Ultra-short 12-17s clips with manual edits achieve 289 median views vs 150 for auto-rips, proving the algorithm favors fresh, trimmed content",
+    "Hooks featuring 'loses it', 'cannot handle', or 'did not survive' generate breakout performance, with EXP-R1+EXP-R3 hybrids reaching 948 median views",
+    "Instagram zernio clips maintain 130 median views with consistent originality, outperforming the platform's current tail-stuck state where 3/10 recent posts fail to reach 20 views"
   ],
   "avoid_patterns": [
-    "Posting >1 TikTok clip daily triggers 15-post tail stuck under 20 views; enforce 48h cooldown immediately",
-    "Using EXP-R2-GAP or EXP-R2-CLAIM hooks on recent flops yields 1 view; these gap/claim formats are dead",
-    "YouTube Shorts ripped from streams >24h old with stale titles; use fresh <24h clips at 13-17s length only"
+    "Posting more than 2 TikTok clips daily triggers the throttle crisis; 15 consecutive sub-20-view posts require a 48h cooldown to reset reach",
+    "Ripping Twitch clips older than 24h for YouTube Shorts guarantees stagnation; 8/10 recent posts are stuck under 20 views due to stale content",
+    "Using generic hooks like 'gta 6 moment' or 'funny clip' results in flops; recent failures show 1-3 total views when captions are present but hooks are vague"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as 4-7 word ALL-CAPS curiosity gaps that imply action without naming the streamer; avoid 'STREAMER MOMENT' and profanity",
-  "daily_brief": "TikTok is in throttle crisis with 15 consecutive posts stuck under 20 views and a recent median of 0.0; Instagram median sits at 135.5 with 3/10 recent stuck under 20 and zero shares, signaling a ceiling risk. The #1 bottleneck is TikTok's consecutive tail stuck - cap at 1-2 posts daily with 48h cooldowns. Next drop must use fresh <24h clips at 13-17s length with curiosity-gap hooks to break the cycle.",
+  "hook_style_guidance": "Lead with irony or a curiosity-gap in Frame-1; avoid 'streamer moment' phrasing and prioritize physical stakes (flips, falls, explosions) to maximize 0.5s scroll-stop and share rate",
+  "daily_brief": "TikTok is in a throttle crisis with 15 consecutive sub-20-view posts and a 0.0 median; cap posting to 1-2 clips daily with 48h cooldowns. Instagram maintains steady 135 median views but has 3/10 recent posts stuck under 20 with zero shares, requiring originality ladder adjustments. The #1 bottleneck is TikTok's algorithmic suppression; adjust strategy by pausing new TikTok uploads for 48 hours and redirecting resources to Instagram's zernio-performed clips and YouTube fresh <24h breakouts.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
