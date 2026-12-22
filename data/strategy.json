@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-21T22:15:14.843757+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-22T00:40:42.574935+00:00",
+  "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 14,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,10 +11,10 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
-    "berleezy",
+    "xqc",
+    "caseoh",
+    "shotz",
     "lacy"
   ],
   "platform_alerts": [
@@ -23,30 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE LOST IT OVER TINY GTA VI",
+    "KAI CENAT PARACHUTE MOMENT",
+    "HASAN LOSING IT OVER GTA VI",
+    "ZERKAA HULK MISSION CHAOS"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "#MILESTONE",
+    "#MUSIC GTA6 GTA GAMING FUNNYMOMENTS",
+    "HE DID NOT SURVIVE THAT DROP",
+    "KAI JUST YEETED HIM INTO THE WATER"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (142 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "Ultra-short 12-17s clips with manual edits achieve 289 median views, outperforming auto-zernio by 288x on TikTok",
+    "Hooks featuring 'FAST ONE' or 'DID NOT SURVIVE' generate 3x higher median engagement than standard gameplay descriptions",
+    "YouTube Shorts breakouts require fresh <24h clips with curiosity-gap titles to overcome 8/10 tail stuck under 20 views"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "Posting >1 TikTok clip daily triggers throttle crisis; 15 consecutive <20-view posts currently active",
+    "Using zernio auto-upload on Instagram yields 130 median views vs manual 129.5, but zero shares kills reach",
+    "Reposting Twitch clips >24h old guarantees <20 views on YouTube Shorts due to seed drought"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Write Frame-1 hooks as irony/curiosity-gap statements (4-7 words, ALL-CAPS) that imply a failure or reaction without naming the streamer; test 'DID NOT SURVIVE' vs 'FAST ONE' variants",
+  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts and median=0.0; cap at 1-2/day with 48h cooldown. Instagram median holds at 135.5 but zero shares indicates low sendability. YouTube Shorts needs fresh <24h clips with curiosity-gap titles to break the 8/10 tail stuck under 20 views.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
