@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-22T00:48:25.398508+00:00",
-  "model_used": "nvidia/nemotron-3.5-lightning:free",
+  "updated_at_utc": "2026-12-22T14:20:38.482547+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 16,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -13,9 +13,9 @@
     "penta",
     "jynxzi",
     "xqc",
+    "kaicenat",
     "caseoh",
-    "shotz",
-    "lacy"
+    "shotz"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LOST CONTROL AT THE BRIDGE",
-    "SHE DID NOT EXPECT THIS JUMP",
-    "HE REACTED BUT TOO LATE",
-    "THE PHYSICS BROKE INSTANTLY"
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENET PARACHUTE MOMENT GOES WRONG",
+    "XQC GETTING WRECKED IN GTA 6"
   ],
   "banned_hook_patterns": [
-    "#MILESTONE",
-    "KAI JUST YEETED HIM",
-    "HE DID NOT SURVIVE THAT",
-    "GTA 6 PHYSICS ARE"
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP",
+    "HE CALLED HIMSELF THE SUPLEX GOD",
+    "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "EXP-R1 manual clips with <20s hooks dominate (median 289 views, 49 count); ultra-short 12-17s clips hit 142 median views with 23 count",
-    "TikTok breakout clips use curiosity-gap hooks (9 of 52 recent posts >500 views); IG zernio clips maintain steady 130 median views with zero throttle",
-    "LIVE-SYNC clips under 20s achieve 219 median views; fresh <24h clips outperform stale rips in YouTube seed drought"
+    "Ultra-short 13-17s clips (142 median) outperform medium 23-35s (276 median) on TikTok/IG; winners GTA-001 (13.7s) and GTA-002 (15.2s) hit 10K+ via fast-loop retention.",
+    "EXP-R1 arm dominates (289 median, 49 clips) with streamer reaction hooks \u2014 top 5 winners all EXP-R1 or EXP-R1+R3, zero flops in this arm.",
+    "Fresh <24h Twitch rips from high-expressivity streamers (xQc, Kai, Jynxzi, Penta) drive cross-platform breakouts; stale clips (>24h) get 0-3 views on YT Shorts per YT_SEED_DROUGHT alert."
   ],
   "avoid_patterns": [
-    "TikTok throttle: 15 consecutive <20-view posts; posting >1/day triggers algorithm suppression and kills reach",
-    "IG low-reach: 3/10 recent Reels stuck <20 views; static hooks and zero shares indicate Send-Test shareability failure",
-    "Recent flops: EXP-R2-GAP and EXP-R2-CLAIM posts hit 1 view each; caption-heavy, stale clips from same streamer fail to launch"
+    "Zernio-automated TikTok clips: 15 consecutive <20 views, recent_10_median=0.0, zernio_median=1.0 vs manual_median=255 \u2014 hard throttle active.",
+    "EXP-R2-GAP/CLAIM arms: 6 flops at 1 view each (GTA-056, 058, 062), median 69-140 \u2014 curiosity-gap/claim hooks fail without streamer reaction anchor.",
+    "Long-form LIVE-SYNC clips >45s (LIVE-006: 47s, 2 views) and hashtag-only hooks (#milestone, #music) \u2014 zero algorithmic traction on any platform."
   ],
-  "hook_style_guidance": "Lead with irony or a curiosity-gap in Frame-1; avoid 'STREAMER MOMENT' phrasing and keep hooks under 7 words to lift scroll-stop and share rate",
-  "daily_brief": "TikTok is in a throttle crisis with 15 consecutive <20-view posts and a 0.0 recent median; cap posting to 1-2/day with 48h cooldown. Instagram shows steady 135 median views but zero shares, indicating send-test shareability failure. The #1 bottleneck is TikTok's consecutive tail stuck; adjust by switching to fresh <24h breakout clips with curiosity-gap hooks and enforcing the cooldown.",
+  "hook_style_guidance": "Lead Frame-1 with streamer name + visceral outcome in 5 words max (e.g., 'XQC LAUNCHED INTO ORBIT BY GTA 6 PHYSICS') \u2014 triggers instant recognition + curiosity gap before 0.5s scroll.",
+  "daily_brief": "TikTok is fully throttled (15 straight <20 views, median 0) \u2014 enforce 48h cooldown and cap at 1 manual clip/day. Instagram flatlines at 135 median with zero shares; pivot all volume to YouTube Shorts using fresh <24h EXP-R1 clips at 15s with streamer-name-first hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
