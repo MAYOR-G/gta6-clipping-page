@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T14:20:38.482547+00:00",
+  "updated_at_utc": "2026-12-22T16:07:57.999199+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
   "recommended_target_sec": 15,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "jynxzi",
-    "xqc",
-    "kaicenat",
+    "shotz",
     "caseoh",
-    "shotz"
+    "jynxzi",
+    "berleezy",
+    "lacy"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -26,7 +26,7 @@
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
     "JASON PLEASE STOP THE CHAOS NOW",
     "KAI CENET PARACHUTE MOMENT GOES WRONG",
-    "XQC GETTING WRECKED IN GTA 6"
+    "THAT HELICOPTER JUST EXPLODED INSTANTLY"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips (142 median) outperform medium 23-35s (276 median) on TikTok/IG; winners GTA-001 (13.7s) and GTA-002 (15.2s) hit 10K+ via fast-loop retention.",
-    "EXP-R1 arm dominates (289 median, 49 clips) with streamer reaction hooks \u2014 top 5 winners all EXP-R1 or EXP-R1+R3, zero flops in this arm.",
-    "Fresh <24h Twitch rips from high-expressivity streamers (xQc, Kai, Jynxzi, Penta) drive cross-platform breakouts; stale clips (>24h) get 0-3 views on YT Shorts per YT_SEED_DROUGHT alert."
+    "13-17s ultra-short clips with streamer-name + specific chaos hooks (e.g., 'ohnepixel lasted three seconds') drive 142 median views and 10K+ breakouts on YT/TT",
+    "EXP-R1 arm (49 clips, 289 median) dominates: raw Twitch reactions <24h old, no captions, 13-22s length, curiosity-gap hooks mentioning streamer + specific fail/win",
+    "Instagram is the only healthy platform (135 median, 0 consecutive stuck) \u2014 zernio and manual parity means original edits + native IG hooks (question-first) sustain reach"
   ],
   "avoid_patterns": [
-    "Zernio-automated TikTok clips: 15 consecutive <20 views, recent_10_median=0.0, zernio_median=1.0 vs manual_median=255 \u2014 hard throttle active.",
-    "EXP-R2-GAP/CLAIM arms: 6 flops at 1 view each (GTA-056, 058, 062), median 69-140 \u2014 curiosity-gap/claim hooks fail without streamer reaction anchor.",
-    "Long-form LIVE-SYNC clips >45s (LIVE-006: 47s, 2 views) and hashtag-only hooks (#milestone, #music) \u2014 zero algorithmic traction on any platform."
+    "EXP-R2-GAP/CLAIM arms (13 clips, 69-140 median) with captions ON and generic 'he did X' hooks \u2014 6 recent flops at 1-2 views across all platforms",
+    "TikTok zernio pipeline dead: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck \u2014 automated clips without human curation get throttled instantly",
+    "YouTube seeding drought: 8/10 recent <20 views, manual median 3 \u2014 stale >24h Twitch clips already ripped by bigger channels kill YT Shorts distribution"
   ],
-  "hook_style_guidance": "Lead Frame-1 with streamer name + visceral outcome in 5 words max (e.g., 'XQC LAUNCHED INTO ORBIT BY GTA 6 PHYSICS') \u2014 triggers instant recognition + curiosity gap before 0.5s scroll.",
-  "daily_brief": "TikTok is fully throttled (15 straight <20 views, median 0) \u2014 enforce 48h cooldown and cap at 1 manual clip/day. Instagram flatlines at 135 median with zero shares; pivot all volume to YouTube Shorts using fresh <24h EXP-R1 clips at 15s with streamer-name-first hooks.",
+  "hook_style_guidance": "Lead Frame-1 with streamer name + specific ironic outcome in 4-7 words; pose implicit question ('how did he fail?') to trigger sends/shares \u2014 zero generic 'moment' or 'reacts' phrasing",
+  "daily_brief": "TikTok is fully throttled (15 straight zeros) and YouTube seeding is dead (8/10 stuck); Instagram is the only viable channel at 135 median. Immediate pivot: 48h TikTok cooldown, cap at 1-2/day manual-only; YT only fresh <24h EXP-R1 clips 13-17s with curiosity-gap hooks; double down on IG native edits with question-first captions.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
