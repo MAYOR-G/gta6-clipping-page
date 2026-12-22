@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-22T00:40:42.574935+00:00",
+  "updated_at_utc": "2026-12-22T00:48:25.398508+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 14,
+  "recommended_target_sec": 16,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LOST IT OVER TINY GTA VI",
-    "KAI CENAT PARACHUTE MOMENT",
-    "HASAN LOSING IT OVER GTA VI",
-    "ZERKAA HULK MISSION CHAOS"
+    "HE LOST CONTROL AT THE BRIDGE",
+    "SHE DID NOT EXPECT THIS JUMP",
+    "HE REACTED BUT TOO LATE",
+    "THE PHYSICS BROKE INSTANTLY"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "#MUSIC GTA6 GTA GAMING FUNNYMOMENTS",
-    "HE DID NOT SURVIVE THAT DROP",
-    "KAI JUST YEETED HIM INTO THE WATER"
+    "KAI JUST YEETED HIM",
+    "HE DID NOT SURVIVE THAT",
+    "GTA 6 PHYSICS ARE"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips with manual edits achieve 289 median views, outperforming auto-zernio by 288x on TikTok",
-    "Hooks featuring 'FAST ONE' or 'DID NOT SURVIVE' generate 3x higher median engagement than standard gameplay descriptions",
-    "YouTube Shorts breakouts require fresh <24h clips with curiosity-gap titles to overcome 8/10 tail stuck under 20 views"
+    "EXP-R1 manual clips with <20s hooks dominate (median 289 views, 49 count); ultra-short 12-17s clips hit 142 median views with 23 count",
+    "TikTok breakout clips use curiosity-gap hooks (9 of 52 recent posts >500 views); IG zernio clips maintain steady 130 median views with zero throttle",
+    "LIVE-SYNC clips under 20s achieve 219 median views; fresh <24h clips outperform stale rips in YouTube seed drought"
   ],
   "avoid_patterns": [
-    "Posting >1 TikTok clip daily triggers throttle crisis; 15 consecutive <20-view posts currently active",
-    "Using zernio auto-upload on Instagram yields 130 median views vs manual 129.5, but zero shares kills reach",
-    "Reposting Twitch clips >24h old guarantees <20 views on YouTube Shorts due to seed drought"
+    "TikTok throttle: 15 consecutive <20-view posts; posting >1/day triggers algorithm suppression and kills reach",
+    "IG low-reach: 3/10 recent Reels stuck <20 views; static hooks and zero shares indicate Send-Test shareability failure",
+    "Recent flops: EXP-R2-GAP and EXP-R2-CLAIM posts hit 1 view each; caption-heavy, stale clips from same streamer fail to launch"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as irony/curiosity-gap statements (4-7 words, ALL-CAPS) that imply a failure or reaction without naming the streamer; test 'DID NOT SURVIVE' vs 'FAST ONE' variants",
-  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts and median=0.0; cap at 1-2/day with 48h cooldown. Instagram median holds at 135.5 but zero shares indicates low sendability. YouTube Shorts needs fresh <24h clips with curiosity-gap titles to break the 8/10 tail stuck under 20 views.",
+  "hook_style_guidance": "Lead with irony or a curiosity-gap in Frame-1; avoid 'STREAMER MOMENT' phrasing and keep hooks under 7 words to lift scroll-stop and share rate",
+  "daily_brief": "TikTok is in a throttle crisis with 15 consecutive <20-view posts and a 0.0 recent median; cap posting to 1-2/day with 48h cooldown. Instagram shows steady 135 median views but zero shares, indicating send-test shareability failure. The #1 bottleneck is TikTok's consecutive tail stuck; adjust by switching to fresh <24h breakout clips with curiosity-gap hooks and enforcing the cooldown.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
