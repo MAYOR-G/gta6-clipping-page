@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-23T06:15:18.590521+00:00",
+  "updated_at_utc": "2026-12-23T14:03:38.023958+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 19,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
+    "caseoh",
     "jynxzi",
-    "xqc",
-    "kaicenat",
-    "shotz",
-    "caseoh"
+    "berleezy",
+    "lacy",
+    "xqc"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,9 +24,9 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CHAOS",
-    "XQC GETTING WRECKED BY GTA 6 PHYSICS",
-    "THAT HELICOPTER JUST EXPLODED OUT OF NOWHERE"
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "GTA 6 PHYSICS JUST BROKE HIM",
+    "HE DID NOT SURVIVE THAT DROP"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "18-22s clips deliver 3x median views (449) vs ultra-short 12-17s (142) \u2014 the sweet spot for narrative payoff before scroll-away",
-    "EXP-R1 (streamer reaction + ironic hook) dominates with 289 median across 49 clips; EXP-R2-GAP/CLAIM experiments collapse to 69/140 median \u2014 stop testing gap/claim formats",
-    "Fresh <24h Twitch rips from top reactors (xQc, Kai, Jynxzi) drive cross-platform breakouts; stale clips already clipped by bigger channels get throttled to 0-3 views on YT/TikTok"
+    "13-17s ultra-short clips (median 142) with streamer-name + specific fail hooks (e.g., 'he lasted three seconds on that bridge') drive cross-platform breakouts; GTA-001 hit 10.2k total views at 13.71s.",
+    "EXP-R1 arm (49 clips, median 289) consistently outperforms EXP-R2 variants (medians 69-140); top 6 winners all use EXP-R1 or EXP-R1+EXP-R3.",
+    "Fresh <24h Twitch rips from high-react streamers (penta median 875, caseoh 708, jynxzi 584) beat stale clips; YouTube Shorts alert confirms >24h clips get seeded poorly."
   ],
   "avoid_patterns": [
-    "TikTok throttle crisis: 15 consecutive <20-view posts (recent median 0.0) \u2014 enforce 48h cooldown, cap at 1-2/day, only post confirmed fresh breakouts",
-    "EXP-R2-GAP/CLAIM hooks ('kai just yeeted him', 'he did not survive', 'suplex god') produce 1-view flops across all platforms \u2014 kill this experiment arm immediately",
-    "YouTube seed drought: 8/10 recent Shorts stuck <20 views \u2014 avoid >24h old Twitch clips already ripped by major channels; use fresh <24h breakouts only"
+    "TikTok throttle crisis: 15 consecutive <20-view posts (recent median 0.0), zernio median 1.0 vs manual 255 \u2014 stop all zernio TikTok posts immediately, enforce 48h cooldown, cap at 1-2 manual/day.",
+    "EXP-R2-GAP/CLAIM arms producing 1-view flops across all platforms (GTA-056, 058, 062: 1 view each); captions + gap/claim hooks kill reach.",
+    "YouTube Shorts seed drought: 8/10 recent stuck <20 views, manual median only 3; avoid >24h clips already ripped by bigger channels, use fresh breakout clips at 13-17s with curiosity-gap titles."
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific visual stakes (time, physics, failure) \u2014 zero streamer-name-first openings, zero generic hype words",
-  "daily_brief": "TikTok is fully throttled (15 straight zeros) and YouTube shorts are seeding at 3 views median \u2014 the bottleneck is stale clip sourcing. Next drop: only 1-2 fresh <24h EXP-R1 clips at 18-19s from penta/jynxzi/xQc, zero TikTok posts until cooldown clears.",
+  "hook_style_guidance": "Lead Frame-1 with streamer name + visceral fail outcome in 4-7 words; zero filler, zero hashtags, zero 'moment' \u2014 curiosity gap must resolve in first 0.5s.",
+  "daily_brief": "TikTok is fully throttled (15 straight <20 views, zernio dead at 1 median) \u2014 pause zernio, cap manual at 1-2/day after 48h cooldown. YouTube Shorts seed drought (8/10 stuck <20) demands fresh <24h breakout clips at 13-17s with curiosity-gap titles; pivot all volume to Instagram Reels (stable 135 median, zernio working) and high-react streamers like penta and caseoh.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
