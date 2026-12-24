@@ -1143,9 +1143,16 @@
             "GTA-069"
           ],
           "note": "GTA-070 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-069)."
+        },
+        {
+          "at_utc": "2026-12-24T16:12:17.104313+00:00",
+          "slot_label": "09:37 WAT (Primary)",
+          "status": "partial",
+          "added_posts": [],
+          "note": "Delivered 0 clip(s)"
         }
       ],
-      "updated_at_utc": "2026-12-23T23:06:34.412874+00:00"
+      "updated_at_utc": "2026-12-24T16:12:17.104300+00:00"
     }
   }
 }
