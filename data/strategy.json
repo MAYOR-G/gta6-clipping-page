@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-23T23:13:20.353301+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-24T06:23:04.435353+00:00",
+  "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
   "daily_cap_by_platform": {
@@ -11,10 +11,10 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
-    "berleezy",
+    "xqc",
+    "caseoh",
+    "shotz",
     "lacy"
   ],
   "platform_alerts": [
@@ -23,30 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE LASTED THREE SECONDS",
+    "SHE DID NOT SIGN UP",
+    "KAI LOST IT OVER THIS",
+    "HASAN LOSING IT OVER"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "#MILESTONE",
+    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS #SHORTS",
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (142 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "Ultra-short 12-17s clips with manual edits achieve 289 median views (EXP-R1 median), outperforming zernio's 1.0 median on TikTok",
+    "Hooks featuring 'loses it over', 'did not survive', or 'parachute moment' drive breakouts; curiosity-gap phrasing beats generic descriptions",
+    "YouTube Shorts require fresh <24h clips (13-17s) with curiosity-gap titles to overcome 8/10 recent <20-view stagnation"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "Posting >1 TikTok clip per day risks throttle; 15 consecutive <20-view posts triggers algorithmic suppression",
+    "Using zernio auto-upload on TikTok yields 1.0 median views; manual curation is essential for performance",
+    "Repurposing Twitch clips older than 24h on YouTube Shorts guarantees <20 views due to stale content penalty"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Write Frame-1 hooks as 4-7 word ALL-CAPS curiosity gaps (e.g., 'HE LASTED THREE SECONDS') avoiding 'STREAMER MOMENT' and profanity to maximize scroll-stop and share rate",
+  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts and a 0.0 recent median; enforce 48h cooldown and cap at 1-2 daily posts. Instagram Reels median sits at 135.5 with 3/10 stuck under 20 views, so focus on send-test shareability and originality. The #1 bottleneck is TikTok's algorithmic suppression from overposting; adjust by halving TikTok volume and shifting budget to Instagram's higher median performance.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
