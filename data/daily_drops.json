@@ -1150,9 +1150,16 @@
           "status": "partial",
           "added_posts": [],
           "note": "Delivered 0 clip(s)"
+        },
+        {
+          "at_utc": "2026-12-24T18:03:43.657022+00:00",
+          "slot_label": "12:17 WAT (Backup 1)",
+          "status": "partial",
+          "added_posts": [],
+          "note": "GTA-070 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-069).; GTA-070 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-069)."
         }
       ],
-      "updated_at_utc": "2026-12-24T16:12:17.104300+00:00"
+      "updated_at_utc": "2026-12-24T18:03:43.657005+00:00"
     }
   }
 }

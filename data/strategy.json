@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-24T15:54:53.387643+00:00",
+  "updated_at_utc": "2026-12-24T17:49:01.879533+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 14,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -13,8 +13,8 @@
     "penta",
     "jynxzi",
     "xqc",
-    "caseoh",
     "shotz",
+    "caseoh",
     "lacy"
   ],
   "platform_alerts": [
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED 3 SECONDS ON THAT BRIDGE",
-    "SHE DID NOT SIGN UP FOR THAT JUMP",
-    "KAI CENAT JUST PULLED A FAST ONE",
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "DARKVIPER CANT HANDLE THIS MOVEMENT",
+    "KAI CENAT GTA 6 PARACHUTE MOMENT",
     "HASAN LOSING IT OVER GTA VI"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS #SHORTS",
-    "OHNEPIXEL JUST SAW THIS IN GTA 6",
-    "DARKVIPER CANT HANDLE THIS MOVEMENT"
+    "HE DID NOT SURVIVE THAT DROP",
+    "GTA 6 PHYSICS ARE ACTUALLY INSANE",
+    "HE CALLED HIMSELF THE SUPLEX GOD"
   ],
   "winning_patterns": [
-    "13-17s ultra-short clips with EXP-R1 hooks median 289 views dominate engagement",
-    "manual uploads outperform zernio by 200x on TikTok (255 vs 1 median views) triggering platform throttle",
-    "fresh <24h clips with curiosity-gap hooks achieve 3.5x higher median than stale rips"
+    "Ultra-short 12-17s clips with manual hooks dominate (median 289 views vs 150 for 12-22s)",
+    "Breakout clips use curiosity-gap hooks (e.g. 'HE LASTED THREE SECONDS ON THAT BRIDGE') driving 10x+ higher views than zernio auto-tags",
+    "Instagram Reels underperform with zernio (median 130) vs manual optimization; originality ladder and shareability fixes needed"
   ],
   "avoid_patterns": [
-    "posting >1 TikTok clip daily triggers 48h throttle; 15 consecutive stuck under 20 views already active",
-    "using zernio auto-upload on TikTok yields 1-view median; manual upload required for recovery",
-    "reposting Twitch clips older than 24h results in <20 view stagnation across all platforms"
+    "Posting >1 TikTok clip per 48h triggers throttle crisis (15 consecutive stuck <20 views)",
+    "Using zernio auto-tags on Instagram without manual Send-Test shareability optimization (3/10 recent stuck <20 views)",
+    "Ripping Twitch clips older than 24h for YouTube Shorts (8/10 recent stuck <20 views, seed drought active)"
   ],
-  "hook_style_guidance": "craft 4-7 word ALL-CAPS Frame-1 hooks using irony or curiosity gaps; avoid profanity and 'STREAMER MOMENT' tags to maximize scroll-stop and share rate",
-  "daily_brief": "TikTok is in throttle crisis with 15 consecutive posts stuck under 20 views; enforce 48h cooldown and cap at 1-2 clips daily. Instagram median sits at 135.5 views with zero shares, so focus on send-test shareability and originality hooks for the next drop.",
+  "hook_style_guidance": "Write Frame-1 hooks as 4-7 word ALL-CAPS curiosity gaps (e.g. 'WHY DID HE QUIT?') avoiding streamer names and profanity; test manual hooks over zernio auto-tags to lift share rate",
+  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts; cap at 1-2 clips daily with 48h cooldown. Instagram Reels median is 135.5 but 3/10 recent are stuck <20 views requiring originality ladder fixes. Next drop must use ultra-short 12-17s manual hooks under 19 seconds to break the tail.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
