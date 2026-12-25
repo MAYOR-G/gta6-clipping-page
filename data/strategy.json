@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:25:59.237814+00:00",
+  "updated_at_utc": "2026-12-25T15:57:53.089256+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
@@ -13,8 +13,8 @@
     "penta",
     "jynxzi",
     "xqc",
-    "caseoh",
     "shotz",
+    "caseoh",
     "lacy"
   ],
   "platform_alerts": [
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "OHNEPXEL JUST SAW THIS",
-    "DARKVIPER CANNOT HANDLE",
+    "HE LASTED THREE SECONDS",
+    "SHE DID NOT SIGN UP",
     "KAI CENAT PARACHUTE",
     "HASAN LOSING IT OVER"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "JUST YEETED HIM",
-    "HE DID NOT SURVIVE",
-    "PHYSICS ARE ACTUALLY"
+    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS #SHORTS",
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP"
   ],
   "winning_patterns": [
-    "EXP-R1 manual clips 13-23s with zero captions dominate; median 289 views vs 69 for gap-experiments",
-    "TikTok breakouts use 4-7 word curiosity hooks (e.g., 'OHNEPXEL JUST SAW THIS') with manual boost; zernio posts stagnate at median 1 view",
-    "YouTube Shorts 13-17s length with curiosity-gap titles outperform stale rips; recent median only 3.5 views"
+    "EXP-R1 manual clips 13-23s with zero captions dominate (median 289 views, 49 count); hooks like 'kai cenat gta 6 parachute moment' drive shares",
+    "ultra_short 12-17s clips achieve 142 median views with high share velocity; prioritize 13-17s length for fast-loop retention across all platforms",
+    "tiktok breakout clips (9 x 500+ views) use manual hooks with expressive streamer reactions; zernio-automated clips stagnate at median 1 view"
   ],
   "avoid_patterns": [
-    "Posting >1 TikTok clip daily triggers throttle; 15 consecutive <20-view posts require 48h cooldown",
-    "Using zernio automation on TikTok yields median 1 view; manual posting essential for breakouts",
-    "Re-uploading Twitch clips >24h old or using generic hooks yields near-zero views across all platforms"
+    "posting >1 tiktok clip/day: 15 consecutive <20-view posts (consecutive_tail_stuck: 15, median=0.0) triggers throttle; enforce 48h cooldown",
+    "using zernio automation on tiktok/ig: zernio_median 1.0 vs manual_median 129.5-255.0; auto-clips fail to break 20 views",
+    "reposting twitch clips >24h old: YT_SEED_DROUGHT active (8/10 stuck <20); use only fresh <24h breakout clips to avoid algorithm fatigue"
   ],
-  "hook_style_guidance": "Write 4-7 word ALL-CAPS Frame-1 hooks that create immediate curiosity gaps; avoid profanity and 'STREAMER MOMENT' suffixes; prioritize irony over description",
-  "daily_brief": "TikTok is in a throttle crisis with 15 consecutive <20-view posts and a recent median of 0.0; Instagram Reels median is healthy at 135.5 but has zero shares indicating low sendability. Immediately cap TikTok posts to 1-2 per day with 48h cooldowns and switch to manual posting only, using 13-17s ultra-short clips with curiosity-gap hooks.",
+  "hook_style_guidance": "Write Frame-1 hooks as ALL-CAPS 4-7 word curiosity gaps (e.g., 'HE LASTED THREE SECONDS') \u2014 avoid streamer names, profanity, and hashtags to maximize 0.5s scroll-stop and share rate",
+  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts and median 0.0 views; enforce 48h cooldown and cap at 1-2 clips daily. Instagram median sits at 135.5 but 3/10 recent reels stuck under 20 views with zero shares, so focus on originality ladder hooks and send-test shareability. Next drop must use fresh <24h EXP-R1 manual clips in the 13-17s window with ALL-CAPS Frame-1 curiosity hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
