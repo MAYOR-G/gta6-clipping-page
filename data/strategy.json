@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T22:59:16.335965+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-25T06:25:59.237814+00:00",
+  "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
   "recommended_target_sec": 17,
   "daily_cap_by_platform": {
@@ -11,10 +11,10 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
-    "berleezy",
+    "xqc",
+    "caseoh",
+    "shotz",
     "lacy"
   ],
   "platform_alerts": [
@@ -23,30 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "OHNEPXEL JUST SAW THIS",
+    "DARKVIPER CANNOT HANDLE",
+    "KAI CENAT PARACHUTE",
+    "HASAN LOSING IT OVER"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "#MILESTONE",
+    "JUST YEETED HIM",
+    "HE DID NOT SURVIVE",
+    "PHYSICS ARE ACTUALLY"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (142 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "EXP-R1 manual clips 13-23s with zero captions dominate; median 289 views vs 69 for gap-experiments",
+    "TikTok breakouts use 4-7 word curiosity hooks (e.g., 'OHNEPXEL JUST SAW THIS') with manual boost; zernio posts stagnate at median 1 view",
+    "YouTube Shorts 13-17s length with curiosity-gap titles outperform stale rips; recent median only 3.5 views"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "Posting >1 TikTok clip daily triggers throttle; 15 consecutive <20-view posts require 48h cooldown",
+    "Using zernio automation on TikTok yields median 1 view; manual posting essential for breakouts",
+    "Re-uploading Twitch clips >24h old or using generic hooks yields near-zero views across all platforms"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Write 4-7 word ALL-CAPS Frame-1 hooks that create immediate curiosity gaps; avoid profanity and 'STREAMER MOMENT' suffixes; prioritize irony over description",
+  "daily_brief": "TikTok is in a throttle crisis with 15 consecutive <20-view posts and a recent median of 0.0; Instagram Reels median is healthy at 135.5 but has zero shares indicating low sendability. Immediately cap TikTok posts to 1-2 per day with 48h cooldowns and switch to manual posting only, using 13-17s ultra-short clips with curiosity-gap hooks.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
