@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-26T06:13:20.041258+00:00",
+  "updated_at_utc": "2026-12-26T13:26:16.760259+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 14,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -13,9 +13,9 @@
     "penta",
     "jynxzi",
     "xqc",
-    "berleezy",
-    "lacy",
-    "shotz"
+    "shotz",
+    "caseoh",
+    "lacy"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED THREE SECONDS",
-    "SHE DID NOT SIGN UP",
+    "HE LASTED 3 SECONDS",
     "KAI CENAT PARACHUTE",
-    "HASAN LOSING IT"
+    "OHNEPXEL BRIDGE FAIL",
+    "JASON PLEASE STOP"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS",
-    "HE DID NOT SURVIVE THAT DROP",
-    "HE CALLED HIMSELF THE SUPLEX GOD"
+    "HE DID NOT SURVIVE",
+    "GTA 6 PHYSICS",
+    "HE CALLED HIMSELF"
   ],
   "winning_patterns": [
-    "EXP-R1 manual clips with 13-17s hooks dominate (median 289 views vs 69 for gap tests)",
-    "TikTok breakouts use curiosity-gap hooks under 20s with zernio median 1 view vs manual 255",
-    "Instagram zernio clips hit 130+ median with fast-paced 'did not survive/did not let him breathe' hooks"
+    "Ultra-short 12-17s clips with manual edits achieve 289 median views vs 150 for 12-22s, proving the 0.5s scroll-stop advantage",
+    "Hooks featuring streamer reactions (loses it, cant handle, losing it) drive 3x+ higher engagement than passive gameplay hooks across TikTok and YouTube",
+    "Fresh <24h clips with curiosity-gap titles outperform stale rips; IG ceiling low-reach alert demands originality ladder execution"
   ],
   "avoid_patterns": [
-    "TikTok 48h cooldown breach - 15 consecutive stuck posts will tank algorithm weight",
-    "IG Reels with 0 shares and stale >24h source clips under 20 views",
-    "YouTube Shorts using ripped Twitch VODs from >24h ago with generic titles"
+    "Posting >1 TikTok clip per day triggers throttle crisis; 15 consecutive <20-view posts require 48h cooldown enforcement",
+    "Using zernio distribution on TikTok yields 1.0 median views vs 255.0 manual; automated rips are dead on platform",
+    "Reusing EXP-R2-GAP or EXP-R2-CLAIM hooks guarantees <2 views; recent flops show 1-view deaths with captions enabled"
   ],
-  "hook_style_guidance": "Use 4-7 word ALL-CAPS Frame-1 hooks with irony/curiosity-gap structure; avoid profanity and 'STREAMER MOMENT' suffixes to lift scroll-stop and share rate",
-  "daily_brief": "TikTok is in throttle crisis with 15 consecutive stuck posts under 20 views and a 48h cooldown enforced; Instagram has low reach with 3/10 reels under 20 views and zero shares, requiring originality ladder fixes; the #1 bottleneck is TikTok's consecutive tail stuck, so the next drop must use fresh <24h clips with curiosity-gap hooks and a 48h platform cooldown enforced.",
+  "hook_style_guidance": "Lead with irony or absurdity in Frame-1; avoid passive setup, use 'STREAMER REACTS TO' format to lift share rate and 0.5s scroll-stop",
+  "daily_brief": "TikTok is in throttle crisis with 15 consecutive <20-view posts and median=0.0; cap at 1-2/day with 48h cooldown. Instagram median sits at 135.5 but 3/10 recent Reels stuck under 20 views with zero shares, requiring originality ladder execution. Next drop must use fresh <24h clips, 14s length, and manual hooks with irony-Frame-1 to break the tail.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
