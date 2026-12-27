@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T15:38:12.455043+00:00",
+  "updated_at_utc": "2026-12-27T22:27:48.348855+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
   "recommended_target_sec": 14,
@@ -13,9 +13,9 @@
     "penta",
     "jynxzi",
     "xqc",
-    "berleezy",
-    "lacy",
-    "shotz"
+    "shotz",
+    "caseoh",
+    "lacy"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED 3 SECONDS ON THAT BRIDGE",
-    "SHE DID NOT SIGN UP FOR THAT JUMP",
-    "KAI CENAT JUST PULLED A FAST ONE",
-    "AVERAGE JASON MOMENT IN GTA 6"
+    "HE LASTED THREE SECONDS",
+    "KAI CENAT PARACHUTE",
+    "OHNEPXEL JUST SAW THIS",
+    "HASAN LOSING IT OVER"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
-    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS",
-    "KAI JUST YEETED HIM INTO THE WATER",
-    "HE DID NOT SURVIVE THAT DROP"
+    "#FUNNYMOMENTS",
+    "HE DID NOT SURVIVE",
+    "GTA 6 PHYSICS ARE"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips with EXP-R1 hooks dominate with 289 median views vs 150 for 12-22s",
-    "Manual uploads crush zernio automation on TikTok (255 vs 1 median) and YouTube (3 vs null)",
-    "Breakout 500+ clips rely on curiosity-gap hooks without streamer names, driving cross-platform shares"
+    "Ultra-short 12-17s clips with manual edits achieve 289 median views vs 150 for 12-22s, proving the fast-loop advantage",
+    "Hooks featuring streamer rage/loss reactions ('ohnepixel just saw this', 'hasan losing it') drive the highest engagement across TikTok and Instagram",
+    "Fresh <24h clips with curiosity-gap titles outperform stale rips; 3/10 YouTube Shorts stuck under 20 views demands new source material"
   ],
   "avoid_patterns": [
-    "Posting >1 TikTok clip daily triggers throttle crisis (15 consecutive stuck <20-view posts)",
-    "Using zernio automation on TikTok yields 1-view medians, kill organic reach immediately",
-    "Reposting Twitch clips older than 24h causes YouTube Shorts seed drought (8/10 stuck <20 views)"
+    "Posting more than 2 TikTok clips daily triggers the throttle crisis; 15 consecutive <20-view posts requires a 48h cooldown",
+    "Using zernio-sourced clips on Instagram yields sub-130 median views with 0 shares; originality ladder and send-test shareability are mandatory",
+    "Reposting Twitch clips older than 24h on YouTube Shorts guarantees the seed drought; 8/10 recent posts stuck under 20 views"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as 4-7 word ALL-CAPS curiosity gaps about the ACTION, NOT the streamer. Irony and 'what happens next' drive scroll-stop and shares.",
-  "daily_brief": "TikTok is in throttle crisis with 15 consecutive stuck <20-view posts and a 0.0 recent median - enforce 48h cooldown and cap at 1-2/day. Instagram median sits at 135.5 but has 3/10 recent stuck under 20 views with zero shares, so focus on send-test shareability and originality ladders. The #1 bottleneck is TikTok's algorithmic penalty from over-posting; adjust by halving daily volume and prioritizing manual uploads with fresh <24h breakout clips.",
+  "hook_style_guidance": "Write Frame-1 hooks as irony or curiosity-gap statements (4-7 words, ALL-CAPS) that imply a failure or reaction without naming the streamer; avoid 'STREAMER MOMENT' and profanity to maximize shareability",
+  "daily_brief": "TikTok is in a throttle crisis with 15 consecutive <20-view posts and a 48h cooldown enforced; Instagram Reels median sits at 135.5 but has 0 shares, requiring originality ladder fixes. The #1 bottleneck is TikTok's recent_health tail, so the next drop must use a fresh <24h clip, 14s length, and an irony-gap hook to break the cycle.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
