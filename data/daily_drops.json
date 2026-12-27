@@ -1252,6 +1252,30 @@
         }
       ],
       "updated_at_utc": "2026-12-26T22:02:46.821966+00:00"
+    },
+    "2026-12-27": {
+      "date_wat": "2026-12-27",
+      "status": "completed",
+      "clips_delivered": 2,
+      "target_clips": 2,
+      "post_ids": [
+        "GTA-070",
+        "GTA-071"
+      ],
+      "slot_used": "09:37 WAT (Primary)",
+      "attempts": [
+        {
+          "at_utc": "2026-12-27T15:56:58.030119+00:00",
+          "slot_label": "09:37 WAT (Primary)",
+          "status": "completed",
+          "added_posts": [
+            "GTA-070",
+            "GTA-071"
+          ],
+          "note": "Delivered 2 clip(s)"
+        }
+      ],
+      "updated_at_utc": "2026-12-27T15:56:58.030112+00:00"
     }
   }
 }

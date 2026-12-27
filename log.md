@@ -1226,6 +1226,42 @@ Every published/queued clip AND every rejected scout candidate is logged here so
 
 ---
 
+
+### GTA-070 — @caseoh_ (Stream Clipper 13.3s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-27 19:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 13.30s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 7/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `HE THOUGHT HE WAS FAST ENOUGH`
+- **YouTube Shorts Title:** `HE THOUGHT HE WAS FAST ENOUGH IN GTA 6`
+- **Punchline:** `ZERO CHILL`
+- **Source URL & Created At:** `https://www.twitch.tv/caseoh_/clip/ExuberantSuccessfulMetalBlargNaut-S_1xtXOOPLbtMiO3` (2026-12-26T18:49:24Z)
+- **Credit:** `@caseoh_ (Twitch)`
+- **Proof Frame:** `proofs/GTA-070_proof.png`
+- **Send Test:** send to your friend who thinks they're a GTA 6 pro: bro he actually said he pulled a muscle
+- **IG First Comment:** `be honest how fast did you rage quit after this?`
+
+---
+
+
+### GTA-071 — @kaicenat (Stream Clipper 11.1s)
+- **Status:** Cut & Delivered to Telegram
+- **Recommended Slot (WAT):** `2026-12-28 01:30 WAT`
+- **Platforms:** instagram, tiktok, youtube
+- **Duration:** 11.13s (1080x1920, 30 fps) | **Captions:** kinetic word-synced
+- **Stranger Score:** 9/10 | **Signals:** twitch_clip_views, audio_peak
+- **Hook (Frame 1):** `HE LASTED 3 SECONDS ON THAT SPIDER-MAN`
+- **YouTube Shorts Title:** `HE LASTED 3 SECONDS ON THAT SPIDER-MAN HELMET IN GTA 6`
+- **Punchline:** `INSTANT KARMA`
+- **Source URL & Created At:** `https://www.twitch.tv/kaicenat/clip/FrailBenevolentOkapiWOOP-JwAOE7rOAM_0yVP7` (2026-12-27T04:02:20Z)
+- **Credit:** `@kaicenat (Twitch)`
+- **Proof Frame:** `proofs/GTA-071_proof.png`
+- **Send Test:** Send to your friend who loves GTA 6 stunts: bro this is literally you
+- **IG First Comment:** `Be honest, how fast would you wear that helmet while driving?`
+
+---
+
 ## Scout Rejects Log
 
 *(Record rejected candidates with URL/ID and reason so the 2-hour routine skips them immediately.)*

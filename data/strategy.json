@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-27T13:37:30.881405+00:00",
+  "updated_at_utc": "2026-12-27T15:38:12.455043+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 14,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -13,9 +13,9 @@
     "penta",
     "jynxzi",
     "xqc",
-    "shotz",
-    "caseoh",
-    "lacy"
+    "berleezy",
+    "lacy",
+    "shotz"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "KAI CENAT PARACHUTE MOMENT",
-    "HASAN LOSING IT OVER GTA VI",
-    "DARKVIPER CANT HANDLE THIS MOVEMENT"
+    "HE LASTED 3 SECONDS ON THAT BRIDGE",
+    "SHE DID NOT SIGN UP FOR THAT JUMP",
+    "KAI CENAT JUST PULLED A FAST ONE",
+    "AVERAGE JASON MOMENT IN GTA 6"
   ],
   "banned_hook_patterns": [
     "#MILESTONE",
     "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS",
-    "HE DID NOT SURVIVE THAT DROP",
-    "HE CALLED HIMSELF THE SUPLEX GOD"
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP"
   ],
   "winning_patterns": [
-    "EXP-R1 manual clips 13-23s with zero captions dominate; median 289 views vs 69 for gap-experiments",
-    "TikTok breakout hooks use curiosity-gap phrasing ('ohnepixel just saw this') yielding 2-3x median vs zernio auto-tags",
-    "YouTube Shorts require fresh <24h source material; stale rips achieve 3 median views vs 3.5 for fresh breaks"
+    "Ultra-short 12-17s clips with EXP-R1 hooks dominate with 289 median views vs 150 for 12-22s",
+    "Manual uploads crush zernio automation on TikTok (255 vs 1 median) and YouTube (3 vs null)",
+    "Breakout 500+ clips rely on curiosity-gap hooks without streamer names, driving cross-platform shares"
   ],
   "avoid_patterns": [
-    "Posting >1 TikTok clip daily triggers throttle; 15 consecutive <20-view posts observed",
-    "Using zernio auto-tagging on IG Reels yields 130 median views vs 129.5 manual; no algorithmic advantage",
-    "Repurposing Twitch clips >24h old for YouTube Shorts results in <20-view stagnation"
+    "Posting >1 TikTok clip daily triggers throttle crisis (15 consecutive stuck <20-view posts)",
+    "Using zernio automation on TikTok yields 1-view medians, kill organic reach immediately",
+    "Reposting Twitch clips older than 24h causes YouTube Shorts seed drought (8/10 stuck <20 views)"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as 4-7 word ALL-CAPS curiosity gaps referencing specific in-game actions; avoid 'STREAMER MOMENT' suffixes and profanity to maximize shareability",
-  "daily_brief": "TikTok is under active throttle with 15 consecutive <20-view posts and a 48h cooldown enforced; Instagram Reels median sits at 135.5 but total shares remain zero, indicating low sendability. Next drop must use fresh <24h source material, 17s max duration, and a curiosity-gap Frame-1 hook to break the tail.",
+  "hook_style_guidance": "Write Frame-1 hooks as 4-7 word ALL-CAPS curiosity gaps about the ACTION, NOT the streamer. Irony and 'what happens next' drive scroll-stop and shares.",
+  "daily_brief": "TikTok is in throttle crisis with 15 consecutive stuck <20-view posts and a 0.0 recent median - enforce 48h cooldown and cap at 1-2/day. Instagram median sits at 135.5 but has 3/10 recent stuck under 20 views with zero shares, so focus on send-test shareability and originality ladders. The #1 bottleneck is TikTok's algorithmic penalty from over-posting; adjust by halving daily volume and prioritizing manual uploads with fresh <24h breakout clips.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
