@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T19:25:36.988249+00:00",
+  "updated_at_utc": "2026-12-28T21:34:10.659147+00:00",
   "model_used": "nvidia/nemotron-3.5-lightning:free",
   "min_virality_score": 8,
   "recommended_target_sec": 14,
@@ -13,9 +13,9 @@
     "penta",
     "jynxzi",
     "xqc",
-    "caseoh",
-    "shotz",
-    "lacy"
+    "berleezy",
+    "lacy",
+    "shotz"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -23,29 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE LASTED THREE SECONDS",
-    "KAI CENAT PARACHUTE",
-    "DARKVIPER LOSING IT",
-    "OHNEPXEL REACTS"
+    "HE LASTED 3 SECONDS ON THAT BRIDGE",
+    "SHE DID NOT SIGN UP FOR THAT JUMP",
+    "KAI CENAT LOST IT OVER TINY GTA VI",
+    "HASAN LOSING IT OVER GTA VI"
   ],
   "banned_hook_patterns": [
-    "HE DID NOT SURVIVE",
-    "HE CALLED HIMSELF",
     "#MILESTONE",
-    "#MUSIC #GTA6"
+    "#MUSIC #GTA6 #GTA #GAMING #FUNNYMOMENTS",
+    "OHNEPIXEL JUST SAW THIS IN GTA 6",
+    "DARKVIPER CANT HANDLE THIS MOVEMENT"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips with EXP-R1 hooks dominate with 142 median views vs 449 for 18-22s, proving fast-loops win on mobile feeds",
-    "Manual uploads crush zernio distribution across all platforms (TikTok manual median 255 vs zernio 1; IG manual 129.5 vs zernio 130; YouTube manual 3 vs zernio null), proving direct control beats algorithmic push",
-    "Breakout hooks featuring elite streamers (DarkViper, Zerkaa, Kai Cenat) drive 379-948 views, proving curiosity-gap titles with recognizable names outperform generic streamer tags"
+    "13-17s ultra-shorts with curiosity-gap hooks dominate (median 449 views vs 150 for 12-22s)",
+    "manual uploads outperform zernio by 255x on TikTok (manual_median 255 vs zernio_median 1.0)",
+    "LIVE-SYNC clips under 24h old with fresh breakout content seed 3x higher views than stale rips"
   ],
   "avoid_patterns": [
-    "Posting >1 TikTok clip per day triggers throttle crisis - 15 consecutive stuck posts with 0 median views mandates strict 48h cooldowns",
-    "Using zernio distribution on TikTok guarantees <20 views - recent 5 samples show 0 views across 4 zernio posts, manual only post gets 2 views",
-    "Reposting Twitch clips older than 24h fails on YouTube Shorts - 8/10 recent stuck under 20 views requires fresh <24h breakout content"
+    "TikTok throttle: 15 consecutive stuck posts <20 views forces 48h cooldown; posting >2/day tanks reach",
+    "IG ceiling: 3/10 recent reels stuck under 20 views with 0 total shares indicates send-test failure",
+    "Recent flops: EXP-R2-GAP and EXP-R2-CLAIM posts with captions hit 1 view; captions currently suppress virality"
   ],
-  "hook_style_guidance": "Write Frame-1 hooks as ALL-CAPS 4-7 word curiosity gaps featuring elite streamer names or impossible outcomes; avoid profanity and 'STREAMER MOMENT' tags to maximize scroll-stop and share rate",
-  "daily_brief": "TikTok is in throttle crisis with 15 consecutive stuck posts and 0 median views - enforce 48h cooldown and cap at 1-2/day. Instagram median sits at 135.5 but 3/10 recent Reels under 20 views signals low reach risk requiring originality ladder optimization. YouTube needs fresh <24h breakout clips at 13-17s length to escape the 8/10 stuck under 20 view drought.",
+  "hook_style_guidance": "Lead with irony or physical consequence in first 3 words; avoid 'STREAMER MOMENT' prefix and all-lowercase hooks to lift scroll-stop and share rate",
+  "daily_brief": "TikTok is in throttle crisis with 15 consecutive stuck posts under 20 views and a 48h cooldown enforced; Instagram has low reach with 3/10 reels stuck under 20 views and zero shares, requiring originality ladder fixes; the #1 bottleneck is TikTok's consecutive tail stuck, so the next drop must use a fresh <24h breakout clip under 19s with a curiosity-gap hook to bypass the algorithm freeze.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
