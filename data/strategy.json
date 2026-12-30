@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-29T23:42:28.331179+00:00",
-  "model_used": "deterministic-analytics",
+  "updated_at_utc": "2026-12-30T06:48:59.604703+00:00",
+  "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 17,
+  "recommended_target_sec": 18,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -23,30 +23,29 @@
     "YT_SEED_DROUGHT: 8/10 recent YT Shorts stuck <20 views. Avoid stale >24h Twitch clips already ripped by bigger channels; use fresh <24h breakout clips, 13-17s length, and curiosity-gap titles."
   ],
   "winning_hook_examples": [
-    "HE PROMISED CHAT NO MORE CRASHING",
-    "LASTED 3 SECONDS ON THAT BRIDGE",
-    "GTA 6 COPS DID NOT LET THAT SLIDE",
-    "BRO THOUGHT HE ESCAPED THE COPS"
+    "HE LASTED THREE SECONDS ON THAT BRIDGE",
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENET PARACHUTE MOMENT GOES WRONG",
+    "THAT HELICOPTER JUST EXPLODED OUT OF NOWHERE"
   ],
   "banned_hook_patterns": [
-    "STREAMER GTA 6 MOMENT",
-    "STREAMER TRUCK FLIPS OVER",
-    "STREAMER CHARACTER FALLS",
-    "XQC VAN CHAOS",
-    "PROFANITY IN OVERLAYS OR CAPTIONS"
+    "KAI JUST YEETED HIM INTO THE WATER",
+    "HE DID NOT SURVIVE THAT DROP",
+    "HE CALLED HIMSELF THE SUPLEX GOD",
+    "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "Ultra-short 12-17s clips (142 median) beat 23-35s builds (276.0 median) by driving higher completion & looping.",
-    "Tension/irony hooks naming a specific failed promise or immediate disaster outperform literal 'STREAMER DOES X' descriptions across all 3 apps.",
-    "Fresh <24h breakout clips (150-80k Twitch views) avoid YouTube Shorts duplicate-footage suppression from saturated 7-day-old clips."
+    "18-22s clips median 449 views vs 142 for 12-17s \u2014 the extra 4-5s lets reaction + payoff breathe without losing loop speed",
+    "EXP-R1 (baseline clip) median 289 across 49 posts; EXP-R2-GAP/CLAIM medians 69/140 \u2014 curiosity-gap overlays actively suppress reach vs raw streamer moment",
+    "TikTok manual median 255 vs Zernio median 1.0 \u2014 human curation beats auto-clip 255x; every breakout on TT (9x 500+) was manual"
   ],
   "avoid_patterns": [
-    "Never flood >2 posts/day on TikTok or IG via Zernio; the 8/day backlog burst triggered 14 consecutive 0-3 view TikTok posts.",
-    "Reject descriptive 'STREAMER GTA 6 MOMENT' hooks, profanity in burned-in text, and robotic 'source: @...' IG first comments.",
-    "Reject slow 23-30s clips, menus/trunks/walking scenes, and stale >24h Twitch clips already uploaded by larger Shorts channels."
+    "Posting Zernio clips to TikTok \u2014 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck; enforce 48h cooldown",
+    "EXP-R2-GAP/CLAIM hooks (\"kai just yeeted him\", \"he did not survive that drop\") \u2014 6 flops at 1-2 views median across YT/TT/IG",
+    "Re-uploading >24h stale Twitch clips to YouTube Shorts \u2014 8/10 recent YT stuck <20 views; bigger channels already ripped them"
   ],
-  "hook_style_guidance": "Write a 4-7 word ALL-CAPS irony or curiosity-gap Frame-1 hook (never 'STREAMER GTA 6 MOMENT'), with clean kinetic yellow subtitles and zero profanity.",
-  "daily_brief": "GTA-001 (@ohnePixel (Twitch), 14s) hit 10,272 views. Active focus: TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day. Enforcing 17s target, >=8/10 quality gate, and caps {'tiktok': 1, 'instagram': 2, 'youtube': 2}.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific stake (\"3 seconds on bridge\") not generic action; cut streamer name from hook \u2014 let visual ID do the work",
+  "daily_brief": "TikTok is fully throttled (15 straight zeros) and YouTube Shorts starved by stale clips; Instagram is the only healthy channel at 135 median. Pause all Zernio + EXP-R2 posts, cap TikTok at 1 manual/day, and feed YouTube only fresh <24h 18s EXP-R1 clips from penta/shotz/caseoh.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
