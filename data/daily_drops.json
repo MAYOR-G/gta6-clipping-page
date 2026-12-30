@@ -1390,9 +1390,16 @@
           "status": "failed",
           "added_posts": [],
           "note": "Delivered 0 clip(s)"
+        },
+        {
+          "at_utc": "2026-12-30T18:41:14.293968+00:00",
+          "slot_label": "12:17 WAT (Backup 1)",
+          "status": "failed",
+          "added_posts": [],
+          "note": "GTA-072 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-069).; GTA-072 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-069)."
         }
       ],
-      "updated_at_utc": "2026-12-30T16:42:29.427147+00:00"
+      "updated_at_utc": "2026-12-30T18:41:14.293955+00:00"
     }
   }
 }

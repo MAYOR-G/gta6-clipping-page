@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-30T16:29:21.578537+00:00",
+  "updated_at_utc": "2026-12-30T18:32:50.198325+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 19,
+  "recommended_target_sec": 18,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
+    "shotz",
+    "caseoh",
     "jynxzi",
-    "xqc",
-    "kaicenat",
-    "hasanabi",
-    "shotz"
+    "berleezy",
+    "lacy"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,9 +24,9 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CHAOS NOW",
-    "XQC GETTING WRECKED BY GTA PHYSICS",
-    "KAI CENET PARACHUTE MOMENT GOES WRONG"
+    "JASON PLEASE STOP THE CAR",
+    "XQC GETTING WRECKED IN GTA 6",
+    "HELICOPTER JUST EXPLODED OUT OF NOWHERE"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "18-22s clips deliver 3.2x median views (449) vs 12-17s (142) \u2014 the sweet spot for narrative payoff before loop fatigue",
-    "EXP-R1 arm (49 clips, 289 median) dominates with streamer-first hooks: 'he lasted three seconds on that bridge' (10.3K views) and 'jason please stop' (1.7K views) \u2014 irony + character name + stakes",
-    "Fresh <24h Twitch rips from top-tier reactors (xQc, Kai, Jynxzi) consistently break 500+ views; stale clips (>24h) already ripped by bigger channels flatline at 0-3 views on TikTok/Shorts"
+    "18-22s clips median 449 views vs 142 for 12-17s \u2014 the extra 5-10s lets punchline land before loop resets",
+    "EXP-R1 (manual curation) median 289 vs EXP-R2-GAP/CLAIM (zernio) median 69/140 \u2014 human selection beats auto-clipping 4x",
+    "Fresh <24h Twitch rips from top reactors (ohnepixel, xQc, Penta) drive breakouts; stale clips get 0-3 views on YT/TikTok"
   ],
   "avoid_patterns": [
-    "EXP-R2-GAP/CLAIM arms (13 clips, 69-140 median) produce 90% sub-20-view flops \u2014 'kai just yeeted him into the water' (1 view) and 'he called himself the suplex god' (1 view) prove curiosity-gap without visual proof kills retention",
-    "TikTok throttle crisis: 15 consecutive <20-view posts, recent median 0.0 \u2014 zernio auto-clips (median 1 view) are shadowbanned; manual clips (median 255) survive but volume capped at 1-2/day",
-    "LIVE-SYNC non-gameplay content (#milestone 2 views, #music 3 views) wastes slots \u2014 47s and 0s durations violate platform-native expectations for Shorts/Reels/TikTok"
+    "TikTok throttle crisis: 15 consecutive <20 views, recent median 0.0 \u2014 stop posting auto-clips there immediately",
+    "EXP-R2-GAP/CLAIM hooks ('kai just yeeted him', 'he did not survive') produce 1-view flops across all platforms",
+    "LIVE-SYNC milestone/music posts (47s, hashtag-only hooks) get 2-3 views \u2014 kills algorithm trust"
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific character name + visual stakes in 5 words max \u2014 e.g. 'JASON SURVIVES IMPOSSIBLE FALL BARELY' \u2014 to trigger curiosity-gap before 0.5s scroll decision",
-  "daily_brief": "TikTok is shadowbanning zernio clips (15 straight <20 views, median 0) while Instagram plateaus at 135 median with zero shares \u2014 the #1 bottleneck is TikTok distribution collapse. Next drop: pause zernio entirely, post 1 manual 19s clip from fresh <24h xQc/Kai react with irony hook, cap TikTok at 1/day, push volume to Instagram Reels with send-test CTAs.",
+  "hook_style_guidance": "Lead with visceral outcome + character name in first 0.5s (e.g. 'XQC GETS LAUNCHED OFF BRIDGE'), zero setup words, present tense only.",
+  "daily_brief": "TikTok is fully throttled (15 straight zeros) and YouTube Shorts seed pool is dry (8/10 recent <20 views). Pivot all volume to Instagram Reels at 18s with manual EXP-R1 curation from Penta/Shotz/CaseOh fresh streams.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
