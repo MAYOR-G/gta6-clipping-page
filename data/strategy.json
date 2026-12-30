@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-30T06:48:59.604703+00:00",
+  "updated_at_utc": "2026-12-30T16:29:21.578537+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 18,
+  "recommended_target_sec": 19,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "shotz",
-    "caseoh",
     "jynxzi",
-    "berleezy",
-    "lacy"
+    "xqc",
+    "kaicenat",
+    "hasanabi",
+    "shotz"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -25,8 +25,8 @@
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
     "JASON PLEASE STOP THE CHAOS NOW",
-    "KAI CENET PARACHUTE MOMENT GOES WRONG",
-    "THAT HELICOPTER JUST EXPLODED OUT OF NOWHERE"
+    "XQC GETTING WRECKED BY GTA PHYSICS",
+    "KAI CENET PARACHUTE MOMENT GOES WRONG"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "18-22s clips median 449 views vs 142 for 12-17s \u2014 the extra 4-5s lets reaction + payoff breathe without losing loop speed",
-    "EXP-R1 (baseline clip) median 289 across 49 posts; EXP-R2-GAP/CLAIM medians 69/140 \u2014 curiosity-gap overlays actively suppress reach vs raw streamer moment",
-    "TikTok manual median 255 vs Zernio median 1.0 \u2014 human curation beats auto-clip 255x; every breakout on TT (9x 500+) was manual"
+    "18-22s clips deliver 3.2x median views (449) vs 12-17s (142) \u2014 the sweet spot for narrative payoff before loop fatigue",
+    "EXP-R1 arm (49 clips, 289 median) dominates with streamer-first hooks: 'he lasted three seconds on that bridge' (10.3K views) and 'jason please stop' (1.7K views) \u2014 irony + character name + stakes",
+    "Fresh <24h Twitch rips from top-tier reactors (xQc, Kai, Jynxzi) consistently break 500+ views; stale clips (>24h) already ripped by bigger channels flatline at 0-3 views on TikTok/Shorts"
   ],
   "avoid_patterns": [
-    "Posting Zernio clips to TikTok \u2014 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck; enforce 48h cooldown",
-    "EXP-R2-GAP/CLAIM hooks (\"kai just yeeted him\", \"he did not survive that drop\") \u2014 6 flops at 1-2 views median across YT/TT/IG",
-    "Re-uploading >24h stale Twitch clips to YouTube Shorts \u2014 8/10 recent YT stuck <20 views; bigger channels already ripped them"
+    "EXP-R2-GAP/CLAIM arms (13 clips, 69-140 median) produce 90% sub-20-view flops \u2014 'kai just yeeted him into the water' (1 view) and 'he called himself the suplex god' (1 view) prove curiosity-gap without visual proof kills retention",
+    "TikTok throttle crisis: 15 consecutive <20-view posts, recent median 0.0 \u2014 zernio auto-clips (median 1 view) are shadowbanned; manual clips (median 255) survive but volume capped at 1-2/day",
+    "LIVE-SYNC non-gameplay content (#milestone 2 views, #music 3 views) wastes slots \u2014 47s and 0s durations violate platform-native expectations for Shorts/Reels/TikTok"
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific stake (\"3 seconds on bridge\") not generic action; cut streamer name from hook \u2014 let visual ID do the work",
-  "daily_brief": "TikTok is fully throttled (15 straight zeros) and YouTube Shorts starved by stale clips; Instagram is the only healthy channel at 135 median. Pause all Zernio + EXP-R2 posts, cap TikTok at 1 manual/day, and feed YouTube only fresh <24h 18s EXP-R1 clips from penta/shotz/caseoh.",
+  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific character name + visual stakes in 5 words max \u2014 e.g. 'JASON SURVIVES IMPOSSIBLE FALL BARELY' \u2014 to trigger curiosity-gap before 0.5s scroll decision",
+  "daily_brief": "TikTok is shadowbanning zernio clips (15 straight <20 views, median 0) while Instagram plateaus at 135 median with zero shares \u2014 the #1 bottleneck is TikTok distribution collapse. Next drop: pause zernio entirely, post 1 manual 19s clip from fresh <24h xQc/Kai react with irony hook, cap TikTok at 1/day, push volume to Instagram Reels with send-test CTAs.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
