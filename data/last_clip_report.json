@@ -1,62 +1,33 @@
 {
-  "generated_at_utc": "2026-12-27T15:56:58.029093+00:00",
-  "slot_label": "09:37 WAT (Primary)",
+  "generated_at_utc": "2026-12-31T19:02:44.758062+00:00",
+  "slot_label": "12:17 WAT (Backup 1)",
   "niche": "gta6",
   "campaign_id": null,
   "clips": [
     {
-      "post_id": "GTA-070",
-      "file": "GTA-070.mp4",
-      "streamer": "caseoh_",
+      "post_id": "GTA-072",
+      "file": "GTA-072.mp4",
+      "streamer": "kaicenat",
       "source_platform": "Twitch",
-      "duration_sec": 13.3,
-      "timestamp": "0.0s-12.0s",
+      "duration_sec": 11.8,
+      "timestamp": "11.0s-20.0s",
       "signals": [
         "twitch_clip_views",
         "audio_peak"
       ],
       "stranger_score": 7,
-      "virality_score": 8,
+      "virality_score": 7,
       "has_captions": true,
       "whisper_backend": "groq",
-      "hook": "HE THOUGHT HE WAS FAST ENOUGH",
-      "yt_title": "HE THOUGHT HE WAS FAST ENOUGH IN GTA 6",
+      "hook": "GTA 6 CHAOS HIT INSTANTLY",
+      "yt_title": "@kaicenat couldn't survive 5 seconds in GTA 6",
       "campaign_check": {
         "passed": true,
         "campaign_id": null,
         "checks": [],
         "auto_fixes": []
       },
-      "slot": "2026-12-27 19:30 WAT",
-      "telegram_delivered": true,
-      "zernio_platforms": [
-        "instagram"
-      ]
-    },
-    {
-      "post_id": "GTA-071",
-      "file": "GTA-071.mp4",
-      "streamer": "kaicenat",
-      "source_platform": "Twitch",
-      "duration_sec": 11.13,
-      "timestamp": "4.1s-15.3s",
-      "signals": [
-        "twitch_clip_views",
-        "audio_peak"
-      ],
-      "stranger_score": 9,
-      "virality_score": 9,
-      "has_captions": true,
-      "whisper_backend": "groq",
-      "hook": "HE LASTED 3 SECONDS ON THAT SPIDER-MAN",
-      "yt_title": "HE LASTED 3 SECONDS ON THAT SPIDER-MAN HELMET IN GTA 6",
-      "campaign_check": {
-        "passed": true,
-        "campaign_id": null,
-        "checks": [],
-        "auto_fixes": []
-      },
-      "slot": "2026-12-28 01:30 WAT",
+      "slot": "2026-12-31 22:30 WAT",
       "telegram_delivered": true,
       "zernio_platforms": [
         "instagram"

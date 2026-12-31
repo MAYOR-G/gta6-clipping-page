@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-31T16:43:42.525123+00:00",
+  "updated_at_utc": "2026-12-31T18:52:14.674858+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 14,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -11,11 +11,11 @@
   "active_experiment_arm": "EXP-R2-GAP",
   "priority_streamers": [
     "penta",
-    "jynxzi",
-    "xqc",
-    "kaicenat",
+    "shotz",
     "caseoh",
-    "shotz"
+    "jynxzi",
+    "berleezy",
+    "lacy"
   ],
   "platform_alerts": [
     "TIKTOK_THROTTLE_CRISIS: 15 consecutive <20-view posts (10/10 recent stuck; recent median=0.0). Enforce 48h cooldown and cap TikTok at 1-2/day.",
@@ -24,28 +24,28 @@
   ],
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
-    "JASON PLEASE STOP THE CAR",
-    "THAT HELICOPTER JUST EXPLODED INSTANTLY",
-    "LUCIA DID NOT SIGN UP FOR THIS"
+    "JASON PLEASE STOP THE CHAOS NOW",
+    "KAI CENET PARACHUTE MOMENT GOES WRONG",
+    "THAT HELICOPTER JUST EXPLODED INSTANTLY"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
     "HE DID NOT SURVIVE THAT DROP",
     "HE CALLED HIMSELF THE SUPLEX GOD",
-    "HASAN TRUCK JUST FLIPPED OVER"
+    "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "Ultra-short 13-17s clips (median 142 views) outperform 18-22s (median 449) on TikTok/IG due to loop completion; top winner GTA-001 (13.7s, 10.2K views) proves sub-15s irony hooks win.",
-    "Manual curation beats Zernio automation: TikTok manual median 255 vs Zernio 1.0; YT manual median 3 vs Zernio null. Recent 5 TikTok Zernio posts all 0-2 views; manual LIVE-006 got 2 views with zero optimization.",
-    "Fresh <24h breakout clips from high-react streamers (xQc, Kai, Jynxzi) drive cross-platform velocity: GTA-004 (xQc, 20s) hit 997 TT/210 IG; LIVE-001 (Jynxzi, 18s) hit 907 TT/147 IG same-day."
+    "Ultra-short 13-17s clips (median 142) with streamer-name + specific chaos hooks (e.g., 'he lasted three seconds on that bridge') drive cross-platform breakouts: GTA-001 hit 10.2K total views (9.2K YT, 853 TT, 158 IG).",
+    "Manual posting on YouTube Shorts yields 379-view outlier (GTA-050) vs 3-view baseline \u2014 fresh <24h Twitch rips with curiosity-gap titles beat stale clips already ripped by bigger channels.",
+    "Instagram Reels show stable 130-145 view floor via Zernio automation (recent_10_median=135.5, 0 consecutive tail stuck) \u2014 consistent mid-tier reach without throttling."
   ],
   "avoid_patterns": [
-    "Zernio-automated TikTok posting: 15 consecutive <20 views, recent median 0.0, 10/10 recent stuck. Platform alert demands 48h cooldown and 1-2/day cap.",
-    "EXP-R2-GAP/CLAIM captioned formats: 6 flops at 1 view median (GTA-056, 058, 062). Captions add friction; no-captions median 154 > captioned 130.5.",
-    "Stale >24h Twitch clips on YouTube Shorts: 8/10 recent YT Shorts stuck <20 views. Alert requires fresh <24h breakout clips, 13-17s, curiosity-gap titles."
+    "TikTok Zernio automation is dead: 15 consecutive <20 views, recent_10_median=0.0, zernio_median=1.0 \u2014 last 5 Zernio posts all 0-2 views (GTA-049 to GTA-052).",
+    "EXP-R2-GAP/CLAIM test arms fail catastrophically: 6 clips median 69, 7 clips median 140, but recent flops (GTA-056, 058, 062) all 1-2 total views across platforms with captions enabled.",
+    "LIVE-SYNC long-form (47s) and hashtag-only hooks (#milestone, #music #gta6) get 2-3 views \u2014 no streamer credit, no narrative hook, wrong duration for Shorts/Reels."
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific character name (Jason/Lucia) in 4-7 words; zero filler, zero hashtags, zero streamer handles \u2014 curiosity gap must resolve in first 0.5s visual.",
-  "daily_brief": "TikTok is fully throttled (15 straight <20 views, median 0) requiring immediate 48h cooldown; YouTube Shorts seed drought (8/10 stuck) demands fresh <24h clips at 13-17s. Pivot all volume to Instagram Reels (stable 135 median) and manual YouTube Shorts using xQc/Kai/Jynxzi breakout moments under 15s with irony hooks.",
+  "hook_style_guidance": "Lead Frame-1 with streamer name + specific physical outcome in 5-7 words (irony/curiosity gap); zero hashtags, zero generic 'moment' phrasing, zero captions on first frame.",
+  "daily_brief": "TikTok is fully throttled (15 straight <20 views via Zernio) \u2014 enforce 48h cooldown, cap at 1-2 manual posts/day using fresh <24h breakout clips. Instagram is stable at ~135 median; YouTube needs fresh 13-17s manual rips with curiosity-gap titles to escape seed drought.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
