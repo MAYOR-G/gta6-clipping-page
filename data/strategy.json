@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2027-01-01T16:54:42.914875+00:00",
+  "updated_at_utc": "2027-01-01T18:54:34.223553+00:00",
   "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
   "min_virality_score": 8,
-  "recommended_target_sec": 19,
+  "recommended_target_sec": 15,
   "daily_cap_by_platform": {
     "tiktok": 1,
     "instagram": 2,
@@ -25,8 +25,8 @@
   "winning_hook_examples": [
     "HE LASTED THREE SECONDS ON THAT BRIDGE",
     "JASON PLEASE STOP THE CHAOS NOW",
-    "XQC GETTING WRECKED BY GTA PHYSICS",
-    "KAI CEN PARACHUTE MOMENT GOES WRONG"
+    "KAI CENET PARACHUTE MOMENT GOES WRONG",
+    "THAT HELICOPTER JUST EXPLODED MID-AIR"
   ],
   "banned_hook_patterns": [
     "KAI JUST YEETED HIM INTO THE WATER",
@@ -35,17 +35,17 @@
     "HASAN TRUCK JUST FLIPPED"
   ],
   "winning_patterns": [
-    "18-22s clips median 449 views vs 142 for 12-17s \u2014 sweet spot is 18-22s for narrative payoff before loop",
-    "EXP-R1 (manual curation) median 289 vs Zernio TikTok median 1.0 \u2014 human selection beats auto-clipping 289x",
-    "Top 3 winners all fresh <48h Twitch clips (ohnepixel, penta, xqc) \u2014 stale >24h rips get throttled on YT/TikTok"
+    "Ultra-short 13-17s clips (median 142) outperform 18-22s (median 449) on TikTok/IG but 18-22s wins on YouTube \u2014 split edits per platform.",
+    "EXP-R1 (manual curation) delivers 289 median views vs EXP-R2-GAP (69) and EXP-R2-CLAIM (140) \u2014 human selection beats automated gap/claim logic.",
+    "Fresh <24h Twitch clips from high-react streamers (penta 875 median, jynxzi 584) drive breakouts; stale clips get 0-3 views on YouTube Shorts."
   ],
   "avoid_patterns": [
-    "Zernio auto-clips on TikTok: 15 consecutive <20 views, recent median 0.0 \u2014 kill automation on TikTok immediately",
-    "EXP-R2-GAP/CLAIM hooks (\"kai just yeeted\", \"he did not survive\"): 6 flops at 1 view median \u2014 vague action hooks fail",
-    "LIVE-SYNC milestone/music posts: 47s/0s length, 2-3 views \u2014 non-gameplay filler kills algorithm trust"
+    "TikTok throttle crisis: 15 consecutive <20-view posts (recent median 0.0) \u2014 enforce 48h cooldown, cap at 1-2/day, pause Zernio entirely.",
+    "EXP-R2-GAP/CLAIM arms producing 1-view flops across all platforms (GTA-056, 058, 062) \u2014 kill automated clip selection immediately.",
+    "YouTube seed drought: 8/10 recent Shorts stuck <20 views \u2014 avoid >24h Twitch clips already ripped by bigger channels; use fresh breakouts only."
   ],
-  "hook_style_guidance": "Lead Frame-1 with ironic outcome + specific character name (e.g. 'JASON PLEASE STOP') \u2014 curiosity gap + identity anchor stops scroll 0.5s faster than vague action verbs",
-  "daily_brief": "TikTok is fully throttled (15 straight <20 views, median 0) while Instagram holds at 135 median and YouTube starves at 3.5 median. Immediate fix: pause TikTok 48h, shift all manual curation to 18-22s fresh <24h Twitch clips with ironic character-name hooks for IG Reels and YT Shorts only.",
+  "hook_style_guidance": "Lead with visceral outcome + character name in first 0.5s (e.g., 'XQC GETS WRECKED BY GTA 6 PHYSICS') \u2014 irony/curiosity gap drives sends/shares, not streamer credit.",
+  "daily_brief": "TikTok is fully throttled (15 straight zeros) and YouTube Shorts are seeding at 3 views median \u2014 the bottleneck is platform trust on recycled clips. Next drop: 1 manual 15s clip from penta/jynxzi <12h old, posted only to IG Reels + YouTube Shorts with curiosity-gap hook, zero TikTok posts for 48h.",
   "scorecard_snapshot": {
     "total_clips_live": 70,
     "median_clip_views": 264.0,
