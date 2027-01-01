@@ -1465,9 +1465,16 @@
           "status": "failed",
           "added_posts": [],
           "note": "GTA-073 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-072).; GTA-073 publish:   - Caption opening line was already used within the last 7 days (post_id=GTA-072)."
+        },
+        {
+          "at_utc": "2027-01-01T17:02:44.061955+00:00",
+          "slot_label": "09:37 WAT (Primary)",
+          "status": "failed",
+          "added_posts": [],
+          "note": "Delivered 0 clip(s)"
         }
       ],
-      "updated_at_utc": "2026-12-31T23:47:15.471869+00:00"
+      "updated_at_utc": "2027-01-01T17:02:44.061940+00:00"
     }
   }
 }
